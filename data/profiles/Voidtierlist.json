@@ -1,0 +1,30 @@
+{
+  "username": "Voidtierlist",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 30110,
+  "merged_prs": 24,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 30134,
+  "rank_score": 30134,
+  "rank": 921,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 921,
+      "s": 30134.0
+    }
+  ]
+}

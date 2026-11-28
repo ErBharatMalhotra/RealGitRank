@@ -1,0 +1,30 @@
+{
+  "username": "rsg-bot",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 42178,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 4,
+  "active_days": 7,
+  "window_days": 390,
+  "activity": 42182,
+  "rank_score": 42182,
+  "rank": 634,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 634,
+      "s": 42182.0
+    }
+  ]
+}

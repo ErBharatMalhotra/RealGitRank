@@ -1,0 +1,36 @@
+{
+  "username": "automated-commits-ap",
+  "country": "",
+  "primary_language": "TypeScript",
+  "total_pushes": 46897,
+  "merged_prs": 8,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 390,
+  "activity": 46905,
+  "rank_score": 46905,
+  "rank": 573,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "activepieces/activepieces",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 573,
+      "s": 46905.0
+    }
+  ]
+}

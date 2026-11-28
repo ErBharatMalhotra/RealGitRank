@@ -1,0 +1,36 @@
+{
+  "username": "Interested-Deving-1896",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 60935,
+  "merged_prs": 61,
+  "closed_issues": 1,
+  "pr_reviews": 1,
+  "issue_comments": 26,
+  "releases": 3,
+  "active_days": 9,
+  "window_days": 390,
+  "activity": 61027,
+  "rank_score": 61027,
+  "rank": 459,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "Interested-Deving-1896/fork-sync-all",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 459,
+      "s": 61027.0
+    }
+  ]
+}

@@ -2,29 +2,38 @@
   "username": "vhospedagem",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 238,
+  "total_pushes": 245140,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 30,
-  "activity": 238,
-  "rank_score": 238,
-  "rank": 456,
+  "active_days": 12,
+  "window_days": 390,
+  "activity": 245140,
+  "rank_score": 245140,
+  "rank": 75,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 456,
+  "prev_score": 238.0,
+  "rank_delta": 381,
+  "score_delta": 244902.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 456,
       "s": 238.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 75,
+      "s": 245140.0
     }
   ]
 }

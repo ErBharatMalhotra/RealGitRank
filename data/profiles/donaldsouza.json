@@ -1,0 +1,30 @@
+{
+  "username": "donaldsouza",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 173570,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 14,
+  "window_days": 390,
+  "activity": 173570,
+  "rank_score": 173570,
+  "rank": 128,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 128,
+      "s": 173570.0
+    }
+  ]
+}

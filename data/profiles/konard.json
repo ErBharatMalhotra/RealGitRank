@@ -1,0 +1,56 @@
+{
+  "username": "konard",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 21436,
+  "merged_prs": 2065,
+  "closed_issues": 749,
+  "pr_reviews": 4,
+  "issue_comments": 11473,
+  "releases": 1,
+  "active_days": 16,
+  "window_days": 390,
+  "activity": 35728,
+  "rank_score": 35728,
+  "rank": 736,
+  "avatar_url": "https://avatars.githubusercontent.com/u/1431904?u=eef2c91c80a671714d3fd8c08ef91b297840056b&v=4",
+  "bio": "I \u2764\ufe0f\u200d\ud83d\udd25 open-source.\r\nI in \ud83e\udd70 with Rust, JavaScript, C#, C++, Python.",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "link-assistant/formal-ai",
+      "prs": 2
+    },
+    {
+      "repo": "konard/voice-simulator",
+      "prs": 1
+    },
+    {
+      "repo": "link-foundation/gh-upload-log",
+      "prs": 1
+    },
+    {
+      "repo": "link-foundation/links-notation",
+      "prs": 1
+    },
+    {
+      "repo": "link-foundation/start",
+      "prs": 1
+    },
+    {
+      "repo": "link-foundation/ui",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 736,
+      "s": 35728.0
+    }
+  ]
+}

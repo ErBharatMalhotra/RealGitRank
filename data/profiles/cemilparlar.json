@@ -2,29 +2,38 @@
   "username": "cemilparlar",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 365,
+  "total_pushes": 96602,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 365,
-  "rank_score": 365,
-  "rank": 229,
+  "window_days": 390,
+  "activity": 96602,
+  "rank_score": 96602,
+  "rank": 265,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 229,
+  "prev_score": 365.0,
+  "rank_delta": -36,
+  "score_delta": 96237.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 229,
       "s": 365.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 265,
+      "s": 96602.0
     }
   ]
 }

@@ -2,24 +2,24 @@
   "username": "rjwalters",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 34,
-  "merged_prs": 19,
-  "closed_issues": 8,
-  "pr_reviews": 0,
-  "issue_comments": 130,
-  "releases": 0,
-  "active_days": 16,
-  "window_days": 30,
-  "activity": 191,
-  "rank_score": 191,
-  "rank": 670,
+  "total_pushes": 33297,
+  "merged_prs": 4879,
+  "closed_issues": 2301,
+  "pr_reviews": 54,
+  "issue_comments": 7012,
+  "releases": 22,
+  "active_days": 15,
+  "window_days": 390,
+  "activity": 47565,
+  "rank_score": 47565,
+  "rank": 559,
   "avatar_url": "https://avatars.githubusercontent.com/u/2687775?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
   "counted_merges": [
     {
       "repo": "botho-project/botho",
@@ -32,10 +32,6 @@
     {
       "repo": "rjwalters/kicad-tools",
       "prs": 3
-    },
-    {
-      "repo": "rjwalters/openkonnect",
-      "prs": 2
     },
     {
       "repo": "2AMLogic/fasterhenry",
@@ -58,15 +54,24 @@
       "prs": 1
     },
     {
-      "repo": "2AMLogic/sky130-usb2-phy",
+      "repo": "rjwalters/openkonnect",
       "prs": 1
     }
   ],
+  "prev_rank": 670,
+  "prev_score": 191.0,
+  "rank_delta": 111,
+  "score_delta": 47374.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 670,
       "s": 191.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 559,
+      "s": 47565.0
     }
   ]
 }

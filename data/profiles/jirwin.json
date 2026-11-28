@@ -1,0 +1,30 @@
+{
+  "username": "jirwin",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 32407,
+  "merged_prs": 5,
+  "closed_issues": 0,
+  "pr_reviews": 8,
+  "issue_comments": 0,
+  "releases": 11,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 32431,
+  "rank_score": 32431,
+  "rank": 836,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 836,
+      "s": 32431.0
+    }
+  ]
+}

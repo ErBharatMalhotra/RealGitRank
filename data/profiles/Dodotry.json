@@ -1,0 +1,30 @@
+{
+  "username": "Dodotry",
+  "country": "",
+  "primary_language": "Shell",
+  "total_pushes": 145547,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 1,
+  "releases": 2,
+  "active_days": 1,
+  "window_days": 390,
+  "activity": 145550,
+  "rank_score": 145550,
+  "rank": 155,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 155,
+      "s": 145550.0
+    }
+  ]
+}

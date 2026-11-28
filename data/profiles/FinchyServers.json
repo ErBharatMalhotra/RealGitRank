@@ -1,0 +1,30 @@
+{
+  "username": "FinchyServers",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 44288,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 16,
+  "window_days": 390,
+  "activity": 44288,
+  "rank_score": 44288,
+  "rank": 608,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 608,
+      "s": 44288.0
+    }
+  ]
+}

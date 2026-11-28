@@ -1,0 +1,60 @@
+{
+  "username": "arlac77",
+  "country": "Germany",
+  "primary_language": "JavaScript",
+  "total_pushes": 30824,
+  "merged_prs": 2880,
+  "closed_issues": 1,
+  "pr_reviews": 0,
+  "issue_comments": 477,
+  "releases": 27,
+  "active_days": 8,
+  "window_days": 390,
+  "activity": 34209,
+  "rank_score": 34209,
+  "rank": 789,
+  "avatar_url": "https://avatars.githubusercontent.com/u/158862?u=856b5cb98e1668e1136fa00817f226c3b64214c5&v=4",
+  "bio": "Software Delivery Consultant",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "Kronos-Integration/interceptor-line-parser",
+      "prs": 1
+    },
+    {
+      "repo": "Kronos-Integration/service-http",
+      "prs": 1
+    },
+    {
+      "repo": "arlac77/npm-navigator",
+      "prs": 1
+    },
+    {
+      "repo": "arlac77/svelte-entitlement",
+      "prs": 1
+    },
+    {
+      "repo": "arlac77/svn-simple-auth-provider",
+      "prs": 1
+    },
+    {
+      "repo": "arlac77/template-openapi",
+      "prs": 1
+    },
+    {
+      "repo": "template-tools/template-sync",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 789,
+      "s": 34209.0
+    }
+  ]
+}

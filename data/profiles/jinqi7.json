@@ -1,0 +1,30 @@
+{
+  "username": "jinqi7",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 24405,
+  "merged_prs": 3391,
+  "closed_issues": 0,
+  "pr_reviews": 56,
+  "issue_comments": 3079,
+  "releases": 11,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 30942,
+  "rank_score": 30942,
+  "rank": 890,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 890,
+      "s": 30942.0
+    }
+  ]
+}

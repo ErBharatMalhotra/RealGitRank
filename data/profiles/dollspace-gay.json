@@ -1,0 +1,30 @@
+{
+  "username": "dollspace-gay",
+  "country": "",
+  "primary_language": "Rust",
+  "total_pushes": 31102,
+  "merged_prs": 43,
+  "closed_issues": 38,
+  "pr_reviews": 1,
+  "issue_comments": 73,
+  "releases": 11,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 31268,
+  "rank_score": 31268,
+  "rank": 881,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 881,
+      "s": 31268.0
+    }
+  ]
+}

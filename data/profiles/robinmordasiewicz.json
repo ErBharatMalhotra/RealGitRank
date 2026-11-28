@@ -1,0 +1,72 @@
+{
+  "username": "robinmordasiewicz",
+  "country": "Canada",
+  "primary_language": "TypeScript",
+  "total_pushes": 64575,
+  "merged_prs": 1756,
+  "closed_issues": 1996,
+  "pr_reviews": 5,
+  "issue_comments": 979,
+  "releases": 177,
+  "active_days": 11,
+  "window_days": 390,
+  "activity": 69488,
+  "rank_score": 69488,
+  "rank": 388,
+  "avatar_url": "https://avatars.githubusercontent.com/u/28634424?v=4",
+  "bio": "Multi-Cloud Sales Engineer focusing on building AI enabled Infrastructure.",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "f5-sales-demo/api-specs",
+      "prs": 2
+    },
+    {
+      "repo": "f5-sales-demo/blindfold-contract",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/bot-advanced",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/cdn",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/dns",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/docs-control",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/html-to-markdown",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/i18n-core",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/starlight-mega-menu",
+      "prs": 1
+    },
+    {
+      "repo": "f5-sales-demo/webapp-api-protection",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 388,
+      "s": 69488.0
+    }
+  ]
+}

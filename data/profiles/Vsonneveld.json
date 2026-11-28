@@ -2,29 +2,38 @@
   "username": "Vsonneveld",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 245,
+  "total_pushes": 178135,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 21,
-  "window_days": 30,
-  "activity": 245,
-  "rank_score": 245,
-  "rank": 420,
+  "window_days": 390,
+  "activity": 178135,
+  "rank_score": 178135,
+  "rank": 120,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 420,
+  "prev_score": 245.0,
+  "rank_delta": 300,
+  "score_delta": 177890.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 420,
       "s": 245.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 120,
+      "s": 178135.0
     }
   ]
 }

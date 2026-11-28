@@ -1,0 +1,30 @@
+{
+  "username": "aws-aemilia-fra",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 94061,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 13,
+  "window_days": 390,
+  "activity": 94061,
+  "rank_score": 94061,
+  "rank": 277,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 277,
+      "s": 94061.0
+    }
+  ]
+}

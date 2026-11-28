@@ -1,0 +1,30 @@
+{
+  "username": "yonas",
+  "country": "",
+  "primary_language": "PHP",
+  "total_pushes": 31139,
+  "merged_prs": 32,
+  "closed_issues": 10,
+  "pr_reviews": 1,
+  "issue_comments": 73,
+  "releases": 10,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 31265,
+  "rank_score": 31265,
+  "rank": 882,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 882,
+      "s": 31265.0
+    }
+  ]
+}

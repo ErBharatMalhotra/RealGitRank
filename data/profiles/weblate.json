@@ -1,0 +1,72 @@
+{
+  "username": "weblate",
+  "country": "",
+  "primary_language": "Java",
+  "total_pushes": 40176,
+  "merged_prs": 2590,
+  "closed_issues": 0,
+  "pr_reviews": 4,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 16,
+  "window_days": 390,
+  "activity": 42770,
+  "rank_score": 42770,
+  "rank": 626,
+  "avatar_url": "https://avatars.githubusercontent.com/u/1607653?u=bc5f37f930de877a8f9fed40f80ab0516b2a7974&v=4",
+  "bio": "I'm user pushing changes from Hosted Weblate. See @WeblateOrg for our code.",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "amule-org/amule",
+      "prs": 3
+    },
+    {
+      "repo": "AgOpenGPS-Official/AgOpenWeb",
+      "prs": 1
+    },
+    {
+      "repo": "FossifyOrg/Phone",
+      "prs": 1
+    },
+    {
+      "repo": "LinkSheet/LinkSheet",
+      "prs": 1
+    },
+    {
+      "repo": "adafruit/circuitpython",
+      "prs": 1
+    },
+    {
+      "repo": "advplyr/audiobookshelf",
+      "prs": 1
+    },
+    {
+      "repo": "fixthestatusquo/proca",
+      "prs": 1
+    },
+    {
+      "repo": "jasp-stats/jaspBFF",
+      "prs": 1
+    },
+    {
+      "repo": "jasp-stats/jaspNetwork",
+      "prs": 1
+    },
+    {
+      "repo": "jasp-stats/jaspRegression",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 626,
+      "s": 42770.0
+    }
+  ]
+}

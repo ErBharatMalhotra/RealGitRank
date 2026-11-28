@@ -2,32 +2,32 @@
   "username": "marcusquinn",
   "country": "United Kingdom",
   "primary_language": "Shell",
-  "total_pushes": 101,
-  "merged_prs": 24,
-  "closed_issues": 14,
-  "pr_reviews": 16,
-  "issue_comments": 49,
-  "releases": 0,
-  "active_days": 19,
-  "window_days": 30,
-  "activity": 204,
-  "rank_score": 204,
-  "rank": 616,
+  "total_pushes": 41991,
+  "merged_prs": 1715,
+  "closed_issues": 1755,
+  "pr_reviews": 454,
+  "issue_comments": 7943,
+  "releases": 522,
+  "active_days": 17,
+  "window_days": 390,
+  "activity": 54380,
+  "rank_score": 54380,
+  "rank": 506,
   "avatar_url": "https://avatars.githubusercontent.com/u/6428977?u=135e0cc0e5b6e10572147e5ad35c0b563c4135c3&v=4",
   "bio": "Building aidevops.sh, and lots of cool things with it.\r\n\r\nOpen-Source wins.\r\n\r\nYou can't lose what you give freely.\r\n\r\nKnowledge shared, multiplies.",
   "company": "@wpallstars @evergreenjersey @awardsapp",
   "location": "London, UK, Los-angeles, California, England, Jersey",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
   "counted_merges": [
     {
       "repo": "marcusquinn/aidevops",
-      "prs": 10
+      "prs": 7
     },
     {
       "repo": "wpallstars/seoprostack",
-      "prs": 9
+      "prs": 7
     },
     {
       "repo": "wpallstars/seoprocookieconsent",
@@ -42,11 +42,20 @@
       "prs": 1
     }
   ],
+  "prev_rank": 616,
+  "prev_score": 204.0,
+  "rank_delta": 110,
+  "score_delta": 54176.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 616,
       "s": 204.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 506,
+      "s": 54380.0
     }
   ]
 }

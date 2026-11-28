@@ -1,0 +1,30 @@
+{
+  "username": "kingpoem",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 32883,
+  "merged_prs": 2,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 32885,
+  "rank_score": 32885,
+  "rank": 820,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 820,
+      "s": 32885.0
+    }
+  ]
+}

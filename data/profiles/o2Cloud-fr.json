@@ -1,0 +1,30 @@
+{
+  "username": "o2Cloud-fr",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 29880,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 8,
+  "window_days": 390,
+  "activity": 29880,
+  "rank_score": 29880,
+  "rank": 928,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 928,
+      "s": 29880.0
+    }
+  ]
+}

@@ -2,29 +2,38 @@
   "username": "cryptoy13",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 344,
+  "total_pushes": 76230,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 21,
-  "window_days": 30,
-  "activity": 344,
-  "rank_score": 344,
-  "rank": 249,
+  "window_days": 390,
+  "activity": 76230,
+  "rank_score": 76230,
+  "rank": 348,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 249,
+  "prev_score": 344.0,
+  "rank_delta": -99,
+  "score_delta": 75886.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 249,
       "s": 344.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 348,
+      "s": 76230.0
     }
   ]
 }

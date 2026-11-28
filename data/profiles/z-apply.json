@@ -2,29 +2,38 @@
   "username": "z-apply",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 409,
-  "merged_prs": 0,
-  "closed_issues": 0,
+  "total_pushes": 61477,
+  "merged_prs": 10,
+  "closed_issues": 2,
   "pr_reviews": 0,
-  "issue_comments": 0,
+  "issue_comments": 2,
   "releases": 0,
   "active_days": 18,
-  "window_days": 30,
-  "activity": 409,
-  "rank_score": 409,
-  "rank": 192,
+  "window_days": 390,
+  "activity": 61491,
+  "rank_score": 61491,
+  "rank": 452,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 192,
+  "prev_score": 409.0,
+  "rank_delta": -260,
+  "score_delta": 61082.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 192,
       "s": 409.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 452,
+      "s": 61491.0
     }
   ]
 }

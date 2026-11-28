@@ -1,0 +1,30 @@
+{
+  "username": "adem4321",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 277325,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 277325,
+  "rank_score": 277325,
+  "rank": 60,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 60,
+      "s": 277325.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "username": "adybag14-cyber",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 35782,
+  "merged_prs": 120,
+  "closed_issues": 993,
+  "pr_reviews": 1,
+  "issue_comments": 2325,
+  "releases": 24,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 39245,
+  "rank_score": 39245,
+  "rank": 670,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 670,
+      "s": 39245.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "username": "alphaleadership",
+  "country": "",
+  "primary_language": "CSS",
+  "total_pushes": 40369,
+  "merged_prs": 40,
+  "closed_issues": 72,
+  "pr_reviews": 2,
+  "issue_comments": 76,
+  "releases": 2,
+  "active_days": 1,
+  "window_days": 390,
+  "activity": 40561,
+  "rank_score": 40561,
+  "rank": 658,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 658,
+      "s": 40561.0
+    }
+  ]
+}

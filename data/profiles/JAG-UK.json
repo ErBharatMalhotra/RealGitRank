@@ -1,0 +1,30 @@
+{
+  "username": "JAG-UK",
+  "country": "",
+  "primary_language": "TypeScript",
+  "total_pushes": 18071,
+  "merged_prs": 5,
+  "closed_issues": 0,
+  "pr_reviews": 12440,
+  "issue_comments": 5,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 30521,
+  "rank_score": 30521,
+  "rank": 907,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 907,
+      "s": 30521.0
+    }
+  ]
+}

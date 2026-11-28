@@ -1,0 +1,30 @@
+{
+  "username": "k8s-ci-robot",
+  "country": "",
+  "primary_language": "Go",
+  "total_pushes": 11730,
+  "merged_prs": 3,
+  "closed_issues": 1474,
+  "pr_reviews": 3,
+  "issue_comments": 37953,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 51163,
+  "rank_score": 51163,
+  "rank": 525,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 525,
+      "s": 51163.0
+    }
+  ]
+}

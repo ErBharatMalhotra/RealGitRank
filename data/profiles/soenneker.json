@@ -1,36 +1,45 @@
 {
   "username": "soenneker",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 309,
-  "merged_prs": 1,
-  "closed_issues": 0,
-  "pr_reviews": 0,
-  "issue_comments": 0,
-  "releases": 362,
+  "primary_language": "C++",
+  "total_pushes": 38048,
+  "merged_prs": 3,
+  "closed_issues": 5,
+  "pr_reviews": 12,
+  "issue_comments": 18,
+  "releases": 33956,
   "active_days": 14,
-  "window_days": 30,
-  "activity": 672,
-  "rank_score": 672,
-  "rank": 98,
+  "window_days": 390,
+  "activity": 72042,
+  "rank_score": 72042,
+  "rank": 365,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
   "counted_merges": [
     {
       "repo": "soenneker/soenneker.google.calendar.openapiclientutil",
       "prs": 1
     }
   ],
+  "prev_rank": 98,
+  "prev_score": 672.0,
+  "rank_delta": -267,
+  "score_delta": 71370.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 98,
       "s": 672.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 365,
+      "s": 72042.0
     }
   ]
 }

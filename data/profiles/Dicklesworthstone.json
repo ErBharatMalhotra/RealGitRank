@@ -2,38 +2,42 @@
   "username": "Dicklesworthstone",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 422,
-  "merged_prs": 4,
-  "closed_issues": 2,
-  "pr_reviews": 0,
-  "issue_comments": 11,
-  "releases": 1,
-  "active_days": 22,
-  "window_days": 30,
-  "activity": 440,
-  "rank_score": 440,
-  "rank": 174,
+  "total_pushes": 89341,
+  "merged_prs": 10,
+  "closed_issues": 565,
+  "pr_reviews": 1,
+  "issue_comments": 1194,
+  "releases": 112,
+  "active_days": 21,
+  "window_days": 390,
+  "activity": 91223,
+  "rank_score": 91223,
+  "rank": 296,
   "avatar_url": "https://avatars.githubusercontent.com/u/35050222?u=c715075cd36c39b7605d0b21dabf70b679ea71f1&v=4",
   "bio": "Building in NY",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
-  "prev_rank": 458,
-  "prev_score": 864.4,
-  "rank_delta": 284,
-  "score_delta": -424.4,
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/frankengit",
-      "prs": 3
+      "prs": 2
     },
     {
       "repo": "Dicklesworthstone/beads_rust",
       "prs": 1
+    },
+    {
+      "repo": "Dicklesworthstone/meta_skill",
+      "prs": 1
     }
   ],
+  "prev_rank": 174,
+  "prev_score": 440.0,
+  "rank_delta": -122,
+  "score_delta": 90783.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -54,6 +58,11 @@
       "d": "2026-11-26",
       "r": 174,
       "s": 440.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 296,
+      "s": 91223.0
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "username": "FrancoStino",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 18430,
+  "merged_prs": 4792,
+  "closed_issues": 2960,
+  "pr_reviews": 4787,
+  "issue_comments": 4916,
+  "releases": 61,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 35946,
+  "rank_score": 35946,
+  "rank": 727,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 727,
+      "s": 35946.0
+    }
+  ]
+}

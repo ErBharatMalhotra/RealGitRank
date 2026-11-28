@@ -1,0 +1,30 @@
+{
+  "username": "leandrohstein",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 262249,
+  "merged_prs": 47708,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 10,
+  "window_days": 390,
+  "activity": 309957,
+  "rank_score": 309957,
+  "rank": 50,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 50,
+      "s": 309957.0
+    }
+  ]
+}

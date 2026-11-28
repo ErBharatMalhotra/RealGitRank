@@ -1,0 +1,44 @@
+{
+  "username": "chrisbbreuer",
+  "country": "",
+  "primary_language": "HTML",
+  "total_pushes": 39614,
+  "merged_prs": 43,
+  "closed_issues": 75,
+  "pr_reviews": 0,
+  "issue_comments": 17912,
+  "releases": 3,
+  "active_days": 10,
+  "window_days": 390,
+  "activity": 57647,
+  "rank_score": 57647,
+  "rank": 475,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "stacksjs/analyticshq",
+      "prs": 1
+    },
+    {
+      "repo": "stacksjs/stacks",
+      "prs": 1
+    },
+    {
+      "repo": "stacksjs/stx",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 475,
+      "s": 57647.0
+    }
+  ]
+}

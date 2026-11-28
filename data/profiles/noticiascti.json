@@ -1,30 +1,39 @@
 {
   "username": "noticiascti",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 140,
+  "primary_language": "HTML",
+  "total_pushes": 53984,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 17,
-  "window_days": 30,
-  "activity": 140,
-  "rank_score": 140,
-  "rank": 985,
+  "window_days": 390,
+  "activity": 53984,
+  "rank_score": 53984,
+  "rank": 509,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 985,
+  "prev_score": 140.0,
+  "rank_delta": 476,
+  "score_delta": 53844.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 985,
       "s": 140.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 509,
+      "s": 53984.0
     }
   ]
 }

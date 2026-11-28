@@ -1,0 +1,30 @@
+{
+  "username": "mohsen1",
+  "country": "",
+  "primary_language": "Rust",
+  "total_pushes": 27246,
+  "merged_prs": 908,
+  "closed_issues": 281,
+  "pr_reviews": 205,
+  "issue_comments": 2778,
+  "releases": 0,
+  "active_days": 2,
+  "window_days": 390,
+  "activity": 31418,
+  "rank_score": 31418,
+  "rank": 872,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 872,
+      "s": 31418.0
+    }
+  ]
+}

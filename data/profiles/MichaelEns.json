@@ -1,30 +1,39 @@
 {
   "username": "MichaelEns",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 421,
+  "primary_language": "TypeScript",
+  "total_pushes": 31269,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 20,
-  "window_days": 30,
-  "activity": 421,
-  "rank_score": 421,
-  "rank": 182,
+  "window_days": 390,
+  "activity": 31269,
+  "rank_score": 31269,
+  "rank": 880,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 182,
+  "prev_score": 421.0,
+  "rank_delta": -698,
+  "score_delta": 30848.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 182,
       "s": 421.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 880,
+      "s": 31269.0
     }
   ]
 }

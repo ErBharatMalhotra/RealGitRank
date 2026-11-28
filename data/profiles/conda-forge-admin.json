@@ -1,32 +1,28 @@
 {
   "username": "conda-forge-admin",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 49,
-  "merged_prs": 8,
-  "closed_issues": 3,
+  "primary_language": "Python",
+  "total_pushes": 36545,
+  "merged_prs": 566,
+  "closed_issues": 139,
   "pr_reviews": 0,
-  "issue_comments": 108,
+  "issue_comments": 25415,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 30,
-  "activity": 168,
-  "rank_score": 168,
-  "rank": 785,
+  "active_days": 17,
+  "window_days": 390,
+  "activity": 62665,
+  "rank_score": 62665,
+  "rank": 441,
   "avatar_url": "https://avatars.githubusercontent.com/u/16698198?u=156fb2547ff82d3c8efb713566634defbf79de01&v=4",
   "bio": "Please ping @conda-forge/core to contact.",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
   "counted_merges": [
     {
       "repo": "conda-forge/ada-py-feedstock",
-      "prs": 1
-    },
-    {
-      "repo": "conda-forge/conda-deny-feedstock",
       "prs": 1
     },
     {
@@ -54,11 +50,20 @@
       "prs": 1
     }
   ],
+  "prev_rank": 785,
+  "prev_score": 168.0,
+  "rank_delta": 344,
+  "score_delta": 62497.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 785,
       "s": 168.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 441,
+      "s": 62665.0
     }
   ]
 }

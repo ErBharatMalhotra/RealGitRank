@@ -1,0 +1,30 @@
+{
+  "username": "astarawork",
+  "country": "",
+  "primary_language": "Java",
+  "total_pushes": 32288,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 14,
+  "window_days": 390,
+  "activity": 32288,
+  "rank_score": 32288,
+  "rank": 839,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 839,
+      "s": 32288.0
+    }
+  ]
+}

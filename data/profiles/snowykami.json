@@ -1,0 +1,36 @@
+{
+  "username": "snowykami",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 52181,
+  "merged_prs": 3,
+  "closed_issues": 4,
+  "pr_reviews": 3,
+  "issue_comments": 6,
+  "releases": 0,
+  "active_days": 2,
+  "window_days": 390,
+  "activity": 52197,
+  "rank_score": 52197,
+  "rank": 518,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "LiteyukiStudio/luna-devops",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 518,
+      "s": 52197.0
+    }
+  ]
+}

@@ -2,29 +2,38 @@
   "username": "davidfue",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 507,
+  "total_pushes": 353654,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 507,
-  "rank_score": 507,
-  "rank": 138,
+  "window_days": 390,
+  "activity": 353654,
+  "rank_score": 353654,
+  "rank": 42,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 138,
+  "prev_score": 507.0,
+  "rank_delta": 96,
+  "score_delta": 353147.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 138,
       "s": 507.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 42,
+      "s": 353654.0
     }
   ]
 }

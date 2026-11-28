@@ -1,0 +1,36 @@
+{
+  "username": "stdlib-bot",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 30152,
+  "merged_prs": 102,
+  "closed_issues": 2,
+  "pr_reviews": 6,
+  "issue_comments": 1669,
+  "releases": 0,
+  "active_days": 6,
+  "window_days": 390,
+  "activity": 31931,
+  "rank_score": 31931,
+  "rank": 854,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "stdlib-js/stdlib",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 854,
+      "s": 31931.0
+    }
+  ]
+}

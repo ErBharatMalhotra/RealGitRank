@@ -2,29 +2,38 @@
   "username": "08electricaldata",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 170,
+  "total_pushes": 44544,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 19,
-  "window_days": 30,
-  "activity": 170,
-  "rank_score": 170,
-  "rank": 775,
+  "window_days": 390,
+  "activity": 44544,
+  "rank_score": 44544,
+  "rank": 603,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 775,
+  "prev_score": 170.0,
+  "rank_delta": 172,
+  "score_delta": 44374.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 775,
       "s": 170.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 603,
+      "s": 44544.0
     }
   ]
 }

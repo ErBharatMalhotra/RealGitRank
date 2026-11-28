@@ -1,0 +1,30 @@
+{
+  "username": "MultichartsScannerDataChecker",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 93900,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 17,
+  "window_days": 390,
+  "activity": 93900,
+  "rank_score": 93900,
+  "rank": 280,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 280,
+      "s": 93900.0
+    }
+  ]
+}

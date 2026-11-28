@@ -1,0 +1,30 @@
+{
+  "username": "xim2016",
+  "country": "",
+  "primary_language": "Jupyter Notebook",
+  "total_pushes": 100599,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 100599,
+  "rank_score": 100599,
+  "rank": 252,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 252,
+      "s": 100599.0
+    }
+  ]
+}

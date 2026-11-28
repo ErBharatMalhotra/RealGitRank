@@ -1,0 +1,30 @@
+{
+  "username": "Charlestangwei",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 99732,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 370,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 100102,
+  "rank_score": 100102,
+  "rank": 253,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 253,
+      "s": 100102.0
+    }
+  ]
+}

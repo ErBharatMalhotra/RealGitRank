@@ -2,29 +2,38 @@
   "username": "TheHotCodes",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 456,
+  "total_pushes": 191001,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 30,
-  "activity": 456,
-  "rank_score": 456,
-  "rank": 164,
+  "active_days": 13,
+  "window_days": 390,
+  "activity": 191001,
+  "rank_score": 191001,
+  "rank": 100,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 164,
+  "prev_score": 456.0,
+  "rank_delta": 64,
+  "score_delta": 190545.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 164,
       "s": 456.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 100,
+      "s": 191001.0
     }
   ]
 }

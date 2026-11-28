@@ -1,0 +1,30 @@
+{
+  "username": "dead-hostsbot",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 42086,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 6,
+  "window_days": 390,
+  "activity": 42086,
+  "rank_score": 42086,
+  "rank": 636,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 636,
+      "s": 42086.0
+    }
+  ]
+}

@@ -2,29 +2,38 @@
   "username": "mm2d3d",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 312,
+  "total_pushes": 241946,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 21,
-  "window_days": 30,
-  "activity": 312,
-  "rank_score": 312,
-  "rank": 278,
+  "window_days": 390,
+  "activity": 241946,
+  "rank_score": 241946,
+  "rank": 76,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 278,
+  "prev_score": 312.0,
+  "rank_delta": 202,
+  "score_delta": 241634.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 278,
       "s": 312.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 76,
+      "s": 241946.0
     }
   ]
 }

@@ -1,30 +1,39 @@
 {
   "username": "SeanFDZ",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 149,
+  "primary_language": "Python",
+  "total_pushes": 89613,
   "merged_prs": 0,
-  "closed_issues": 0,
+  "closed_issues": 1,
   "pr_reviews": 0,
-  "issue_comments": 0,
-  "releases": 0,
+  "issue_comments": 1,
+  "releases": 1,
   "active_days": 18,
-  "window_days": 30,
-  "activity": 149,
-  "rank_score": 149,
-  "rank": 900,
+  "window_days": 390,
+  "activity": 89616,
+  "rank_score": 89616,
+  "rank": 302,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 900,
+  "prev_score": 149.0,
+  "rank_delta": 598,
+  "score_delta": 89467.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 900,
       "s": 149.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 302,
+      "s": 89616.0
     }
   ]
 }

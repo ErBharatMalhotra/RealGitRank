@@ -1,0 +1,30 @@
+{
+  "username": "WorldMarket-dtb",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 232757,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 7,
+  "active_days": 9,
+  "window_days": 390,
+  "activity": 232764,
+  "rank_score": 232764,
+  "rank": 78,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 78,
+      "s": 232764.0
+    }
+  ]
+}

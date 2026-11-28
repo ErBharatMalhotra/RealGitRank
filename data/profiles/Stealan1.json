@@ -1,0 +1,30 @@
+{
+  "username": "Stealan1",
+  "country": "",
+  "primary_language": "TypeScript",
+  "total_pushes": 111430,
+  "merged_prs": 4,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 13,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 111447,
+  "rank_score": 111447,
+  "rank": 221,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 221,
+      "s": 111447.0
+    }
+  ]
+}

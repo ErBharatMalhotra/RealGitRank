@@ -1,30 +1,39 @@
 {
   "username": "Atingaii",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 485,
+  "primary_language": "HTML",
+  "total_pushes": 32937,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 16,
-  "window_days": 30,
-  "activity": 485,
-  "rank_score": 485,
-  "rank": 147,
+  "window_days": 390,
+  "activity": 32937,
+  "rank_score": 32937,
+  "rank": 817,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 147,
+  "prev_score": 485.0,
+  "rank_delta": -670,
+  "score_delta": 32452.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 147,
       "s": 485.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 817,
+      "s": 32937.0
     }
   ]
 }

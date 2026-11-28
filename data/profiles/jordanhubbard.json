@@ -1,0 +1,56 @@
+{
+  "username": "jordanhubbard",
+  "country": "",
+  "primary_language": "C",
+  "total_pushes": 84913,
+  "merged_prs": 150,
+  "closed_issues": 48,
+  "pr_reviews": 16,
+  "issue_comments": 142,
+  "releases": 57,
+  "active_days": 16,
+  "window_days": 390,
+  "activity": 85326,
+  "rank_score": 85326,
+  "rank": 314,
+  "avatar_url": "https://avatars.githubusercontent.com/u/5066252?u=46b3f82624645dbb1bb377deaeddbc068c460112&v=4",
+  "bio": "I wrote some code once",
+  "company": "NVIDIA",
+  "location": "Santa Cruz",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "jordanhubbard/literate-ai",
+      "prs": 4
+    },
+    {
+      "repo": "jordanhubbard/mac",
+      "prs": 4
+    },
+    {
+      "repo": "jordanhubbard/Aviation",
+      "prs": 2
+    },
+    {
+      "repo": "jordanhubbard/webmux",
+      "prs": 2
+    },
+    {
+      "repo": "jordanhubbard/daemonarchy",
+      "prs": 1
+    },
+    {
+      "repo": "jordanhubbard/daemonarchy-src",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 314,
+      "s": 85326.0
+    }
+  ]
+}

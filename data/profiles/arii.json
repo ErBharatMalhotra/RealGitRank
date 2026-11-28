@@ -1,0 +1,48 @@
+{
+  "username": "arii",
+  "country": "United States",
+  "primary_language": "TypeScript",
+  "total_pushes": 17993,
+  "merged_prs": 367,
+  "closed_issues": 1973,
+  "pr_reviews": 198,
+  "issue_comments": 13637,
+  "releases": 6,
+  "active_days": 16,
+  "window_days": 390,
+  "activity": 34174,
+  "rank_score": 34174,
+  "rank": 791,
+  "avatar_url": "https://avatars.githubusercontent.com/u/342438?u=71ffcfd3015ef996e423bc9abaa77f3bb2b928e7&v=4",
+  "bio": "I'm a roboticist who likes writing open source software. \r\n",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "arii/remote-server",
+      "prs": 11
+    },
+    {
+      "repo": "arii/boomtick",
+      "prs": 3
+    },
+    {
+      "repo": "arii/portfolio",
+      "prs": 1
+    },
+    {
+      "repo": "arii/sf-promises",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 791,
+      "s": 34174.0
+    }
+  ]
+}

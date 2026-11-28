@@ -1,30 +1,39 @@
 {
   "username": "broryda",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 1267,
+  "primary_language": "TypeScript",
+  "total_pushes": 176411,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 1267,
-  "rank_score": 1267,
-  "rank": 34,
+  "window_days": 390,
+  "activity": 176411,
+  "rank_score": 176411,
+  "rank": 124,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 34,
+  "prev_score": 1267.0,
+  "rank_delta": -90,
+  "score_delta": 175144.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 34,
       "s": 1267.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 124,
+      "s": 176411.0
     }
   ]
 }

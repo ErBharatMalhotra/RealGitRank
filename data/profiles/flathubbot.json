@@ -1,0 +1,72 @@
+{
+  "username": "flathubbot",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 570,
+  "merged_prs": 1310,
+  "closed_issues": 95,
+  "pr_reviews": 0,
+  "issue_comments": 34815,
+  "releases": 0,
+  "active_days": 10,
+  "window_days": 390,
+  "activity": 36790,
+  "rank_score": 36790,
+  "rank": 709,
+  "avatar_url": "https://avatars.githubusercontent.com/u/45397632?u=ab98a0fcff77248c3afe39d178c5c5b8d896e9de&v=4",
+  "bio": "I'm a bot, *bleep*",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "flathub/com.discordapp.Discord",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/io.github.pemsley.Alexandria",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/io.github.quodlibet.ExFalso",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/io.github.slgobinath.SafeEyes",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/io.github.yairm210.unciv",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/io.gitlab.coolreader_ng.crqt-ng",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/org.b3log.siyuan",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/org.freac.freac",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/org.kde.kompare",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 709,
+      "s": 36790.0
+    }
+  ]
+}

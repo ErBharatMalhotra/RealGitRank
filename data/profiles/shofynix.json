@@ -2,29 +2,38 @@
   "username": "shofynix",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 1067,
+  "total_pushes": 61732,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 1067,
-  "rank_score": 1067,
-  "rank": 45,
+  "window_days": 390,
+  "activity": 61732,
+  "rank_score": 61732,
+  "rank": 449,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 45,
+  "prev_score": 1067.0,
+  "rank_delta": -404,
+  "score_delta": 60665.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 45,
       "s": 1067.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 449,
+      "s": 61732.0
     }
   ]
 }

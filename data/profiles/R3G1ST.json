@@ -1,0 +1,30 @@
+{
+  "username": "R3G1ST",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 57488,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 5,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 57493,
+  "rank_score": 57493,
+  "rank": 477,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 477,
+      "s": 57493.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "username": "ohlitmybad",
+  "country": "",
+  "primary_language": "HTML",
+  "total_pushes": 40645,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 2,
+  "window_days": 390,
+  "activity": 40645,
+  "rank_score": 40645,
+  "rank": 654,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 654,
+      "s": 40645.0
+    }
+  ]
+}

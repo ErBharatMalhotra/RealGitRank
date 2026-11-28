@@ -1,0 +1,36 @@
+{
+  "username": "claude89757",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 66810,
+  "merged_prs": 11,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 23,
+  "releases": 0,
+  "active_days": 15,
+  "window_days": 390,
+  "activity": 66844,
+  "rank_score": 66844,
+  "rank": 407,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "claude89757/zacks-court",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 407,
+      "s": 66844.0
+    }
+  ]
+}

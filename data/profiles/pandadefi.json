@@ -1,0 +1,30 @@
+{
+  "username": "pandadefi",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 263870,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 5,
+  "issue_comments": 3,
+  "releases": 0,
+  "active_days": 7,
+  "window_days": 390,
+  "activity": 263878,
+  "rank_score": 263878,
+  "rank": 65,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 65,
+      "s": 263878.0
+    }
+  ]
+}

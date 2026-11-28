@@ -1,0 +1,30 @@
+{
+  "username": "charifield",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 44063,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 2,
+  "releases": 24,
+  "active_days": 2,
+  "window_days": 390,
+  "activity": 44089,
+  "rank_score": 44089,
+  "rank": 613,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 613,
+      "s": 44089.0
+    }
+  ]
+}

@@ -2,29 +2,38 @@
   "username": "aisaf8873",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 663,
+  "total_pushes": 413346,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 663,
-  "rank_score": 663,
-  "rank": 102,
+  "window_days": 390,
+  "activity": 413346,
+  "rank_score": 413346,
+  "rank": 31,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 102,
+  "prev_score": 663.0,
+  "rank_delta": 71,
+  "score_delta": 412683.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 102,
       "s": 663.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 31,
+      "s": 413346.0
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "username": "genkin-he",
+  "country": "",
+  "primary_language": "Ruby",
+  "total_pushes": 35851,
+  "merged_prs": 1,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 13,
+  "window_days": 390,
+  "activity": 35852,
+  "rank_score": 35852,
+  "rank": 729,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 729,
+      "s": 35852.0
+    }
+  ]
+}

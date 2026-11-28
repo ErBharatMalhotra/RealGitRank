@@ -1,0 +1,30 @@
+{
+  "username": "ql-owo-lp",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 28718,
+  "merged_prs": 766,
+  "closed_issues": 75,
+  "pr_reviews": 2,
+  "issue_comments": 27070,
+  "releases": 2,
+  "active_days": 1,
+  "window_days": 390,
+  "activity": 56633,
+  "rank_score": 56633,
+  "rank": 482,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 482,
+      "s": 56633.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "username": "racingmodel",
+  "country": "",
+  "primary_language": "HTML",
+  "total_pushes": 43695,
+  "merged_prs": 1,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 4,
+  "window_days": 390,
+  "activity": 43696,
+  "rank_score": 43696,
+  "rank": 617,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "racingmodel/nfl-2026-visualizer",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 617,
+      "s": 43696.0
+    }
+  ]
+}

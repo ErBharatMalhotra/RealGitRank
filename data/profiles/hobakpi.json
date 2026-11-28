@@ -2,29 +2,38 @@
   "username": "hobakpi",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 731,
+  "total_pushes": 582396,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 22,
-  "window_days": 30,
-  "activity": 731,
-  "rank_score": 731,
-  "rank": 86,
+  "window_days": 390,
+  "activity": 582396,
+  "rank_score": 582396,
+  "rank": 16,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 86,
+  "prev_score": 731.0,
+  "rank_delta": 70,
+  "score_delta": 581665.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 86,
       "s": 731.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 16,
+      "s": 582396.0
     }
   ]
 }

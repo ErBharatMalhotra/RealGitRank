@@ -1,0 +1,36 @@
+{
+  "username": "tdjager",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 133605,
+  "merged_prs": 37,
+  "closed_issues": 1,
+  "pr_reviews": 44,
+  "issue_comments": 26,
+  "releases": 0,
+  "active_days": 4,
+  "window_days": 390,
+  "activity": 133713,
+  "rank_score": 133713,
+  "rank": 172,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "counted_merges": [
+    {
+      "repo": "NederlandseDigitaleDienst/regelrecht",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 172,
+      "s": 133713.0
+    }
+  ]
+}

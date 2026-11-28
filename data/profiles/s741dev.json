@@ -2,29 +2,38 @@
   "username": "s741dev",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 315,
+  "total_pushes": 391340,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 17,
-  "window_days": 30,
-  "activity": 315,
-  "rank_score": 315,
-  "rank": 275,
+  "window_days": 390,
+  "activity": 391340,
+  "rank_score": 391340,
+  "rank": 34,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 275,
+  "prev_score": 315.0,
+  "rank_delta": 241,
+  "score_delta": 391025.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 275,
       "s": 315.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 34,
+      "s": 391340.0
     }
   ]
 }

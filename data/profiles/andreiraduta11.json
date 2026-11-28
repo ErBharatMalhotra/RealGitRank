@@ -1,0 +1,30 @@
+{
+  "username": "andreiraduta11",
+  "country": "",
+  "primary_language": "Python",
+  "total_pushes": 45139,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 45139,
+  "rank_score": 45139,
+  "rank": 596,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 596,
+      "s": 45139.0
+    }
+  ]
+}

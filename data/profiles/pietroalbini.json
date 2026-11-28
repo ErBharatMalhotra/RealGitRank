@@ -1,0 +1,30 @@
+{
+  "username": "pietroalbini",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 81252,
+  "merged_prs": 1,
+  "closed_issues": 2,
+  "pr_reviews": 9,
+  "issue_comments": 3,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 390,
+  "activity": 81267,
+  "rank_score": 81267,
+  "rank": 331,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 331,
+      "s": 81267.0
+    }
+  ]
+}

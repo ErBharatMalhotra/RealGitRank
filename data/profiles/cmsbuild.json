@@ -1,0 +1,30 @@
+{
+  "username": "cmsbuild",
+  "country": "",
+  "primary_language": "C++",
+  "total_pushes": 33438,
+  "merged_prs": 6,
+  "closed_issues": 205,
+  "pr_reviews": 0,
+  "issue_comments": 4080,
+  "releases": 8,
+  "active_days": 15,
+  "window_days": 390,
+  "activity": 37737,
+  "rank_score": 37737,
+  "rank": 699,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "history": [
+    {
+      "d": "2026-11-28",
+      "r": 699,
+      "s": 37737.0
+    }
+  ]
+}

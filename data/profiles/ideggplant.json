@@ -1,30 +1,39 @@
 {
   "username": "ideggplant",
   "country": "",
-  "primary_language": "Unknown",
-  "total_pushes": 496,
+  "primary_language": "HTML",
+  "total_pushes": 71105,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 30,
-  "activity": 496,
-  "rank_score": 496,
-  "rank": 142,
+  "active_days": 5,
+  "window_days": 390,
+  "activity": 71105,
+  "rank_score": 71105,
+  "rank": 374,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2026-10-01",
-  "window_end": "2026-11-24",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-27",
+  "prev_rank": 142,
+  "prev_score": 496.0,
+  "rank_delta": -232,
+  "score_delta": 70609.0,
   "history": [
     {
       "d": "2026-11-26",
       "r": 142,
       "s": 496.0
+    },
+    {
+      "d": "2026-11-28",
+      "r": 374,
+      "s": 71105.0
     }
   ]
 }
