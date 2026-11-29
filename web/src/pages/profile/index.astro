@@ -83,6 +83,19 @@
         }
       }
 
+      // Search shards are gzip files (.json.gz) to keep the published site inside
+      // the GitHub Pages size limit.
+      async function fetchShard(key) {
+        try {
+          const r = await fetch(`/data/search/${key}.json.gz`);
+          if (!r.ok || typeof DecompressionStream === 'undefined') return null;
+          const rows = await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
+          return Array.isArray(rows) ? rows : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
       // Everyone outside the pre-built top-1,000 profiles lives in the leaderboard
       // chunks. The search bucket gives the exact page pointer (listed accounts
       // have no rank but do have a page), so a profile never scans the board.
@@ -97,7 +110,7 @@
       }
 
       async function locate(username) {
-        const rows = await fetchJSON(`/data/search/${searchBucket(username)}.json`);
+        const rows = await fetchShard(searchBucket(username));
         if (!Array.isArray(rows)) return null;
         const want = username.toLowerCase();
         const hit = rows.find((r) => String(r[0]).toLowerCase() === want);

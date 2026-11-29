@@ -102,7 +102,10 @@
         if (!bucketCache.has(key)) {
           bucketCache.set(key, (async () => {
             try {
-              const rows = await (await fetch(`/data/search/${key}.json`)).json();
+              const res = await fetch(`/data/search/${key}.json.gz`);
+              if (!res.ok || typeof DecompressionStream === 'undefined') return [];
+              const rows = await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).json();
+              if (!Array.isArray(rows)) return [];
               return rows.map((row) => ({
                 username: row[0],
                 rank: Number.isFinite(row[1]) ? row[1] : null,

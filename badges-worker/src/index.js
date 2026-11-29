@@ -45,11 +45,14 @@ async function loadBucket(key) {
   }
   let rows;
   try {
-    const res = await fetch(`${ORIGIN}/data/search/${key}.json`, {
+    // Shards are gzip files at rest, so the worker decompresses too. Without
+    // DecompressionStream the badge still renders its NOT FOUND state rather
+    // than failing the request.
+    const res = await fetch(`${ORIGIN}/data/search/${key}.json.gz`, {
       cf: { cacheEverything: true, cacheTtl: BUCKET_CACHE_TTL },
     });
-    if (!res.ok) return null;
-    rows = await res.json();
+    if (!res.ok || typeof DecompressionStream === "undefined") return null;
+    rows = await new Response(res.body.pipeThrough(new DecompressionStream("gzip"))).json();
   } catch (_) {
     return null;
   }
@@ -187,7 +190,7 @@ async function handle(request) {
         out.error = `caches: ${error.message}`;
       }
       try {
-        const res = await fetch(`${ORIGIN}/data/search/ma.json`, { cf: { cacheEverything: true, cacheTtl: 60 } });
+        const res = await fetch(`${ORIGIN}/data/search/ma.json.gz`, { cf: { cacheEverything: true, cacheTtl: 60 } });
         out.bucket = res.status;
         if (res.ok) {
           const rows = await res.json();

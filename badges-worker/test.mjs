@@ -1,6 +1,7 @@
 // Local check without wrangler: stubs fetch and exercises the three badge
 // states, explicit ranked/listed records, caching headers, and the not-found path.
 import assert from "node:assert/strict";
+import { gzipSync } from "node:zlib";
 import worker from "./src/index.js";
 
 const BUCKET = [
@@ -16,7 +17,8 @@ globalThis.fetch = async (url) => {
   if (!href.startsWith("https://realgitrank.bharatdn.com/data/search/")) {
     throw new Error(`unexpected fetch ${href}`);
   }
-  return new Response(JSON.stringify(BUCKET), { status: 200 });
+  // Shards are gzip files at rest (`<key>.json.gz`).
+  return new Response(gzipSync(JSON.stringify(BUCKET)), { status: 200 });
 };
 
 const call = (path) => worker.fetch(new Request(`https://badges.example${path}`));

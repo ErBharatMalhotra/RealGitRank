@@ -10,18 +10,21 @@ Three public layers are written here:
 * ``chunks/page_<n>.json`` — the *listed* board: every detailed row (top 50,000)
   in pages of 250. The long tail is **not** published page by page: at 21.8M
   rows that is ~1.8 GB and would break the 1 GB Pages limit.
-* ``search/<two chars>.json`` — a prefix-sharded ``[username, rank, score,
-  state, page]`` index covering *every* ranked account. Bucket keys are the
-  first two lower-case alphanumerics (``ab.json`` … ``99.json``, plus ``a_`` for
-  one-character names and ``_`` for anything else), so each shard stays around a
-  few hundred kilobytes gzipped instead of the tens of megabytes a one-character
-  bucket reaches at this population. ``page`` is the listed page pointer, and 0
-  for a tail row (it has no page of its own). The tail is streamed from disk, so
-  the process never holds 21.8M rows in memory.
+* ``search/<two chars>.json.gz`` — a gzip-compressed prefix index
+  ``[username, rank, score, state, page]`` covering *every* ranked account.
+  Bucket keys are the first two lower-case alphanumerics (``ab`` … ``99``, plus
+  ``a_`` for one-letter names and ``_`` for anything else), so each shard stays
+  small instead of the tens of megabytes a one-character bucket reaches at this
+  population. Gzip matters: 21.8M rows are ~940 MB as plain JSON, and GitHub
+  Pages rejects a site over 1 GB. Browsers decompress with
+  ``DecompressionStream``; the badge Worker does the same. ``page`` is the listed
+  page pointer, and 0 for a tail row (it has no page of its own). The tail is
+  streamed from disk, so the process never holds 21.8M rows in memory.
 * ``search/names.json`` — ``[username, rank]`` for the listed board so a
   substring search ("bharat" finding "ErBharatMalhotra") can reach every listed
   user, not just the rows the table has already loaded.
 """
+import gzip
 import json
 import os
 import sys
@@ -241,7 +244,12 @@ def _write_listed_chunks(rows):
 
 
 class _ShardWriter:
-    """Append JSON rows to hundreds of two-character shard files, one pass."""
+    """Append JSON rows to two-character shard files, one pass, gzip-compressed.
+
+    Shards are gzipped at rest (`<key>.json.gz`): the whole search layer is
+    ~940 MB plain at 21.8M rows, which does not fit the 1 GB Pages limit, and
+    gzip brings it to roughly a tenth of that.
+    """
 
     def __init__(self, directory):
         self.directory = directory
@@ -251,7 +259,10 @@ class _ShardWriter:
     def add(self, key, row):
         handle = self.handles.get(key)
         if handle is None:
-            handle = open(os.path.join(self.directory, f"{key}.json"), "w", encoding="utf-8")
+            handle = gzip.open(
+                os.path.join(self.directory, f"{key}.json.gz"),
+                "wt", encoding="utf-8", compresslevel=9,
+            )
             handle.write("[")
             self.handles[key] = handle
         if self.started.get(key):
@@ -291,7 +302,7 @@ def main():
     search_dir = os.path.join(PUBLIC_DATA, "search")
     os.makedirs(search_dir, exist_ok=True)
     for old in os.listdir(search_dir):
-        if old.endswith(".json"):
+        if old.endswith(".json") or old.endswith(".json.gz"):
             os.remove(os.path.join(search_dir, old))
 
     shards = _ShardWriter(search_dir)
@@ -352,7 +363,7 @@ def main():
     print(
         f"Chunks: {pages} listed pages x {CHUNK_SIZE} = {listed_count} listed users, "
         f"{total} ranked total ({tail_count} tail), "
-        f"{len(buckets)} two-character search shards, "
+        f"{len(buckets)} two-character gzip shards, "
         f"name index: {listed_count} (classification fields stripped)"
     )
 

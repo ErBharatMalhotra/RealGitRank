@@ -180,7 +180,7 @@
         <option value="unknown">Unknown (not enriched)</option>
       </select>
     </div>
-    <p class="qnote">Typing the start of a username searches the whole board; a match inside the name covers the top 50,000. Press <code>Enter</code> to open any username directly, or use <code>/profile/?u=username</code>. Follower tiers use GitHub follower counts, which are enriched for the top 50,000 only — everyone else is <strong>Unknown</strong>, not 0 followers.</p>
+    <p class="qnote">Suggestions cover the top 50,000; press <code>Enter</code> to open any username, including the 21.8M long tail (the profile page looks up the exact shard). Follower tiers use GitHub follower counts, which are enriched for the top 50,000 only — everyone else is <strong>Unknown</strong>, not 0 followers.</p>
     <div class="stats" id="stats">Loading...</div>
     <div class="tablewrap">
     <table id="tbl">
@@ -213,7 +213,6 @@
       const loadmore = document.getElementById('loadmore');
       const qres = document.getElementById('qres');
       let nameIndex = null;
-      const bucketCache = new Map();
       let searchSeq = 0;
 
       // The table only holds the pages loaded so far, so a name in the rest of the
@@ -229,26 +228,11 @@
         return nameIndex;
       }
 
-      // Two-character shards (676 files, ~90 KB gzipped each) hold every ranked
-      // developer, so a prefix lookup reaches the whole 21.8M board without
-      // shipping it. names.json supplies the "contains" matches for the listed
-      // top 50k.
-      function bucketKey(name) {
-        const value = String(name || '').trim().toLowerCase();
-        const a = value.slice(0, 1);
-        const b = value.slice(1, 2);
-        if (!/[a-z0-9]/.test(a)) return '_';
-        return /[a-z0-9]/.test(b) ? a + b : `${a}_`;
-      }
-
-      function loadBucket(key) {
-        if (!bucketCache.has(key)) {
-          bucketCache.set(key, fetch(`/data/search/${key}.json`)
-            .then((r) => (r.ok ? r.json() : []))
-            .catch(() => []));
-        }
-        return bucketCache.get(key);
-      }
+      // Suggestions come from the listed name index only (~1 MB, the top 50k).
+      // The full 21.8M board lives in two-character gzip shards: fetching one
+      // per keystroke would mean up to several megabytes on a phone, so the
+      // shard is fetched once, on the profile page, when a username is opened.
+      // Pressing Enter opens any username, listed or long tail.
 
       function renderRemote(v) {
         const seq = ++searchSeq;
@@ -257,24 +241,18 @@
           qres.innerHTML = '';
           return;
         }
-        Promise.all([loadNameIndex(), loadBucket(bucketKey(v))]).then(([names, bucket]) => {
+        loadNameIndex().then((names) => {
           if (seq !== searchSeq) return;
           const seen = new Set();
           const hits = [];
-          const add = (name, rank, state, prefix) => {
+          const add = (name, rank, prefix) => {
             const key = String(name).toLowerCase();
             if (seen.has(key) || hits.length === 30) return;
             seen.add(key);
-            hits.push({ name, rank, state: state || (rank ? 'ranked' : 'listed'), prefix });
+            hits.push({ name, rank, state: rank ? 'ranked' : 'listed', prefix });
           };
-          // New buckets carry [username, rank, score, state, page]; listed rows
-          // have rank null on purpose. Old 3-field rows still work.
-          for (const row of bucket) {
-            const [name, rank, , state] = row;
-            if (String(name).toLowerCase().startsWith(v)) add(name, rank, state, true);
-          }
           for (const [name, rank] of names) {
-            if (String(name).toLowerCase().includes(v)) add(name, rank, 'ranked', false);
+            if (String(name).toLowerCase().includes(v)) add(name, rank, false);
           }
           // Typing the full login should always put that account first.
           hits.sort((a, b) => (b.name.toLowerCase() === v) - (a.name.toLowerCase() === v));
