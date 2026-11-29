@@ -1,5 +1,5 @@
 """GitHub GraphQL enrichment for top users: location, avatar, bio, orgs. Optional (needs GITHUB_TOKEN)."""
-import os, sys, json, time, urllib.request
+import os, sys, json, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 TOKEN = os.environ.get("GH_ENRICH_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -64,6 +64,119 @@ def gql_query(logins):
                 "repos_total": int((u.get("repositories") or {}).get("totalCount") or 0),
             }
     return result
+
+
+class RateLimited(Exception):
+    """GitHub asked us to stop; the cache stays valid for the next run."""
+
+
+def followers_query(logins):
+    """Followers only: one cheap field per user, so a batch does not blow the
+    GraphQL cost limit the way the full portfolio query does."""
+    if not TOKEN:
+        return {}
+    parts = []
+    for i, login in enumerate(logins):
+        safe = login.replace('"', '\\"')
+        parts.append(f'u{i}: user(login: "{safe}") {{ followers {{ totalCount }} }}')
+    query = "query { " + " ".join(parts) + " }"
+    body = json.dumps({"query": query}).encode()
+    req = urllib.request.Request(GQL_URL, data=body, headers={
+        "Authorization": f"Bearer {TOKEN}",
+        "Content-Type": "application/json",
+        "User-Agent": "RealGitRank/1.0",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            payload = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise RateLimited() from e
+        print(f"  GQL error: {e}")
+        return {}
+    except Exception as e:
+        print(f"  GQL error: {e}")
+        return {}
+    errors = payload.get("errors") or []
+    if any(str(err).lower().find("rate limit") >= 0 or err.get("type") == "RATE_LIMITED"
+           for err in errors):
+        raise RateLimited()
+    result = {}
+    for i, login in enumerate(logins):
+        u = (payload.get("data") or {}).get(f"u{i}")
+        if u:
+            result[login] = int((u.get("followers") or {}).get("totalCount") or 0)
+    return result
+
+
+def enrich_followers(top_n=50000, max_seconds=0, batch_sleep=0.35):
+    """Resumable follower counts for the top of the board.
+
+    Counts live in ``data/followers_cache.json`` (committed), so each run adds a
+    slice and a rate-limit stop never loses work. ``max_seconds=0`` means no
+    budget; CI passes a budget so the step cannot hang the job.
+    """
+    if not TOKEN:
+        print("No GITHUB_TOKEN — skipping follower enrichment")
+        return 0
+
+    with open("data/leaderboard.json", encoding="utf-8") as f:
+        lb = json.load(f)
+    cache_path = "data/followers_cache.json"
+    cache = {}
+    if os.path.exists(cache_path):
+        with open(cache_path, encoding="utf-8") as f:
+            cache = json.load(f)
+
+    top = sorted(lb, key=lambda x: x.get("rank") or 0)[:top_n]
+    to_fetch = [
+        u["username"] for u in top
+        if u.get("username") and u.get("followers") is None and u["username"] not in cache
+    ]
+    print(f"Follower enrichment: {len(to_fetch)} to fetch (cache: {len(cache)})")
+
+    started = time.time()
+    fetched = 0
+    for i in range(0, len(to_fetch), BATCH):
+        if max_seconds and time.time() - started > max_seconds:
+            print("  budget reached; stopping for this run")
+            break
+        batch = to_fetch[i:i + BATCH]
+        try:
+            res = followers_query(batch)
+        except RateLimited:
+            print("  rate limited; stopping for this run")
+            break
+        cache.update(res)
+        fetched += len(res)
+        if (i // BATCH) % 10 == 0:
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(cache, f, separators=(",", ":"))
+            print(f"  {min(i + BATCH, len(to_fetch))}/{len(to_fetch)} attempted, {fetched} fetched")
+        time.sleep(batch_sleep)
+
+    with open(cache_path, "w", encoding="utf-8") as f:
+        json.dump(cache, f, separators=(",", ":"))
+
+    applied = 0
+    for u in lb:
+        name = u.get("username")
+        if name in cache:
+            u["followers"] = cache[name]
+            applied += 1
+            prof_path = f"data/profiles/{name}.json"
+            if os.path.exists(prof_path):
+                with open(prof_path, encoding="utf-8") as f:
+                    prof = json.load(f)
+                prof["followers"] = cache[name]
+                with open(prof_path, "w", encoding="utf-8") as f:
+                    json.dump(prof, f, indent=2)
+
+    with open("data/leaderboard.json", "w", encoding="utf-8") as f:
+        json.dump(lb, f, indent=2)
+
+    print(f"Follower enrichment: fetched {fetched}, applied {applied}, cache {len(cache)}")
+    return fetched
 
 
 # Country extraction from free-text location

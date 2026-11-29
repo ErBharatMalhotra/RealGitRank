@@ -23,6 +23,10 @@ Two public layers are written here:
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from static_api import follower_tier
 
 CHUNK_SIZE = 250
 PUBLIC_DATA = "web/public/data"
@@ -36,7 +40,11 @@ SEARCH_BUCKETS = "abcdefghijklmnopqrstuvwxyz0123456789"
 
 
 def public_row(row):
-    return {k: v for k, v in row.items() if k not in HIDDEN_FIELDS}
+    out = {k: v for k, v in row.items() if k not in HIDDEN_FIELDS}
+    # A follower tier is a view filter, published only when the count is known.
+    if out.get("followers") is not None:
+        out["follower_tier"] = follower_tier(out["followers"])
+    return out
 
 
 def sanitize_profiles(directory):

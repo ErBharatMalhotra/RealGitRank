@@ -1,5 +1,5 @@
 """The public search layer carries an explicit state and the activity score."""
-from chunks import dedupe_rows, search_row
+from chunks import dedupe_rows, public_row, search_row
 
 
 def test_dedupe_keeps_best_rank():
@@ -24,3 +24,14 @@ def test_search_row_never_publishes_a_listed_state():
     assert search_row({"username": "dev", "rank": 800000, "rank_score": 1}, 3200) == [
         "dev", 800000, 1.0, "ranked", 3200,
     ]
+
+
+def test_public_row_adds_follower_tier_only_when_known():
+    assert public_row({"username": "a", "followers": 0})["follower_tier"] == "0"
+    assert public_row({"username": "b", "followers": 120})["follower_tier"] == "100+"
+    assert "follower_tier" not in public_row({"username": "c"})
+
+
+def test_public_row_strips_classification_fields():
+    out = public_row({"username": "d", "is_bot_classified": True, "bot_penalty": 1})
+    assert "is_bot_classified" not in out and "bot_penalty" not in out

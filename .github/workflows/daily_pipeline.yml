@@ -123,6 +123,14 @@ jobs:
           GH_ENRICH_TOKEN: ${{ secrets.GH_ENRICH_TOKEN }}
         run: python -c "import sys; sys.path.insert(0,'src/pipeline'); from enrich import enrich_language; enrich_language()" || echo "language enrichment skipped"
 
+      # Followers are the only signal behind the follower-tier filter. The full
+      # portfolio query is too heavy to batch at scale, so this cheap pass fills
+      # data/followers_cache.json over successive runs (committed, resumable).
+      - name: Enrich followers (cheap, resumable)
+        env:
+          GH_ENRICH_TOKEN: ${{ secrets.GH_ENRICH_TOKEN }}
+        run: python -c "import sys; sys.path.insert(0,'src/pipeline'); from enrich import enrich_followers; enrich_followers(max_seconds=1200)" || echo "followers enrichment skipped"
+
       - name: Publish coverage report
         run: python -m src.pipeline.coverage
 
