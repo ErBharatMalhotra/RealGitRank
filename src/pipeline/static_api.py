@@ -70,6 +70,7 @@ EXTRA_FIELDS = (
     "contributions_1y",
     "stars_total",
     "followers",
+    "follower_tier",
 )
 
 # Evidence details stay out of the leaderboard; only /api/user/<name>.json carries them.
@@ -101,6 +102,28 @@ def badge_url(username, rank):
     return f"{SITE}/badges/default.svg"
 
 
+FOLLOWER_TIERS = ((500, "500+"), (300, "300+"), (200, "200+"), (100, "100+"), (50, "50+"), (1, "1-49"))
+
+
+def follower_tier(followers):
+    """Bucket a known follower count; ``unknown`` when enrichment never ran.
+
+    This is a *view filter*, not a score band: the rank itself never uses it.
+    """
+    if followers is None:
+        return "unknown"
+    try:
+        count = int(followers)
+    except (TypeError, ValueError):
+        return "unknown"
+    if count <= 0:
+        return "0"
+    for floor, label in FOLLOWER_TIERS:
+        if count >= floor:
+            return label
+    return "1-49"
+
+
 def compact_user(entry, profile=None, include_heavy=False, has_profile=None):
     """Project a leaderboard row (plus optional profile extras) into the public schema.
 
@@ -113,6 +136,13 @@ def compact_user(entry, profile=None, include_heavy=False, has_profile=None):
     for key in fields:
         if key in entry and entry[key] not in (None, ""):
             record[key] = entry[key]
+    # Only published for enriched accounts. A missing tier means "not enriched",
+    # which the client shows as Unknown — never as 0 followers.
+    followers = entry.get("followers")
+    if followers is None:
+        followers = profile.get("followers")
+    if followers is not None:
+        record["follower_tier"] = follower_tier(followers)
     username = record.get("username") or entry.get("username") or ""
     record["username"] = username
     for key in EXTRA_FIELDS:

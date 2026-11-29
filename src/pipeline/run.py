@@ -70,8 +70,11 @@ def carried_profile_fields(username, old_by_name, old_profiles):
     # Portfolio context from enrichment (never part of the score): carried forward
     # so a run that cannot query the API does not lose it.
     for key in ("followers", "commits_1y", "contributions_1y", "stars_total", "repos_total"):
-        value = prev.get(key) or prof.get(key)
-        if value:
+        # None-aware: 0 is a real enriched value and must survive a re-run.
+        value = prev.get(key)
+        if value is None:
+            value = prof.get(key)
+        if value is not None:
             carried[key] = value
     return carried
 

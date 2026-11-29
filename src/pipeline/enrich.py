@@ -186,7 +186,9 @@ def enrich(top_n=50000, do_language=False):
             u["avatar_url"] = info.get("avatar_url", "")
             u["bio"] = info.get("bio", "")
             for key in ("followers", "commits_1y", "contributions_1y", "stars_total", "repos_total"):
-                if info.get(key):
+                # ``key in info`` (not truthiness): a real 0 followers / 0 commits
+                # must stay distinguishable from "not enriched".
+                if key in info:
                     u[key] = info[key]
             # Save avatar/bio to profile if exists
             prof_path = f"data/profiles/{u['username']}.json"
@@ -198,7 +200,7 @@ def enrich(top_n=50000, do_language=False):
                 prof["company"] = info.get("company", "")
                 prof["location"] = info.get("location", "")
                 for key in ("followers", "commits_1y", "contributions_1y", "stars_total", "repos_total"):
-                    if info.get(key):
+                    if key in info:
                         prof[key] = info[key]
                 if country:
                     prof["country"] = country

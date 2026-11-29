@@ -168,8 +168,19 @@
       </div>
       <select id="country"><option value="">All countries</option></select>
       <select id="lang"><option value="">All languages</option></select>
+      <select id="followerTier" title="GitHub followers, enriched for the top 50,000 only">
+        <option value="">All follower tiers</option>
+        <option value="0">0 followers</option>
+        <option value="1-49">1–49 followers</option>
+        <option value="50+">50+ followers</option>
+        <option value="100+">100+ followers</option>
+        <option value="200+">200+ followers</option>
+        <option value="300+">300+ followers</option>
+        <option value="500+">500+ followers</option>
+        <option value="unknown">Unknown (not enriched)</option>
+      </select>
     </div>
-    <p class="qnote">Typing the start of a username searches the whole board; a match inside the name covers the top 50,000. Press <code>Enter</code> to open any username directly, or use <code>/profile/?u=username</code>.</p>
+    <p class="qnote">Typing the start of a username searches the whole board; a match inside the name covers the top 50,000. Press <code>Enter</code> to open any username directly, or use <code>/profile/?u=username</code>. Follower tiers use GitHub follower counts, which are enriched for the top 50,000 only — everyone else is <strong>Unknown</strong>, not 0 followers.</p>
     <div class="stats" id="stats">Loading...</div>
     <div class="tablewrap">
     <table id="tbl">
@@ -197,6 +208,7 @@
       const q = document.getElementById('q');
       const countrySel = document.getElementById('country');
       const langSel = document.getElementById('lang');
+      const followerSel = document.getElementById('followerTier');
       const stats = document.getElementById('stats');
       const loadmore = document.getElementById('loadmore');
       const qres = document.getElementById('qres');
@@ -283,6 +295,7 @@
         tr.dataset.u = (u.username||'').toLowerCase();
         tr.dataset.c = (u.country||'').toLowerCase();
         tr.dataset.l = (u.primary_language||'').toLowerCase();
+        tr.dataset.f = u.follower_tier || 'unknown';
         const delta = typeof u.rank_delta === 'number' ? u.rank_delta : 0;
         const move = delta === 0 ? '' : `<span class="move ${delta > 0 ? 'up' : 'down'}" title="vs yesterday">${delta > 0 ? '▲' : '▼'}${Math.abs(delta)}</span>`;
         tr.innerHTML = `<td>${u.rank}${move}</td>
@@ -301,10 +314,12 @@
         const v = q.value.toLowerCase();
         const c = countrySel.value;
         const l = langSel.value;
+        const f = followerSel.value;
         let visible = 0;
         document.querySelectorAll('#tbl tbody tr').forEach(r => {
           const match = (r.dataset.u.includes(v) || r.dataset.c.includes(v) || r.dataset.l.includes(v))
-            && (!c || r.dataset.c === c) && (!l || r.dataset.l === l);
+            && (!c || r.dataset.c === c) && (!l || r.dataset.l === l)
+            && (!f || r.dataset.f === f);
           r.style.display = match ? '' : 'none';
           if (match) visible++;
         });
@@ -396,6 +411,7 @@
           <div class="metrics">
             <div class="metric"><b>${num(d.rank_score)}</b><span>Activity (12 mo)</span></div>
             <div class="metric"><b>${num(d.merged_prs)}</b><span>Merged PRs</span></div>
+            <div class="metric"><b>${num(d.followers)}</b><span>Followers</span></div>
             <div class="metric"><b>${num(d.active_days)}</b><span>Active days</span></div>
             <div class="metric"><b>${num(d.pr_reviews)}</b><span>Reviews</span></div>
             <div class="metric"><b>${num(d.commits_1y)}</b><span>Commits (1y)</span></div>
@@ -448,6 +464,7 @@
       q.addEventListener('input', applyFilter);
       countrySel.addEventListener('change', applyFilter);
       langSel.addEventListener('change', applyFilter);
+      followerSel.addEventListener('change', applyFilter);
 
       fetch('/data/chunks/index.json').then(r => r.json()).then(idx => {
         totalPages = idx.pages;
