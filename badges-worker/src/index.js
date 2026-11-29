@@ -45,14 +45,19 @@ async function loadBucket(key) {
   }
   let rows;
   try {
-    // Shards are gzip files at rest, so the worker decompresses too. Without
-    // DecompressionStream the badge still renders its NOT FOUND state rather
-    // than failing the request.
-    const res = await fetch(`${ORIGIN}/data/search/${key}.json.gz`, {
-      cf: { cacheEverything: true, cacheTtl: BUCKET_CACHE_TTL },
-    });
-    if (!res.ok || typeof DecompressionStream === "undefined") return null;
-    rows = await new Response(res.body.pipeThrough(new DecompressionStream("gzip"))).json();
+    // Shards are gzip files at rest, so the worker decompresses too. During a
+    // rollout the site and this worker can briefly disagree, so a missing
+    // `.json.gz` falls back to the older plain `.json` shard.
+    const cached = { cf: { cacheEverything: true, cacheTtl: BUCKET_CACHE_TTL } };
+    const gz = await fetch(`${ORIGIN}/data/search/${key}.json.gz`, cached);
+    if (gz.ok) {
+      if (typeof DecompressionStream === "undefined") return null;
+      rows = await new Response(gz.body.pipeThrough(new DecompressionStream("gzip"))).json();
+    } else {
+      const plain = await fetch(`${ORIGIN}/data/search/${key}.json`, cached);
+      if (!plain.ok) return null;
+      rows = await plain.json();
+    }
   } catch (_) {
     return null;
   }
@@ -192,8 +197,8 @@ async function handle(request) {
       try {
         const res = await fetch(`${ORIGIN}/data/search/ma.json.gz`, { cf: { cacheEverything: true, cacheTtl: 60 } });
         out.bucket = res.status;
-        if (res.ok) {
-          const rows = await res.json();
+        if (res.ok && typeof DecompressionStream !== "undefined") {
+          const rows = await new Response(res.body.pipeThrough(new DecompressionStream("gzip"))).json();
           out.rows = Array.isArray(rows) ? rows.length : -1;
         }
       } catch (error) {
