@@ -88,9 +88,13 @@
       const BUCKETS = 'abcdefghijklmnopqrstuvwxyz0123456789';
       const bucketCache = new Map();
 
+      // Two-character shards, matching the pipeline and the badge worker.
       function bucketOf(value) {
-        const first = String(value || '').trim().toLowerCase().slice(0, 1);
-        return BUCKETS.includes(first) ? first : 'other';
+        const v = String(value || '').trim().toLowerCase();
+        const a = v.slice(0, 1);
+        const b = v.slice(1, 2);
+        if (!BUCKETS.includes(a)) return '_';
+        return BUCKETS.includes(b) ? a + b : `${a}_`;
       }
 
       async function bucketUsers(value) {

@@ -37,6 +37,29 @@ DEFAULT_GATES = {
 HISTORY_LIMIT = 30
 
 
+MIN_USERS_TOTAL_PCT = 90.0
+
+
+def users_total_shrink(previous_total, total, min_pct=MIN_USERS_TOTAL_PCT):
+    """Return an error when the ranked board shrank past the allowed floor.
+
+    A site rebuild that loses the tail, or an ingest that silently drops hours,
+    used to publish a much smaller board and call it a successful day. Ten
+    percent leaves room for the monthly window roll-off (accounts whose only
+    activity was the month that just expired); a 21.8M -> 50k collapse is the
+    failure this exists for.
+    """
+    if not previous_total or not total:
+        return None
+    floor = previous_total * min_pct / 100.0
+    if total < floor:
+        return (
+            f"ranked users shrank: {total} < {floor:.0f} "
+            f"({min_pct:g}% of previous {previous_total})"
+        )
+    return None
+
+
 def load_gate_config(config_path=CONFIG_PATH):
     gates = dict(DEFAULT_GATES)
     if yaml is None or not os.path.exists(config_path):

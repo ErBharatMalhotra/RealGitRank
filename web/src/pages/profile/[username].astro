@@ -45,7 +45,7 @@ const activityTotal = activityComponents.reduce((sum, [, value]) => sum + (Numbe
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{username} — RealGitRank</title>
     <meta name="description" content={`RealGitRank profile for ${username}: score ${data.rank_score}, rank #${data.rank}.`} />
-    <link rel="canonical" href={`https://realgitrank.bharatdn.com/profile/${username}`} />
+    <link rel="canonical" href={`https://realgitrank.bharatdn.com/profile/${username}/`} />
     {import.meta.env.PUBLIC_GOATCOUNTER_CODE && (
       <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${import.meta.env.PUBLIC_GOATCOUNTER_CODE}.goatcounter.com/count`}></script>
     )}
@@ -54,7 +54,7 @@ const activityTotal = activityComponents.reduce((sum, [, value]) => sum + (Numbe
     <meta property="og:image" content={`https://realgitrank.bharatdn.com/badges/${username}.svg`} />
     <meta property="og:type" content="profile" />
     <meta name="twitter:card" content="summary" />
-    <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Person","name":username,"url":`https://realgitrank.bharatdn.com/profile/${username}`})} />
+    <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Person","name":username,"url":`https://realgitrank.bharatdn.com/profile/${username}/`})} />
     <style>
       :root { --bg: #0b0f19; --panel: #131a2b; --ink: #e8ecf4; --muted: #8a93a6; --accent: #f59e0b; --accent-2: #14b8a6; --line: #1f2740; }
       body { font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 28px 20px; background: var(--bg); color: var(--ink); }

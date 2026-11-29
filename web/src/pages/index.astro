@@ -229,13 +229,16 @@
         return nameIndex;
       }
 
-      // The prefix buckets hold every listed developer ([username, rank, score] per
-      // first character, ~0.3-1 MB gzipped each), so a prefix lookup reaches the
-      // long tail without shipping the whole board. names.json supplies the
-      // "contains" matches for the detailed top 50k.
+      // Two-character shards (676 files, ~90 KB gzipped each) hold every ranked
+      // developer, so a prefix lookup reaches the whole 21.8M board without
+      // shipping it. names.json supplies the "contains" matches for the listed
+      // top 50k.
       function bucketKey(name) {
-        const c = String(name || '').slice(0, 1).toLowerCase();
-        return /[a-z0-9]/.test(c) ? c : 'other';
+        const value = String(name || '').trim().toLowerCase();
+        const a = value.slice(0, 1);
+        const b = value.slice(1, 2);
+        if (!/[a-z0-9]/.test(a)) return '_';
+        return /[a-z0-9]/.test(b) ? a + b : `${a}_`;
       }
 
       function loadBucket(key) {

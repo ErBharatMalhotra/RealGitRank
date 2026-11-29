@@ -1,28 +1,29 @@
-"""Split the ranked list into paginated chunks and sanitize the public data dir.
+"""Split the ranked list into public pages and prefix-sharded search data.
 
 Everything under ``web/public/data`` is published on GitHub Pages, so internal
 scoring signals (per-account automation classification and penalties) must never
 reach that layer. The pipeline keeps them in ``data/leaderboard.json``; this
 module strips them from the copies the browser can download.
 
-Two public layers are written here:
+Three public layers are written here:
 
-* ``chunks/page_<n>.json`` — every user in the snapshot (detailed rows for the
-  top of the board, compact rows for the long tail), so nobody is missing from
-  the site.
-* ``search/<bucket>.json`` — a prefix-sharded ``[username, rank, score, state,
-  page]`` index. A single index would be tens of megabytes, so the browser
-  fetches only the bucket it needs while the user types. ``state`` is always
-  ``ranked`` under score v3: an account with no public activity in the 12-month
-  window is not published at all, so no row has to claim a rank it does not
-  have. The field stays in the schema so older clients keep working.
-* ``search/names.json`` — ``[username, rank]`` for the detailed board so a
-  substring search ("bharat" finding "ErBharatMalhotra") can reach every user on
-  it, not just the rows the table has already loaded.
+* ``chunks/page_<n>.json`` — the *listed* board: every detailed row (top 50,000)
+  in pages of 250. The long tail is **not** published page by page: at 21.8M
+  rows that is ~1.8 GB and would break the 1 GB Pages limit.
+* ``search/<two chars>.json`` — a prefix-sharded ``[username, rank, score,
+  state, page]`` index covering *every* ranked account. Bucket keys are the
+  first two lower-case alphanumerics (``ab.json`` … ``99.json``, plus ``a_`` for
+  one-character names and ``_`` for anything else), so each shard stays around a
+  few hundred kilobytes gzipped instead of the tens of megabytes a one-character
+  bucket reaches at this population. ``page`` is the listed page pointer, and 0
+  for a tail row (it has no page of its own). The tail is streamed from disk, so
+  the process never holds 21.8M rows in memory.
+* ``search/names.json`` — ``[username, rank]`` for the listed board so a
+  substring search ("bharat" finding "ErBharatMalhotra") can reach every listed
+  user, not just the rows the table has already loaded.
 """
 import json
 import os
-import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,12 +32,14 @@ from static_api import follower_tier
 CHUNK_SIZE = 250
 PUBLIC_DATA = "web/public/data"
 LONG_TAIL_PATH = "data/long_tail.json"
-SEARCH_SCHEMA = 3
+SEARCH_SCHEMA = 4
+BUCKET_LENGTH = 2
 
 # Never published: these describe a per-account judgement, not a score.
 HIDDEN_FIELDS = ("is_bot_classified", "is_human_verified", "bot_penalty", "bot_evidence")
 
 SEARCH_BUCKETS = "abcdefghijklmnopqrstuvwxyz0123456789"
+TAIL_BLOCK_BYTES = 1 << 20
 
 
 def public_row(row):
@@ -70,9 +73,17 @@ def sanitize_profiles(directory):
 
 
 def search_bucket(username):
-    """First lowercase alphanumeric character, else ``other``."""
-    key = (username or "")[:1].lower()
-    return key if key in SEARCH_BUCKETS else "other"
+    """First two lower-case alphanumerics, with ``_`` for a missing character.
+
+    ``ErBharatMalhotra`` -> ``er``, ``9lives`` -> ``9l``, ``x`` -> ``x_``, and
+    anything that does not start with a letter or digit -> ``_``.
+    """
+    name = (username or "").lower()
+    first = name[:1]
+    second = name[1:2]
+    if first not in SEARCH_BUCKETS:
+        return "_"
+    return first + (second if second and second in SEARCH_BUCKETS else "_")
 
 
 def dedupe_rows(rows):
@@ -80,8 +91,7 @@ def dedupe_rows(rows):
 
     ``data/long_tail.json`` survives across runs and can hold a user who has
     since moved into the detailed slice, which used to produce two ranks for the
-    same account. Ranks are still the pipeline's positional value here; only the
-    public search layer hides the rank of a listed account.
+    same account. Ranks are still the pipeline's positional value here.
     """
     best = {}
     for row in rows:
@@ -126,47 +136,147 @@ def ensure_tail(tail_count):
         )
 
 
-def load_rows():
-    """Detailed leaderboard rows plus the compact long tail, in rank order.
+def iter_tail_rows(path=LONG_TAIL_PATH, block_size=TAIL_BLOCK_BYTES):
+    """Yield the compact long tail row by row without materialising it.
 
-    Returns ``(rows, detailed_count, tail_count)`` so callers can bound the
-    substring index and detect a missing tail.
+    The tail is a JSON array of either objects (older runs) or
+    ``[username, rank, score]`` arrays (current runs). Reading 1.8 GB with
+    ``json.load`` needed a second full copy of the board in RAM, which is what
+    got the runner killed; ``raw_decode`` over a sliding window keeps memory at
+    one block plus one row.
+    """
+    decoder = json.JSONDecoder()
+    try:
+        handle = open(path, encoding="utf-8")
+    except OSError:
+        return
+    with handle:
+        buf = ""
+        pos = 0
+        started = False
+        while True:
+            if pos >= len(buf):
+                more = handle.read(block_size)
+                if not more:
+                    return
+                buf = buf[pos:] + more
+                pos = 0
+            while pos < len(buf) and buf[pos] in " \t\r\n,":
+                pos += 1
+            if pos >= len(buf):
+                continue
+            # Only the outer array's opening bracket is structural; a row that is
+            # itself an array starts with "[" too, and raw_decode handles that.
+            if buf[pos] == "[" and not started:
+                started = True
+                pos += 1
+                continue
+            if buf[pos] == "]":
+                return
+            try:
+                obj, end = decoder.raw_decode(buf, pos)
+            except ValueError:
+                more = handle.read(block_size)
+                if not more:
+                    return
+                buf = buf[pos:] + more
+                pos = 0
+                continue
+            pos = end
+            yield obj
+
+
+def normalize_tail_row(obj):
+    """Turn a tail object or ``[username, rank, score]`` array into a dict."""
+    if isinstance(obj, dict):
+        return obj if obj.get("username") else None
+    if isinstance(obj, (list, tuple)) and obj and obj[0]:
+        return {
+            "username": obj[0],
+            "rank": obj[1] if len(obj) > 1 else None,
+            "rank_score": obj[2] if len(obj) > 2 else None,
+        }
+    return None
+
+
+def load_rows():
+    """Detailed rows plus the whole tail, in rank order (small inputs only).
+
+    Kept for tests and tooling. The publishing path streams the tail instead,
+    because this function holds every ranked account in memory.
     """
     with open("data/leaderboard.json", encoding="utf-8") as f:
         detailed = json.load(f)
-    tail = []
-    try:
-        with open(LONG_TAIL_PATH, encoding="utf-8") as f:
-            tail = json.load(f)
-    except (OSError, ValueError):
-        tail = []
-    rows = [public_row(u) for u in detailed if u.get("username")]
-    detailed_names = {u["username"].lower() for u in rows}
-    rows = dedupe_rows(rows)
-    # A stale tail can still name a user who is now in the detailed slice. Prefer
-    # the detailed row (it has country, language and profile data) over the copy
-    # left behind by an older run.
+    rows = dedupe_rows([public_row(u) for u in detailed if u.get("username")])
     seen = {u["username"].lower() for u in rows}
     tail_count = 0
-    for u in tail:
-        if not u.get("username"):
+    for obj in iter_tail_rows():
+        row = normalize_tail_row(obj)
+        if not row:
             continue
-        key = u["username"].lower()
+        key = str(row["username"]).lower()
         if key in seen:
             continue
         seen.add(key)
-        rows.append(public_row(u))
+        rows.append(public_row(row))
         tail_count += 1
     rows.sort(key=lambda u: u.get("rank") or 0)
-    detailed_count = sum(1 for u in rows if u["username"].lower() in detailed_names)
+    detailed_names = {u["username"].lower() for u in detailed if u.get("username")}
+    detailed_count = sum(1 for u in rows if (u.get("username") or "").lower() in detailed_names)
     return rows, detailed_count, tail_count
+
+
+def _write_listed_chunks(rows):
+    chunks_dir = os.path.join(PUBLIC_DATA, "chunks")
+    os.makedirs(chunks_dir, exist_ok=True)
+    for old in os.listdir(chunks_dir):
+        if old.endswith(".json"):
+            os.remove(os.path.join(chunks_dir, old))
+    pages = (len(rows) + CHUNK_SIZE - 1) // CHUNK_SIZE
+    for p in range(pages):
+        chunk = rows[p * CHUNK_SIZE:(p + 1) * CHUNK_SIZE]
+        with open(os.path.join(chunks_dir, f"page_{p + 1}.json"), "w", encoding="utf-8") as f:
+            json.dump(chunk, f, separators=(",", ":"), ensure_ascii=False)
+    return pages
+
+
+class _ShardWriter:
+    """Append JSON rows to hundreds of two-character shard files, one pass."""
+
+    def __init__(self, directory):
+        self.directory = directory
+        self.handles = {}
+        self.started = {}
+
+    def add(self, key, row):
+        handle = self.handles.get(key)
+        if handle is None:
+            handle = open(os.path.join(self.directory, f"{key}.json"), "w", encoding="utf-8")
+            handle.write("[")
+            self.handles[key] = handle
+        if self.started.get(key):
+            handle.write(",")
+        handle.write(json.dumps(row, separators=(",", ":"), ensure_ascii=False))
+        self.started[key] = True
+
+    def close(self):
+        for handle in self.handles.values():
+            handle.write("]")
+            handle.close()
+        keys = sorted(self.handles)
+        self.handles = {}
+        return keys
 
 
 def main():
     os.makedirs(os.path.join(PUBLIC_DATA, "chunks"), exist_ok=True)
 
-    rows, detailed_count, tail_count = load_rows()
-    ensure_tail(tail_count)
+    with open("data/leaderboard.json", encoding="utf-8") as f:
+        detailed = json.load(f)
+    listed = dedupe_rows([public_row(u) for u in detailed if u.get("username")])
+    listed_count = len(listed)
+    seen = {u["username"].lower() for u in listed}
+    seen.discard("")
 
     # The full leaderboard is not used by the site (chunks are) and is the single
     # largest published file, so it is not part of the public layer at all.
@@ -176,60 +286,74 @@ def main():
 
     sanitize_profiles(os.path.join(PUBLIC_DATA, "profiles"))
 
-    # Clean old chunks
-    chunks_dir = os.path.join(PUBLIC_DATA, "chunks")
-    for old in os.listdir(chunks_dir):
-        if old.endswith(".json"):
-            os.remove(os.path.join(chunks_dir, old))
+    pages = _write_listed_chunks(listed)
 
-    total = len(rows)
-    pages = (total + CHUNK_SIZE - 1) // CHUNK_SIZE
-    for p in range(pages):
-        chunk = rows[p * CHUNK_SIZE:(p + 1) * CHUNK_SIZE]
-        with open(os.path.join(chunks_dir, f"page_{p + 1}.json"), "w", encoding="utf-8") as f:
-            json.dump(chunk, f, separators=(",", ":"), ensure_ascii=False)
-
-    # Index file: metadata
-    with open(os.path.join(chunks_dir, "index.json"), "w", encoding="utf-8") as f:
-        json.dump({"total": total, "pages": pages, "chunk_size": CHUNK_SIZE}, f)
-
-    # Prefix-sharded search index: [username, rank, score, state, page].
     search_dir = os.path.join(PUBLIC_DATA, "search")
     os.makedirs(search_dir, exist_ok=True)
     for old in os.listdir(search_dir):
         if old.endswith(".json"):
             os.remove(os.path.join(search_dir, old))
-    buckets = {}
-    for index, u in enumerate(rows):
-        page = index // CHUNK_SIZE + 1
-        buckets.setdefault(search_bucket(u["username"]), []).append(search_row(u, page))
-    for key, bucket_rows in buckets.items():
-        with open(os.path.join(search_dir, f"{key}.json"), "w", encoding="utf-8") as f:
-            json.dump(bucket_rows, f, separators=(",", ":"), ensure_ascii=False)
 
-    # Substring search: one rank-ordered name list for the detailed board. The
-    # prefix buckets cannot answer "contains", and the full board would be tens of
-    # megabytes, so this stays a few hundred kilobytes.
+    shards = _ShardWriter(search_dir)
+    for index, entry in enumerate(listed):
+        page = index // CHUNK_SIZE + 1
+        shards.add(search_bucket(entry["username"]), search_row(entry, page))
+
+    # Stream the tail: skipped names already listed, one row at a time.
+    tail_count = 0
+    for obj in iter_tail_rows():
+        row = normalize_tail_row(obj)
+        if not row:
+            continue
+        name = str(row["username"])
+        key = name.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        entry = public_row(row)
+        shards.add(search_bucket(name), search_row(entry, 0))
+        tail_count += 1
+
+    buckets = shards.close()
+    total = listed_count + tail_count
+    ensure_tail(tail_count)
+
     with open(os.path.join(search_dir, "names.json"), "w", encoding="utf-8") as f:
-        json.dump([[u["username"], u.get("rank")] for u in rows[:detailed_count]],
+        json.dump([[u["username"], u.get("rank")] for u in listed],
                   f, separators=(",", ":"), ensure_ascii=False)
+
+    with open(os.path.join(os.path.join(PUBLIC_DATA, "chunks"), "index.json"), "w", encoding="utf-8") as f:
+        json.dump({
+            "total": total,
+            "ranked": total,
+            "listed": listed_count,
+            "detailed": listed_count,
+            "pages": pages,
+            "chunk_size": CHUNK_SIZE,
+            "bucket_length": BUCKET_LENGTH,
+            "schema": SEARCH_SCHEMA,
+            "buckets": buckets,
+            "names": "names.json",
+        }, f)
 
     # Keep a small manifest so clients can discover the buckets (and the counts)
     # without guessing.
     with open(os.path.join(search_dir, "index.json"), "w", encoding="utf-8") as f:
-        json.dump({"total": total, "ranked": total, "listed": 0,
-                   "detailed": detailed_count, "schema": SEARCH_SCHEMA,
-                   "buckets": sorted(buckets), "names": "names.json"}, f)
+        json.dump({"total": total, "ranked": total, "listed": listed_count,
+                   "detailed": listed_count, "pages": pages,
+                   "chunk_size": CHUNK_SIZE, "bucket_length": BUCKET_LENGTH,
+                   "schema": SEARCH_SCHEMA, "buckets": buckets,
+                   "names": "names.json"}, f)
 
     stale_search = os.path.join(PUBLIC_DATA, "search.json")
     if os.path.exists(stale_search):
         os.remove(stale_search)
 
     print(
-        f"Chunks: {pages} pages x {CHUNK_SIZE} = {total} ranked users "
-        f"({detailed_count} detailed + {tail_count} tail), "
-        f"search buckets: {len(buckets)}, substring names: {detailed_count} "
-        "(classification fields stripped)"
+        f"Chunks: {pages} listed pages x {CHUNK_SIZE} = {listed_count} listed users, "
+        f"{total} ranked total ({tail_count} tail), "
+        f"{len(buckets)} two-character search shards, "
+        f"name index: {listed_count} (classification fields stripped)"
     )
 
 

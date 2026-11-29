@@ -216,7 +216,7 @@ def build_leaderboard(entries, status=None, snapshot_date=None, profiles=None, c
             "badge": f"{SITE}/badges/{{username}}.svg",
             "raw_chunks": f"{SITE}/data/chunks/page_{{n}}.json",
             "chunk_index": f"{SITE}/data/chunks/index.json",
-            "search_bucket": f"{SITE}/data/search/{{first_char}}.json",
+            "search_bucket": f"{SITE}/data/search/{{first_two_chars}}.json",
         },
         "notes": (
             "Each rank_score is the absolute count of public GitHub activity events "
@@ -227,10 +227,12 @@ def build_leaderboard(entries, status=None, snapshot_date=None, profiles=None, c
             "is no percentile, weight or tier. GitHub's own contribution count (which "
             "counts commits) is published separately as contributions_1y for the top "
             "10,000 and is never mixed into the score. Every ranked developer is "
-            "published in /data/chunks (250 rows per page) and indexed in "
-            "/data/search/<first-char>.json; detailed profiles and per-user JSON are "
-            "served only for the top 1,000. Independent GitHub spot checks live in "
-            "data/validation.json."
+            "indexed in /data/search/<first-two-chars>.json (676 shards); the listed "
+            "top 50,000 additionally have /data/chunks/page_N.json rows, and detailed "
+            "profiles plus per-user JSON are served only for the top 1,000. Accounts "
+            "whose login matches the published automation pattern (CI, mirror and "
+            "[bot] accounts) are not ranked at all. Independent GitHub spot checks "
+            "live in data/validation.json."
         ),
         "users": users,
     }
@@ -308,12 +310,14 @@ Independent validation: {validation_line}
 - {payload['site']}/api/user/{{username}}.json — one developer in the top 1,000; includes
   daily history, avatar_url, bio, company and location when available. Example: {payload['site']}/api/user/{(top[0].get('username') if top else 'sirine2907')}.json
   (users outside the top 1,000 have no per-user file; read their row from the chunks)
-- {payload['site']}/data/chunks/page_1.json — raw leaderboard chunks (250 rows per page),
-  index at {payload['site']}/data/chunks/index.json; every ranked developer is included
-- {payload['site']}/data/search/{{first_char}}.json — compact
-  [username, rank, score, state, page] index sharded by the first character of
-  the username (a-z, 0-9, `other`). `score` is the 12-month activity count and
-  `state` is always `ranked`; an account with no observed activity is absent
+- {payload['site']}/data/chunks/page_1.json — listed leaderboard chunks (250 rows
+  per page), index at {payload['site']}/data/chunks/index.json; these cover the
+  top 50,000 listed developers
+- {payload['site']}/data/search/{{first_two_chars}}.json — compact
+  [username, rank, score, state, page] index covering every ranked developer,
+  sharded by the first two characters of the username (676 shards). `score` is the
+  12-month activity count, `state` is always `ranked`, and `page` is 0 outside the
+  listed top 50,000; an account with no observed activity is absent
 - {payload['site']}/badges/{{username}}.svg — SVG badge (dedicated badges for the global
   top 1,000; {payload['site']}/badges/default.svg otherwise)
 - {payload['site']}/methodology/ — how the score is computed, in prose

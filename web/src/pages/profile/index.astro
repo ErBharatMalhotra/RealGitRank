@@ -30,6 +30,8 @@
       .movement { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
       .bar { height: 6px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); overflow: hidden; margin-top: 4px; }
       .bar div { height: 100%; background: var(--accent-2); }
+      .copybtn { background: #0b1220; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; font-size: 12px; cursor: pointer; }
+      .copybtn:hover { border-color: var(--accent); color: var(--accent); }
       :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
       /* ---- appearance refresh ---- */
@@ -84,17 +86,27 @@
       // Everyone outside the pre-built top-1,000 profiles lives in the leaderboard
       // chunks. The search bucket gives the exact page pointer (listed accounts
       // have no rank but do have a page), so a profile never scans the board.
+      // Two-character shards (676 files): a one-character bucket holds ~32k rows
+      // per shard at 21.8M ranked accounts and is too large for a phone.
+      function searchBucket(name) {
+        const value = String(name || '').toLowerCase();
+        const a = value.slice(0, 1);
+        const b = value.slice(1, 2);
+        if (!/[a-z0-9]/.test(a)) return '_';
+        return /[a-z0-9]/.test(b) ? a + b : `${a}_`;
+      }
+
       async function locate(username) {
-        const first = String(username || '').slice(0, 1).toLowerCase();
-        const bucket = /[a-z0-9]/.test(first) ? first : 'other';
-        const rows = await fetchJSON(`/data/search/${bucket}.json`);
+        const rows = await fetchJSON(`/data/search/${searchBucket(username)}.json`);
         if (!Array.isArray(rows)) return null;
         const want = username.toLowerCase();
         const hit = rows.find((r) => String(r[0]).toLowerCase() === want);
         if (!hit) return null;
         return {
           rank: Number.isFinite(hit[1]) ? hit[1] : null,
-          page: Number.isFinite(hit[4]) ? hit[4] : null,
+          score: Number.isFinite(hit[2]) ? hit[2] : null,
+          // 0 for a long-tail row: it has no listed page of its own.
+          page: Number.isFinite(hit[4]) && hit[4] > 0 ? hit[4] : 0,
         };
       }
 
@@ -104,6 +116,11 @@
         chunkSize = idx && idx.chunk_size ? idx.chunk_size : chunkSize;
         const totalPages = idx && idx.pages ? idx.pages : 0;
         const located = await locate(username);
+        if (located && !located.page) {
+          // Long-tail account: the shard has its rank and score, but the detailed
+          // breakdown is published for the listed top 50,000 only.
+          return { username, rank: located.rank, rank_score: located.score, tail: true };
+        }
         let center = located && located.page ? located.page : null;
         const rank = located && located.rank ? located.rank : (Number.isFinite(hintRank) && hintRank > 0 ? hintRank : null);
         if (!center && rank) center = Math.ceil(rank / chunkSize);
@@ -202,6 +219,41 @@
         return `${BADGE_SERVICE}/badges/${encodeURIComponent(username)}.svg`;
       }
 
+      // Every ranked account gets a badge and share text, not just the top 1,000.
+      function shareBlock(username, rank) {
+        const badgeUrl = badgeFor(username);
+        const profileUrl = `https://realgitrank.bharatdn.com/profile/?u=${encodeURIComponent(username)}`;
+        const markdown = `[![RealGitRank](${badgeUrl})](${profileUrl})`;
+        const html = `<a href="${profileUrl}"><img src="${badgeUrl}" alt="RealGitRank badge" width="220" height="64"></a>`;
+        const share = rank
+          ? `I'm ranked #${Number(rank).toLocaleString()} of 21,880,707 developers by public GitHub activity on RealGitRank`
+          : `I'm on RealGitRank, the leaderboard of 21,880,707 developers ranked by public GitHub activity`;
+        return `<div class="card"><h3>README badge &amp; share</h3>
+          <pre>${esc(markdown)}</pre>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <button type="button" class="copybtn" data-copy="${esc(markdown)}">Copy Markdown</button>
+            <button type="button" class="copybtn" data-copy="${esc(html)}">Copy HTML</button>
+            <button type="button" class="copybtn" data-copy="${esc(share)}">Copy share text</button>
+            <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(share)}" target="_blank" rel="noopener noreferrer">Share on X ↗</a>
+          </div>
+          <p class="muted" style="margin:10px 0 0;font-size:12px">The badge updates with every daily snapshot.</p>
+        </div>`;
+      }
+
+      document.addEventListener('click', async (event) => {
+        const button = event.target.closest('button.copybtn');
+        if (!button) return;
+        const text = button.dataset.copy || '';
+        const original = button.textContent;
+        try {
+          await navigator.clipboard.writeText(text);
+          button.textContent = 'Copied';
+        } catch (e) {
+          button.textContent = 'Press Ctrl+C';
+        }
+        setTimeout(() => { button.textContent = original; }, 1600);
+      });
+
       function metricsBlock(d) {
         const facts = `<div class="grid">
               <div class="stat"><div class="label">Country</div><div class="val" style="font-size:16px">${esc(d.country || '—')}</div></div>
@@ -223,19 +275,22 @@
           <p class="muted">Check the spelling, or <a href="/">search the leaderboard</a>. Contribute on GitHub and the next daily run can pick the account up.</p>`;
       }
 
+      function tailNote() {
+        return `<div class="card"><h3>Why the breakdown is not here</h3>
+          <p style="margin:0" class="muted">This account is ranked in the full board (21.8M+ developers), but the six-component breakdown is published for the listed top 50,000 only. Your rank and score above come from the same snapshot and the same formula.</p></div>`;
+      }
+
       function renderFromChunk(d) {
+        const hasComponents = typeof d.total_pushes === 'number';
         el.innerHTML = `<h1>${esc(d.username)}</h1>
           ${moveText(d)}
           <img class="badge" src="${badgeFor(d.username)}" width="200" height="60" alt="badge" onerror="this.src='/badges/default.svg'" />
           ${metricsBlock(d)}
-          ${componentsBlock(d)}
+          ${hasComponents ? componentsBlock(d) : tailNote()}
           ${portfolioBlock(d)}
           ${d.bio ? `<div class="card"><h3>Bio</h3><p style="margin:0">${esc(d.bio)}</p></div>` : ''}
           ${sparkBlock(d)}
-          <div class="card">
-            <h3>README Badge</h3>
-            <pre>[![RealGitRank](${badgeFor(d.username)})](https://realgitrank.bharatdn.com/profile/?u=${encodeURIComponent(d.username)})</pre>
-          </div>
+          ${shareBlock(d.username, d.rank)}
           <p class="muted" style="font-size:13px">Ranked in today’s snapshot from public GitHub activity over the last 12 months. Detailed per-user JSON is generated for the top 1,000 developers.</p>
           <p class="muted" style="font-size:12px">An automated count of public GitHub events, not a statement of fact about a person. <a href="https://github.com/ErBharatMalhotra/RealGitRank/issues/new?title=Correction%20or%20opt-out%20request&body=GitHub%20username%3A%20%0AWhat%20should%20change%3A%20" target="_blank" rel="noopener noreferrer">Request a correction or removal</a>.</p>`;
       }
@@ -248,9 +303,7 @@
           ${componentsBlock(d)}
           ${portfolioBlock(d)}
           ${sparkBlock(d)}
-          <div class="card"><h3>README Badge</h3>
-            <pre>[![RealGitRank](${badgeFor(username)})](https://realgitrank.bharatdn.com/profile/?u=${encodeURIComponent(username)})</pre>
-          </div>
+          ${shareBlock(username, d.rank)}
           <p class="muted" style="font-size:12px">An automated count of public GitHub events over the last 12 months, not a statement of fact about a person. <a href="https://github.com/ErBharatMalhotra/RealGitRank/issues/new?title=Correction%20or%20opt-out%20request&body=GitHub%20username%3A%20%0AWhat%20should%20change%3A%20" target="_blank" rel="noopener noreferrer">Request a correction or removal</a>.</p>`;
       }
 

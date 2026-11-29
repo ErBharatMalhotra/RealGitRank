@@ -1,7 +1,17 @@
 """The public search layer carries an explicit state and the activity score."""
+import json
+
 import pytest
 
-from chunks import dedupe_rows, ensure_tail, public_row, search_row
+from chunks import (
+    dedupe_rows,
+    ensure_tail,
+    iter_tail_rows,
+    normalize_tail_row,
+    public_row,
+    search_bucket,
+    search_row,
+)
 
 
 def test_dedupe_keeps_best_rank():
@@ -47,3 +57,38 @@ def test_ensure_tail_guards_against_a_shrunken_board(monkeypatch):
 def test_public_row_strips_classification_fields():
     out = public_row({"username": "d", "is_bot_classified": True, "bot_penalty": 1})
     assert "is_bot_classified" not in out and "bot_penalty" not in out
+
+
+def test_search_bucket_is_two_characters():
+    """One-character buckets reach tens of megabytes at 21.8M rows."""
+    assert search_bucket("ErBharatMalhotra") == "er"
+    assert search_bucket("9lives") == "9l"
+    assert search_bucket("x") == "x_"
+    assert search_bucket("-weird") == "_"
+    assert search_bucket("") == "_"
+
+
+def test_iter_tail_rows_streams_a_compact_array(tmp_path):
+    rows = [["a", 1, 2.5], ["bb", 2, 1.0], ["ccc", 3, 0.5]]
+    path = tmp_path / "tail.json"
+    path.write_text("[" + ",".join(json.dumps(r) for r in rows) + "]", encoding="utf-8")
+    assert list(iter_tail_rows(str(path), block_size=7)) == rows
+
+
+def test_iter_tail_rows_still_reads_old_object_rows(tmp_path):
+    rows = [{"username": "a", "rank": 1, "rank_score": 2.5}]
+    path = tmp_path / "tail.json"
+    path.write_text(json.dumps(rows), encoding="utf-8")
+    assert list(iter_tail_rows(str(path), block_size=5)) == rows
+
+
+def test_iter_tail_rows_missing_file_is_empty(tmp_path):
+    assert list(iter_tail_rows(str(tmp_path / "missing.json"))) == []
+
+
+def test_normalize_tail_row_handles_both_formats():
+    assert normalize_tail_row(["dev", 7, 3.0]) == {"username": "dev", "rank": 7, "rank_score": 3.0}
+    assert normalize_tail_row({"username": "dev", "rank": 7, "rank_score": 3.0})["username"] == "dev"
+    assert normalize_tail_row([None, 1, 2]) is None
+    assert normalize_tail_row({}) is None
+    assert normalize_tail_row("nope") is None

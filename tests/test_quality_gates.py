@@ -1,7 +1,15 @@
 """Tests for the SPEC quality gates and the rolling baseline."""
 import textwrap
 
-from quality_gates import CONFIG_PATH, DEFAULT_GATES, append_history, evaluate, load_gate_config, summarize
+from quality_gates import (
+    CONFIG_PATH,
+    DEFAULT_GATES,
+    append_history,
+    evaluate,
+    load_gate_config,
+    summarize,
+    users_total_shrink,
+)
 
 GATES = dict(DEFAULT_GATES)
 
@@ -200,6 +208,14 @@ def test_thresholds_from_a_config_file_change_the_verdict(tmp_path):
     snapshot = today(rows=700)  # below 80% of the 1000-row baseline
     assert any("row count" in e for e in evaluate(snapshot, baseline(), write(80))[0])
     assert evaluate(snapshot, baseline(), write(50))[0] == []
+
+
+def test_users_total_shrink_gate_blocks_a_collapsed_board():
+    """21.8M -> 50k is a bug, not a data change; month roll-off of a few percent is fine."""
+    assert users_total_shrink(21_880_707, 21_500_000) is None
+    assert users_total_shrink(21_880_707, 20_000_000) is None  # month roll-off
+    assert users_total_shrink(21_880_707, 19_000_000) is not None
+    assert users_total_shrink(0, 50_000) is None  # first run has no baseline
 
 
 def test_append_history_replaces_same_date_and_caps():

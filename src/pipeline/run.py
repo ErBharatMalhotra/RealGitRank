@@ -24,8 +24,9 @@ from history import (
     write_snapshot,
 )
 from profiles import PROFILE_LIMIT, prune_profiles_for_leaderboard
+from quality_gates import users_total_shrink
 from rolling import WINDOW_DAYS, prune_window, window_source_stats
-from scoring_engine import rank_users
+from scoring_engine import count_excluded, rank_users
 
 SCORE_VERSION = "v3-activity"
 # Detailed rows committed to git. Everyone else is still ranked and published
@@ -132,17 +133,17 @@ def main():
     tail_file = open(LONG_TAIL_PATH, "w", encoding="utf-8")
     tail_file.write("[")
 
+    # Arrays, not objects: at ~21.8M rows the field names alone were hundreds of
+    # megabytes in the file and in the gzipped artifact the site rebuild restores.
     def write_tail(entry):
         nonlocal tail_count
         if tail_count:
             tail_file.write(",")
-        tail_file.write(json.dumps({
-            "username": entry["username"],
-            "rank": entry["rank"],
-            "rank_score": entry.get("rank_score"),
-            "merged_prs": entry.get("merged_prs"),
-            "total_pushes": entry.get("total_pushes"),
-        }, separators=(",", ":"), ensure_ascii=False))
+        tail_file.write(json.dumps([
+            entry["username"],
+            entry["rank"],
+            round(float(entry.get("rank_score") or 0), 1),
+        ], separators=(",", ":"), ensure_ascii=False))
         tail_count += 1
 
     try:
@@ -151,8 +152,20 @@ def main():
         tail_file.write("]")
         tail_file.close()
     stage(f"rank {total_users} users")
+    try:
+        excluded_automation = count_excluded("data/activity.parquet")
+    except Exception as exc:  # a count is useful context, never a reason to fail
+        print(f"note: could not count excluded automation accounts ({exc})")
+        excluded_automation = 0
+    if excluded_automation:
+        print(f"Automation excluded from the board: {excluded_automation} accounts", flush=True)
 
     old_status = load_json("data/status.json", {})
+    previous_total = int(old_status.get("users_total") or old_status.get("users") or 0)
+    shrink = users_total_shrink(previous_total, total_users)
+    if shrink:
+        print(f"FAIL: {shrink}", flush=True)
+        return 1
     old_lb = load_json("data/leaderboard.json", [])
     old_by_name = {u.get("username"): u for u in old_lb if u.get("username")}
     old_profiles = {}
@@ -242,7 +255,8 @@ def main():
         "source": window_source_stats(end_date),
         "users_total": total_users,
         "users_ranked": total_users,
-        "users_listed": 0,
+        "users_listed": len(lb),
+        "excluded_automation": excluded_automation,
         "months_available": window["window_months"],
         **window,
     }
@@ -256,7 +270,8 @@ def main():
             "users": total_users,
             "users_total": total_users,
             "users_ranked": total_users,
-            "users_listed": 0,
+            "users_listed": len(lb),
+            "excluded_automation": excluded_automation,
             "listed_only": 0,
             "detailed": len(lb),
             "new_today": len(scored),

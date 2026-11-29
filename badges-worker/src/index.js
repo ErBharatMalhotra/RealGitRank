@@ -14,20 +14,27 @@
 const ORIGIN = "https://realgitrank.bharatdn.com";
 const BUCKETS = "abcdefghijklmnopqrstuvwxyz0123456789";
 
-const MEMO_LIMIT = 3;
+const MEMO_LIMIT = 6;
 const MEMO_TTL_MS = 6 * 60 * 60 * 1000;
 const BUCKET_CACHE_TTL = 60 * 60;
 const RESPONSE_CACHE_TTL = 60 * 60;
 
 const memo = new Map();
 
+// Two-character shards, same rule as the pipeline: "ErBharat" -> "er", a
+// one-character login -> "x_", and anything else -> "_".
 function bucketKey(name) {
-  const first = String(name).slice(0, 1).toLowerCase();
-  return /[a-z0-9]/.test(first) ? first : "other";
+  const value = String(name).toLowerCase();
+  const a = value.slice(0, 1);
+  const b = value.slice(1, 2);
+  if (!/[a-z0-9]/.test(a)) return "_";
+  return /[a-z0-9]/.test(b) ? `${a}${b}` : `${a}_`;
 }
 
+const SHARD_KEY = /^([a-z0-9]{2}|[a-z0-9]_|_)$/;
+
 async function loadBucket(key) {
-  if (!BUCKETS.includes(key)) return null;
+  if (!SHARD_KEY.test(key)) return null;
   const now = Date.now();
   const hit = memo.get(key);
   if (hit && now - hit.at < MEMO_TTL_MS) {
@@ -180,7 +187,7 @@ async function handle(request) {
         out.error = `caches: ${error.message}`;
       }
       try {
-        const res = await fetch(`${ORIGIN}/data/search/m.json`, { cf: { cacheEverything: true, cacheTtl: 60 } });
+        const res = await fetch(`${ORIGIN}/data/search/ma.json`, { cf: { cacheEverything: true, cacheTtl: 60 } });
         out.bucket = res.status;
         if (res.ok) {
           const rows = await res.json();

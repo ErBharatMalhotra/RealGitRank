@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# Machine-readable payloads (676 search shards + page chunks). Human pages link
+# to them; crawlers should index the pages, not the JSON.
+Disallow: /data/
 
 Sitemap: https://realgitrank.bharatdn.com/sitemap.xml

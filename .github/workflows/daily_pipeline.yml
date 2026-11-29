@@ -165,6 +165,20 @@ jobs:
           cd web
           npm ci
           npm run build
+          cd ..
+
+      # GitHub Pages hard limit is 1 GB. At 21.8M rows the search shards and
+      # listed chunks must stay well under it; fail before uploading a site that
+      # would be rejected or would 413 on mobile.
+      - name: Check published site size
+        run: |
+          set -euo pipefail
+          size_mb=$(du -sm web/dist | cut -f1)
+          echo "published site: ${size_mb} MB"
+          if [ "$size_mb" -gt 800 ]; then
+            echo "::error::web/dist is ${size_mb} MB, over the 800 MB budget (Pages limit 1 GB)"
+            exit 1
+          fi
 
       # The long tail is gitignored (too big to commit) but the site needs it to
       # publish every ranked account. Keep it as an artifact so a fast site
@@ -183,13 +197,28 @@ jobs:
           retention-days: 30
           compression-level: 0
 
+      # A third party pushing to main mid-run used to make this step fail the
+      # whole job before the Pages deploy, so the site silently stayed on the old
+      # snapshot. Rebase first, retry, and never let the snapshot backup block a
+      # deploy: the Pages artifact is built from this workspace and is the thing
+      # users actually see.
       - name: Commit snapshots + site
+        continue-on-error: true
         run: |
           git config user.name "ErBharatMalhotra"
           git config user.email "mr.bharatmalhotra@gmail.com"
-          git add data/ web/public/badges/
+          git add data/ web/public/badges/ web/public/sitemap.xml
           git commit -m "chore: daily RealGitRank snapshot $(date -u +%Y-%m-%d)" || echo "no changes"
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then
+              echo "pushed snapshot on attempt $attempt"
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "::warning::snapshot push failed after 3 attempts; the site deploy continues"
+          exit 0
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
@@ -281,6 +310,17 @@ jobs:
           cd web
           npm ci
           npm run build
+          cd ..
+
+      - name: Check published site size
+        run: |
+          set -euo pipefail
+          size_mb=$(du -sm web/dist | cut -f1)
+          echo "published site: ${size_mb} MB"
+          if [ "$size_mb" -gt 800 ]; then
+            echo "::error::web/dist is ${size_mb} MB, over the 800 MB budget (Pages limit 1 GB)"
+            exit 1
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

@@ -37,6 +37,35 @@ COLUMNS = ("username",) + COMPONENTS + ("active_days", "window_days", "rank_scor
 _BATCH = 20_000
 _SCORE_SQL = " + ".join(f"COALESCE({name}, 0)" for name in COMPONENTS)
 
+# Automation is not ranked at all: a CI account or a mirror with thousands of
+# pushes a day would sit above real engineers, and one obviously wrong name in
+# the top 100 costs more trust than a thousand honest tail rows earn. The rule is
+# a public login pattern, not a hidden weight, so the score stays a plain count.
+EXCLUDED_LOGIN_REGEX = (
+    r"(\[bot\]$|-bot$|^bot-|-ci$|^dependabot|^renovate|^github-actions"
+    r"|^mergify|^snyk-bot|^greenkeeper|-automation$|-mirror$)"
+)
+_EXCLUDE_SQL = "NOT regexp_matches(lower(username), ?)"
+
+
+def count_excluded(parquet_file_path):
+    """How many scored accounts the automation rule keeps off the board."""
+    con = duckdb.connect()
+    try:
+        con.execute("SET memory_limit = '2GB'")
+        row = con.execute(
+            f"""
+            SELECT count(*) FROM read_parquet(?)
+            WHERE username IS NOT NULL AND username <> ''
+              AND ({_SCORE_SQL}) > 0
+              AND regexp_matches(lower(username), ?)
+            """,
+            [parquet_file_path, EXCLUDED_LOGIN_REGEX],
+        ).fetchone()
+        return int(row[0] or 0)
+    finally:
+        con.close()
+
 
 def _entry(row, rank):
     entry = {
@@ -78,9 +107,10 @@ def rank_users(parquet_file_path, detail_limit=None, on_tail=None):
             FROM read_parquet(?)
             WHERE username IS NOT NULL AND username <> ''
               AND ({_SCORE_SQL}) > 0
+              AND {_EXCLUDE_SQL}
             ORDER BY activity DESC, COALESCE(merged_prs, 0) DESC, username ASC
             """,
-            [parquet_file_path],
+            [parquet_file_path, EXCLUDED_LOGIN_REGEX],
         )
         rows = []
         rank = 0
