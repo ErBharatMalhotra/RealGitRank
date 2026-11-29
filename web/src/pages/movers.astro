@@ -1,0 +1,130 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+const SITE = 'https://realgitrank.bharatdn.com';
+const historyDir = path.resolve(process.cwd(), '..', 'data', 'history');
+
+let files = [];
+try {
+  files = fs.readdirSync(historyDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+} catch (e) {
+  files = [];
+}
+
+const load = (file) => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(historyDir, file), 'utf-8'));
+  } catch (e) {
+    return {};
+  }
+};
+
+const usable = files.length >= 2;
+const firstDate = usable ? files[0].replace('.json', '') : '';
+const lastDate = usable ? files[files.length - 1].replace('.json', '') : '';
+const before = usable ? load(files[0]) : {};
+const after = usable ? load(files[files.length - 1]) : {};
+
+const movers = [];
+if (usable) {
+  for (const [username, current] of Object.entries(after)) {
+    const previous = before[username];
+    if (!Array.isArray(current) || !Array.isArray(previous)) continue;
+    const scoreDelta = Math.round(((Number(current[1]) || 0) - (Number(previous[1]) || 0)) * 10) / 10;
+    const rankDelta = (Number(previous[0]) || 0) - (Number(current[0]) || 0);
+    if (scoreDelta === 0) continue;
+    movers.push({
+      username,
+      rank: Number(current[0]) || 0,
+      score: Number(current[1]) || 0,
+      scoreDelta,
+      rankDelta,
+    });
+  }
+}
+const gainers = movers.filter((m) => m.scoreDelta > 0).sort((a, b) => b.scoreDelta - a.scoreDelta).slice(0, 30);
+const losers = movers.filter((m) => m.scoreDelta < 0).sort((a, b) => a.scoreDelta - b.scoreDelta).slice(0, 15);
+const days = files.length;
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movers — RealGitRank</title>
+    <meta name="description" content="Who gained and lost the most public GitHub activity between the first and latest RealGitRank snapshots." />
+    <link rel="canonical" href={`${SITE}/movers/`} />
+    <style>
+      :root { --bg: #0b0f19; --panel: #131a2b; --ink: #e8ecf4; --muted: #8a93a6; --accent: #f59e0b; --accent-2: #14b8a6; --line: #1f2740; --up: #22c55e; --down: #f43f5e; }
+      body { font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 32px 20px 64px; background: var(--bg); color: var(--ink); line-height: 1.6; }
+      h1 { font-size: 2.1rem; margin: 0 0 4px; }
+      h1 span { color: var(--accent); }
+      .sub { color: var(--muted); margin: 0 0 22px; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+      th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+      tr:hover { background: var(--panel); }
+      .up { color: var(--up); font-weight: 700; font-variant-numeric: tabular-nums; }
+      .down { color: var(--down); font-weight: 700; font-variant-numeric: tabular-nums; }
+      .num { font-variant-numeric: tabular-nums; }
+      .note { color: var(--muted); font-size: 13px; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <a href="/">← Leaderboard</a>
+    <h1>Weekly <span>movers</span></h1>
+    <p class="sub">
+      {usable
+        ? `Activity change between ${firstDate} and ${lastDate} for the listed top 1,000, across ${days} snapshots.`
+        : 'Not enough snapshots yet — this page fills in after a few daily runs.'}
+    </p>
+
+    {usable && (
+      <>
+        <h2>Biggest gains</h2>
+        {gainers.length === 0 && <p class="note">No increases between these two snapshots.</p>}
+        {gainers.length > 0 && <table>
+          <thead><tr><th>#</th><th>User</th><th>Activity</th><th>Change</th><th>Rank change</th></tr></thead>
+          <tbody>
+            {gainers.map((m) => (
+              <tr>
+                <td class="num">{m.rank}</td>
+                <td><a href={`/profile/${m.username}/`}>{m.username}</a></td>
+                <td class="num">{m.score}</td>
+                <td class="up">+{m.scoreDelta.toLocaleString()}</td>
+                <td class={m.rankDelta >= 0 ? 'up' : 'down'}>{m.rankDelta > 0 ? `▲ ${m.rankDelta}` : m.rankDelta < 0 ? `▼ ${Math.abs(m.rankDelta)}` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>}
+
+        <h2>Biggest drops</h2>
+        {losers.length === 0 && <p class="note">No decreases between these two snapshots.</p>}
+        {losers.length > 0 && <table>
+          <thead><tr><th>#</th><th>User</th><th>Activity</th><th>Change</th><th>Rank change</th></tr></thead>
+          <tbody>
+            {losers.map((m) => (
+              <tr>
+                <td class="num">{m.rank}</td>
+                <td><a href={`/profile/${m.username}/`}>{m.username}</a></td>
+                <td class="num">{m.score}</td>
+                <td class="down">{m.scoreDelta.toLocaleString()}</td>
+                <td class={m.rankDelta >= 0 ? 'up' : 'down'}>{m.rankDelta > 0 ? `▲ ${m.rankDelta}` : m.rankDelta < 0 ? `▼ ${Math.abs(m.rankDelta)}` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>}
+      </>
+    )}
+
+    <p class="note" style="margin-top:22px">
+      A drop here can simply mean older activity rolled out of the 12-month window — it is not a
+      penalty and never a judgement. <a href="/methodology/">How the score works</a> ·
+      <a href="/status/">Pipeline status</a>.
+    </p>
+  </body>
+</html>

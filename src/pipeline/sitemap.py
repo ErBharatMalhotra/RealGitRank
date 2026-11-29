@@ -14,6 +14,7 @@ urls = [
     "https://realgitrank.bharatdn.com/badges/",
     "https://realgitrank.bharatdn.com/countries/",
     "https://realgitrank.bharatdn.com/status/",
+    "https://realgitrank.bharatdn.com/movers/",
 ]
 for u in lb[:1000]:
     urls.append(f"https://realgitrank.bharatdn.com/profile/{u['username']}/")
