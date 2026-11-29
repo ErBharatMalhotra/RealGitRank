@@ -8,17 +8,41 @@ const BUCKET = [
   ["mattpocock", 1, 873.9, "ranked", 1],
   ["emptyowner", null, 0, "listed", 3400],
   ["CaseUser", 30061, 705.1, "ranked", 121],
+  ["zoe", 12, 50.4, "ranked", 1],
 ];
 
 let bucketFetches = 0;
+let legacyRollout = false;
 globalThis.fetch = async (url) => {
   bucketFetches += 1;
   const href = String(url);
   if (!href.startsWith("https://realgitrank.bharatdn.com/data/search/")) {
     throw new Error(`unexpected fetch ${href}`);
   }
+  if (legacyRollout) {
+    // A Worker deployed before the site: no two-character shards exist yet, only
+    // the old one-character /data/search/z.json. GitHub Pages answers a missing
+    // file with its 404 page *and a 200 status*, which is why the Worker checks
+    // the content type before trusting a response.
+    if (href.endsWith("/z.json")) {
+      return new Response(JSON.stringify(BUCKET), {
+        status: 200,
+        headers: { "content-type": "application/json" },
+      });
+    }
+    if (href.endsWith("/zo.json")) {
+      return new Response("<!doctype html><title>Not Found</title>", {
+        status: 200,
+        headers: { "content-type": "text/html" },
+      });
+    }
+    return new Response("missing", { status: 404 });
+  }
   // Shards are gzip files at rest (`<key>.json.gz`).
-  return new Response(gzipSync(JSON.stringify(BUCKET)), { status: 200 });
+  return new Response(gzipSync(JSON.stringify(BUCKET)), {
+    status: 200,
+    headers: { "content-type": "application/gzip" },
+  });
 };
 
 const call = (path) => worker.fetch(new Request(`https://badges.example${path}`));
@@ -54,5 +78,12 @@ const before = bucketFetches;
 await call("/badges/CaseUser.svg");
 await call("/badges/nobodyhere.svg");
 assert.equal(bucketFetches, before, "bucket was refetched unnecessarily");
+
+// Worker-first rollout: the site still serves one-character shards only.
+legacyRollout = true;
+const legacy = await (await call("/badges/zoe.svg")).text();
+assert.ok(legacy.includes("50"), "one-character fallback still finds the user");
+assert.ok(legacy.includes("#12"), "one-character fallback keeps the rank");
+legacyRollout = false;
 
 console.log("badge worker checks passed");

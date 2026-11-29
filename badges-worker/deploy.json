@@ -1,0 +1,11 @@
+{
+  "entrypoint": "index.js",
+  "compatibilityDate": "2026-11-25",
+  "modules": [
+    {
+      "name": "index.js",
+      "type": "esm",
+      "path": "./src/index.js"
+    }
+  ]
+}

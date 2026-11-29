@@ -125,6 +125,36 @@ def search_row(entry, page):
     ]
 
 
+LEGACY_BUCKETS = SEARCH_BUCKETS + "other"
+
+
+def legacy_bucket(username):
+    """One-character bucket used by the currently deployed badge Worker."""
+    first = (username or "").lower()[:1]
+    return first if first in SEARCH_BUCKETS else "other"
+
+
+def write_legacy_shards(listed, directory, chunk_size=CHUNK_SIZE):
+    """Plain one-character ``.json`` shards for the currently deployed Worker.
+
+    The live badge Worker still asks for ``/data/search/<first-char>.json``.
+    Until it is redeployed it would 404 against the gzip two-character shards and
+    every README badge would flip to NOT FOUND. These files cover the listed top
+    50,000 (about 2 MB total), which is every account that can already have a
+    badge; tail accounts stay NOT FOUND on the old Worker and start working when
+    the new one is live.
+    """
+    groups = {}
+    for index, entry in enumerate(listed):
+        groups.setdefault(legacy_bucket(entry["username"]), []).append(
+            search_row(entry, index // chunk_size + 1)
+        )
+    for key, rows in groups.items():
+        with open(os.path.join(directory, f"{key}.json"), "w", encoding="utf-8") as f:
+            json.dump(rows, f, separators=(",", ":"), ensure_ascii=False)
+    return sorted(groups)
+
+
 def ensure_tail(tail_count):
     """Refuse to publish a shrunken board when the caller requires the tail.
 
@@ -345,6 +375,9 @@ def main():
     with open(os.path.join(search_dir, "names.json"), "w", encoding="utf-8") as f:
         json.dump([[u["username"], u.get("rank")] for u in listed],
                   f, separators=(",", ":"), ensure_ascii=False)
+
+    # Compatibility for the badge Worker that is live during this rollout.
+    write_legacy_shards(listed, search_dir)
 
     with open(os.path.join(os.path.join(PUBLIC_DATA, "chunks"), "index.json"), "w", encoding="utf-8") as f:
         json.dump({

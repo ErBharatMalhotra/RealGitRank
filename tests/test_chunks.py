@@ -7,10 +7,12 @@ from chunks import (
     dedupe_rows,
     ensure_tail,
     iter_tail_rows,
+    legacy_bucket,
     normalize_tail_row,
     public_row,
     search_bucket,
     search_row,
+    write_legacy_shards,
 )
 
 
@@ -42,6 +44,27 @@ def test_public_row_adds_follower_tier_only_when_known():
     assert public_row({"username": "a", "followers": 0})["follower_tier"] == "0"
     assert public_row({"username": "b", "followers": 120})["follower_tier"] == "100-199"
     assert "follower_tier" not in public_row({"username": "c"})
+
+
+def test_legacy_bucket_matches_the_old_badge_worker():
+    assert legacy_bucket("ErBharat") == "e"
+    assert legacy_bucket("9lives") == "9"
+    assert legacy_bucket("-weird") == "other"
+
+
+def test_legacy_shards_cover_only_the_listed_board(tmp_path):
+    """Old Worker keeps answering for listed accounts after the gzip switch."""
+    listed = [
+        {"username": "alice", "rank": 1, "rank_score": 5.0},
+        {"username": "bob", "rank": 2, "rank_score": 4.0},
+        {"username": "-weird", "rank": 3, "rank_score": 3.0},
+    ]
+    keys = write_legacy_shards(listed, str(tmp_path))
+    assert keys == ["a", "b", "other"]
+    assert json.loads((tmp_path / "a.json").read_text(encoding="utf-8")) == [
+        ["alice", 1, 5.0, "ranked", 1]
+    ]
+    assert json.loads((tmp_path / "other.json").read_text(encoding="utf-8"))[0][0] == "-weird"
 
 
 def test_ensure_tail_guards_against_a_shrunken_board(monkeypatch):

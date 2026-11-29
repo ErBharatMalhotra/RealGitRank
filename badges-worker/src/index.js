@@ -33,6 +33,42 @@ function bucketKey(name) {
 
 const SHARD_KEY = /^([a-z0-9]{2}|[a-z0-9]_|_)$/;
 
+// GitHub Pages answers a missing file with its 404 page and a 200 status, so a
+// response is only usable when it really is a JSON array.
+async function jsonArrayOrNull(res) {
+  if (!res || !res.ok) return null;
+  const type = String(res.headers.get("content-type") || "").toLowerCase();
+  if (!type.includes("json")) return null;
+  try {
+    const rows = await res.json();
+    return Array.isArray(rows) ? rows : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function fetchShardRows(key) {
+  const cached = { cf: { cacheEverything: true, cacheTtl: BUCKET_CACHE_TTL } };
+  const gz = await fetch(`${ORIGIN}/data/search/${key}.json.gz`, cached);
+  if (gz.ok) {
+    if (typeof DecompressionStream === "undefined") return null;
+    try {
+      const rows = await new Response(gz.body.pipeThrough(new DecompressionStream("gzip"))).json();
+      if (Array.isArray(rows)) return rows;
+    } catch (_) {
+      // fall through to the plain shards below
+    }
+  }
+  const plain = await fetch(`${ORIGIN}/data/search/${key}.json`, cached);
+  const direct = await jsonArrayOrNull(plain);
+  if (direct) return direct;
+  // Last resort: the pre-rollout site published one-character shards. This
+  // keeps a freshly deployed Worker answering badges while the site is still
+  // serving that layout (the Worker can ship first, safely).
+  const legacyKey = key === "_" ? "other" : key.slice(0, 1);
+  return jsonArrayOrNull(await fetch(`${ORIGIN}/data/search/${legacyKey}.json`, cached));
+}
+
 async function loadBucket(key) {
   if (!SHARD_KEY.test(key)) return null;
   const now = Date.now();
@@ -45,19 +81,9 @@ async function loadBucket(key) {
   }
   let rows;
   try {
-    // Shards are gzip files at rest, so the worker decompresses too. During a
-    // rollout the site and this worker can briefly disagree, so a missing
-    // `.json.gz` falls back to the older plain `.json` shard.
-    const cached = { cf: { cacheEverything: true, cacheTtl: BUCKET_CACHE_TTL } };
-    const gz = await fetch(`${ORIGIN}/data/search/${key}.json.gz`, cached);
-    if (gz.ok) {
-      if (typeof DecompressionStream === "undefined") return null;
-      rows = await new Response(gz.body.pipeThrough(new DecompressionStream("gzip"))).json();
-    } else {
-      const plain = await fetch(`${ORIGIN}/data/search/${key}.json`, cached);
-      if (!plain.ok) return null;
-      rows = await plain.json();
-    }
+    // gzip two-character shards first, then a plain two-character shard, then
+    // the one-character shard from the pre-rollout site.
+    rows = await fetchShardRows(key);
   } catch (_) {
     return null;
   }
