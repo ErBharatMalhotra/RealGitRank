@@ -3,27 +3,28 @@
   "country": "",
   "primary_language": "Rust",
   "total_pushes": 32725,
-  "merged_prs": 3622,
+  "merged_prs": 3623,
   "closed_issues": 742,
-  "pr_reviews": 2102,
-  "issue_comments": 6253,
+  "pr_reviews": 2108,
+  "issue_comments": 6254,
   "releases": 7,
-  "active_days": 22,
-  "window_days": 390,
-  "activity": 45451,
-  "rank_score": 45451,
-  "rank": 588,
+  "active_days": 23,
+  "window_days": 391,
+  "activity": 45459,
+  "rank_score": 45459,
+  "rank": 576,
   "avatar_url": "https://avatars.githubusercontent.com/u/15812269?u=f3553150e1b2ed3089482b343e013bb2b9114bde&v=4",
   "bio": "PR Glass Cockpit \u2022 Agentic SDLC + PR telemetry \u2022 Finance exec (PE/regulated turnarounds)",
-  "company": "",
+  "company": "Effortless Metrics",
   "location": "",
+  "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "EffortlessMetrics/ripr-swarm",
-      "prs": 28
+      "prs": 29
     },
     {
       "repo": "EffortlessMetrics/cargo-allow",
@@ -42,10 +43,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 90,
-  "prev_score": 707.0,
-  "rank_delta": -498,
-  "score_delta": 44744.0,
+  "prev_rank": 588,
+  "prev_score": 45451.0,
+  "rank_delta": 12,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -56,7 +57,11 @@
       "d": "2026-11-28",
       "r": 588,
       "s": 45451.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 576,
+      "s": 45459.0
     }
-  ],
-  "followers": 15
+  ]
 }

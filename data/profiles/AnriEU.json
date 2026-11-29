@@ -1,0 +1,31 @@
+{
+  "username": "AnriEU",
+  "country": "",
+  "primary_language": "JavaScript",
+  "total_pushes": 28306,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 7,
+  "window_days": 391,
+  "activity": 28306,
+  "rank_score": 28306,
+  "rank": 996,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 2,
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-28",
+  "history": [
+    {
+      "d": "2026-11-29",
+      "r": 996,
+      "s": 28306.0
+    }
+  ]
+}

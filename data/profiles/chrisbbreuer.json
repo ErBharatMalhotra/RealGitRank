@@ -4,22 +4,23 @@
   "primary_language": "HTML",
   "total_pushes": 39614,
   "merged_prs": 43,
-  "closed_issues": 75,
+  "closed_issues": 78,
   "pr_reviews": 0,
-  "issue_comments": 17912,
+  "issue_comments": 17916,
   "releases": 3,
-  "active_days": 10,
-  "window_days": 390,
-  "activity": 57647,
-  "rank_score": 57647,
-  "rank": 475,
+  "active_days": 11,
+  "window_days": 391,
+  "activity": 57654,
+  "rank_score": 57654,
+  "rank": 468,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
+  "followers": 110,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "stacksjs/analyticshq",
@@ -34,12 +35,20 @@
       "prs": 1
     }
   ],
+  "prev_rank": 475,
+  "prev_score": 57647.0,
+  "rank_delta": 7,
+  "score_delta": 7.0,
   "history": [
     {
       "d": "2026-11-28",
       "r": 475,
       "s": 57647.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 468,
+      "s": 57654.0
     }
-  ],
-  "followers": 110
+  ]
 }

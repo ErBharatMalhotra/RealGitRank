@@ -9,21 +9,22 @@
   "issue_comments": 4,
   "releases": 0,
   "active_days": 20,
-  "window_days": 390,
+  "window_days": 391,
   "activity": 167899,
   "rank_score": 167899,
-  "rank": 134,
-  "avatar_url": "",
+  "rank": 132,
+  "avatar_url": "https://avatars.githubusercontent.com/u/15001792?u=db5c8fe31d96049a807c318a39eb89b432b2deb4&v=4",
   "bio": "",
   "company": "",
   "location": "",
+  "followers": 11,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
-  "prev_rank": 349,
-  "prev_score": 269.0,
-  "rank_delta": 215,
-  "score_delta": 167630.0,
+  "window_end": "2026-11-28",
+  "prev_rank": 134,
+  "prev_score": 167899.0,
+  "rank_delta": 2,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -34,7 +35,11 @@
       "d": "2026-11-28",
       "r": 134,
       "s": 167899.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 132,
+      "s": 167899.0
     }
-  ],
-  "followers": 11
+  ]
 }

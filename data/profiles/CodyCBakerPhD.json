@@ -5,21 +5,22 @@
   "total_pushes": 49243,
   "merged_prs": 95,
   "closed_issues": 109,
-  "pr_reviews": 383,
+  "pr_reviews": 384,
   "issue_comments": 337,
   "releases": 7,
-  "active_days": 21,
-  "window_days": 390,
-  "activity": 50174,
-  "rank_score": 50174,
-  "rank": 535,
+  "active_days": 22,
+  "window_days": 391,
+  "activity": 50175,
+  "rank_score": 50175,
+  "rank": 526,
   "avatar_url": "https://avatars.githubusercontent.com/u/51133164?u=2d8519cefcf362edff54ce08de73825dd41b31b4&v=4",
   "bio": "Data-driven problem solver",
-  "company": "",
-  "location": "",
+  "company": "Dartmouth College",
+  "location": "Burlington, VT",
+  "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "dandi-compute/dandi-compute-runner",
@@ -42,10 +43,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 995,
-  "prev_score": 138.0,
-  "rank_delta": 460,
-  "score_delta": 50036.0,
+  "prev_rank": 535,
+  "prev_score": 50174.0,
+  "rank_delta": 9,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -56,7 +57,11 @@
       "d": "2026-11-28",
       "r": 535,
       "s": 50174.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 526,
+      "s": 50175.0
     }
-  ],
-  "followers": 30
+  ]
 }

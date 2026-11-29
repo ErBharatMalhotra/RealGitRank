@@ -1,0 +1,30 @@
+{
+  "username": "ebrasha",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 28590,
+  "merged_prs": 1,
+  "closed_issues": 2,
+  "pr_reviews": 0,
+  "issue_comments": 1,
+  "releases": 14,
+  "active_days": 0,
+  "window_days": 391,
+  "activity": 28608,
+  "rank_score": 28608,
+  "rank": 989,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-28",
+  "history": [
+    {
+      "d": "2026-11-29",
+      "r": 989,
+      "s": 28608.0
+    }
+  ]
+}

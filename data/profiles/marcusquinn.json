@@ -6,20 +6,21 @@
   "merged_prs": 1715,
   "closed_issues": 1755,
   "pr_reviews": 454,
-  "issue_comments": 7943,
+  "issue_comments": 7947,
   "releases": 522,
   "active_days": 17,
-  "window_days": 390,
-  "activity": 54380,
-  "rank_score": 54380,
-  "rank": 506,
+  "window_days": 391,
+  "activity": 54384,
+  "rank_score": 54384,
+  "rank": 498,
   "avatar_url": "https://avatars.githubusercontent.com/u/6428977?u=135e0cc0e5b6e10572147e5ad35c0b563c4135c3&v=4",
   "bio": "Building aidevops.sh, and lots of cool things with it.\r\n\r\nOpen-Source wins.\r\n\r\nYou can't lose what you give freely.\r\n\r\nKnowledge shared, multiplies.",
   "company": "@wpallstars @evergreenjersey @awardsapp",
   "location": "London, UK, Los-angeles, California, England, Jersey",
+  "followers": 287,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "marcusquinn/aidevops",
@@ -42,10 +43,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 616,
-  "prev_score": 204.0,
-  "rank_delta": 110,
-  "score_delta": 54176.0,
+  "prev_rank": 506,
+  "prev_score": 54380.0,
+  "rank_delta": 8,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -56,7 +57,11 @@
       "d": "2026-11-28",
       "r": 506,
       "s": 54380.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 498,
+      "s": 54384.0
     }
-  ],
-  "followers": 287
+  ]
 }

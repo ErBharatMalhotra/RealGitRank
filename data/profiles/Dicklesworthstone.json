@@ -6,20 +6,21 @@
   "merged_prs": 10,
   "closed_issues": 565,
   "pr_reviews": 1,
-  "issue_comments": 1194,
+  "issue_comments": 1197,
   "releases": 112,
-  "active_days": 21,
-  "window_days": 390,
-  "activity": 91223,
-  "rank_score": 91223,
-  "rank": 296,
+  "active_days": 22,
+  "window_days": 391,
+  "activity": 91226,
+  "rank_score": 91226,
+  "rank": 291,
   "avatar_url": "https://avatars.githubusercontent.com/u/35050222?u=c715075cd36c39b7605d0b21dabf70b679ea71f1&v=4",
   "bio": "Building in NY",
   "company": "",
   "location": "",
+  "followers": 3590,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/frankengit",
@@ -34,10 +35,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 174,
-  "prev_score": 440.0,
-  "rank_delta": -122,
-  "score_delta": 90783.0,
+  "prev_rank": 296,
+  "prev_score": 91223.0,
+  "rank_delta": 5,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -63,7 +64,11 @@
       "d": "2026-11-28",
       "r": 296,
       "s": 91223.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 291,
+      "s": 91226.0
     }
-  ],
-  "followers": 3590
+  ]
 }

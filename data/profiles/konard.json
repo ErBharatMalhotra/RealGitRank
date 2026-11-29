@@ -6,20 +6,21 @@
   "merged_prs": 2065,
   "closed_issues": 749,
   "pr_reviews": 4,
-  "issue_comments": 11473,
+  "issue_comments": 11475,
   "releases": 1,
-  "active_days": 16,
-  "window_days": 390,
-  "activity": 35728,
-  "rank_score": 35728,
-  "rank": 736,
+  "active_days": 17,
+  "window_days": 391,
+  "activity": 35730,
+  "rank_score": 35730,
+  "rank": 720,
   "avatar_url": "https://avatars.githubusercontent.com/u/1431904?u=eef2c91c80a671714d3fd8c08ef91b297840056b&v=4",
   "bio": "I \u2764\ufe0f\u200d\ud83d\udd25 open-source.\r\nI in \ud83e\udd70 with Rust, JavaScript, C#, C++, Python.",
-  "company": "",
-  "location": "",
+  "company": "@link-foundation @link-assistant @linksplatform @deep-foundation",
+  "location": "Planet Earth",
+  "followers": 377,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "link-assistant/formal-ai",
@@ -46,12 +47,20 @@
       "prs": 1
     }
   ],
+  "prev_rank": 736,
+  "prev_score": 35728.0,
+  "rank_delta": 16,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
       "r": 736,
       "s": 35728.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 720,
+      "s": 35730.0
     }
-  ],
-  "followers": 377
+  ]
 }

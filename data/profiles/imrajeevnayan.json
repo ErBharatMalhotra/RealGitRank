@@ -9,23 +9,32 @@
   "issue_comments": 0,
   "releases": 0,
   "active_days": 4,
-  "window_days": 390,
+  "window_days": 391,
   "activity": 71077,
   "rank_score": 71077,
-  "rank": 375,
+  "rank": 368,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
+  "followers": 22,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
+  "prev_rank": 375,
+  "prev_score": 71077.0,
+  "rank_delta": 7,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-28",
       "r": 375,
       "s": 71077.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 368,
+      "s": 71077.0
     }
-  ],
-  "followers": 22
+  ]
 }

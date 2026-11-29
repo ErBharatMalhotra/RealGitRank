@@ -1,0 +1,31 @@
+{
+  "username": "monrapps",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 28344,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 391,
+  "activity": 28344,
+  "rank_score": 28344,
+  "rank": 995,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 23,
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-28",
+  "history": [
+    {
+      "d": "2026-11-29",
+      "r": 995,
+      "s": 28344.0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "username": "hookzof",
+  "country": "",
+  "primary_language": "Go",
+  "total_pushes": 28619,
+  "merged_prs": 1,
+  "closed_issues": 0,
+  "pr_reviews": 1,
+  "issue_comments": 2,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 391,
+  "activity": 28623,
+  "rank_score": 28623,
+  "rank": 988,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 133,
+  "score_version": "v3-activity",
+  "window_start": "2025-11-01",
+  "window_end": "2026-11-28",
+  "history": [
+    {
+      "d": "2026-11-29",
+      "r": 988,
+      "s": 28623.0
+    }
+  ]
+}

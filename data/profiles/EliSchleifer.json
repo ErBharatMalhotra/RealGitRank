@@ -3,27 +3,28 @@
   "country": "",
   "primary_language": "Python",
   "total_pushes": 4701,
-  "merged_prs": 30894,
+  "merged_prs": 30899,
   "closed_issues": 0,
   "pr_reviews": 12,
-  "issue_comments": 30455,
+  "issue_comments": 30460,
   "releases": 2,
-  "active_days": 25,
-  "window_days": 390,
-  "activity": 66064,
-  "rank_score": 66064,
-  "rank": 415,
+  "active_days": 26,
+  "window_days": 391,
+  "activity": 66074,
+  "rank_score": 66074,
+  "rank": 407,
   "avatar_url": "https://avatars.githubusercontent.com/u/1265982?v=4",
   "bio": "",
   "company": "trunk.io",
   "location": "",
+  "followers": 244,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-27",
+  "window_end": "2026-11-28",
   "counted_merges": [
     {
       "repo": "merge-demo/mergequeue-turborepo",
-      "prs": 75
+      "prs": 77
     },
     {
       "repo": "merge-demo/mergequeue-st",
@@ -35,7 +36,7 @@
     },
     {
       "repo": "merge-demo/mergequeue-buck",
-      "prs": 22
+      "prs": 23
     },
     {
       "repo": "trunk-io/flake-farm",
@@ -51,21 +52,21 @@
     },
     {
       "repo": "merge-demo/mergequeue-nx",
-      "prs": 13
+      "prs": 14
     },
     {
       "repo": "merge-demo/mergequeue-github",
-      "prs": 12
+      "prs": 13
     },
     {
       "repo": "elischleifer-trunk/lg-luma",
       "prs": 1
     }
   ],
-  "prev_rank": 117,
-  "prev_score": 589.0,
-  "rank_delta": -298,
-  "score_delta": 65475.0,
+  "prev_rank": 415,
+  "prev_score": 66064.0,
+  "rank_delta": 8,
+  "score_delta": 10.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -76,7 +77,11 @@
       "d": "2026-11-28",
       "r": 415,
       "s": 66064.0
+    },
+    {
+      "d": "2026-11-29",
+      "r": 407,
+      "s": 66074.0
     }
-  ],
-  "followers": 244
+  ]
 }
