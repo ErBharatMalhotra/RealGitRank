@@ -16,6 +16,9 @@ and materialising every row (then sorting a second list) was several gigabytes
 on the CI runner. Only the detailed board is kept in memory; the compact long
 tail is handed to the caller row by row.
 """
+import os
+import tempfile
+
 import duckdb
 
 COMPONENTS = (
@@ -60,6 +63,13 @@ def rank_users(parquet_file_path, detail_limit=None, on_tail=None):
     """
     con = duckdb.connect()
     try:
+        # ORDER BY on 22M rows would otherwise keep the whole sorted result in
+        # RAM (~7.6 GB). A cap below that forces DuckDB to spill runs to disk,
+        # trading a little I/O for several GB of headroom.
+        temp_dir = os.path.join(tempfile.gettempdir(), "realgitrank-duckdb")
+        os.makedirs(temp_dir, exist_ok=True)
+        con.execute("SET memory_limit = '3GB'")
+        con.execute("SET temp_directory = ?", [temp_dir])
         cursor = con.execute(
             f"""
             SELECT username, {", ".join(COMPONENTS)},
