@@ -1,5 +1,7 @@
 """The public search layer carries an explicit state and the activity score."""
-from chunks import dedupe_rows, public_row, search_row
+import pytest
+
+from chunks import dedupe_rows, ensure_tail, public_row, search_row
 
 
 def test_dedupe_keeps_best_rank():
@@ -30,6 +32,16 @@ def test_public_row_adds_follower_tier_only_when_known():
     assert public_row({"username": "a", "followers": 0})["follower_tier"] == "0"
     assert public_row({"username": "b", "followers": 120})["follower_tier"] == "100-199"
     assert "follower_tier" not in public_row({"username": "c"})
+
+
+def test_ensure_tail_guards_against_a_shrunken_board(monkeypatch):
+    """A site rebuild without the gitignored tail must fail, not publish 50k."""
+    monkeypatch.delenv("RGR_REQUIRE_TAIL", raising=False)
+    ensure_tail(0)  # allowed when the caller does not require the tail
+    monkeypatch.setenv("RGR_REQUIRE_TAIL", "1")
+    ensure_tail(120000)
+    with pytest.raises(SystemExit):
+        ensure_tail(0)
 
 
 def test_public_row_strips_classification_fields():

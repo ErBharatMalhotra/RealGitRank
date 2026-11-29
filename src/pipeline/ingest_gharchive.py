@@ -26,7 +26,7 @@ quality signals usually stay NaN ("unknown") rather than being invented; the sco
 engine skips the corresponding penalties for unknown values instead of guessing.
 Merged PRs are recognised from both action="merged" and action="closed"+merged=true.
 """
-import gzip, json, os, sys, urllib.request
+import gzip, json, os, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from statistics import pstdev
 
@@ -45,20 +45,97 @@ TEST_KEYWORDS = ("test", "spec", "pytest", "jest", "unittest", "e2e", "coverage"
 # Keep parquet small enough for the repo
 MAX_USERS = 50000
 
+# Download resilience. A dropped connection used to leave a truncated .gz that
+# the next run reused as-is (``os.path.exists``), and gzip happily streams a
+# truncated body, so the missing tail was counted as "a quiet hour" forever.
+DOWNLOAD_ATTEMPTS = 3
+RETRY_BACKOFF_SECONDS = (5, 20, 45)
+MIN_HOUR_BYTES = 1024
+# A day with fewer verified hours than this is not recorded at all: the run
+# fails instead of scoring and publishing a thin day.
+MIN_HOURS_PER_DAY = 20
 
-def download_hour(date_str, hour, out_dir):
-    url = f"{BASE}/{date_str}-{hour}.json.gz"
+# Accumulator fields that simply add up when two runs over the day are merged.
+_SUM_FIELDS = (
+    "total_pushes", "merged_prs", "merged_pr_weighted", "closed_issues",
+    "multi_file_prs", "test_hits", "evidence", "ci_pushes", "pr_reviews",
+    "issue_comments", "releases", "stars_received", "forks_received",
+)
+
+
+def hour_file_is_valid(path):
+    """True when an hourly file is a complete, readable gzip stream.
+
+    Every byte is read so the gzip trailer/CRC is checked: only then is a
+    cached file trusted or a fresh download accepted.
+    """
+    try:
+        if os.path.getsize(path) < MIN_HOUR_BYTES:
+            return False
+        with gzip.open(path, "rb") as f:
+            while f.read(1 << 20):
+                pass
+        return True
+    except (OSError, EOFError, gzip.BadGzipFile):
+        return False
+
+
+def download_hour(date_str, hour, out_dir, attempts=DOWNLOAD_ATTEMPTS):
+    """Download one hourly file, retrying and never keeping a bad body."""
     path = os.path.join(out_dir, f"{date_str}-{hour}.json.gz")
     if os.path.exists(path):
-        return path
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "RealGitRank/1.0"})
-        with urllib.request.urlopen(req, timeout=120) as resp, open(path, "wb") as out:
-            out.write(resp.read())
-        return path
-    except Exception as e:
-        print(f"  skip hour {hour}: {e}")
-        return None
+        if hour_file_is_valid(path):
+            return path
+        print(f"  hour {hour}: cached file is truncated, re-downloading", flush=True)
+        os.remove(path)
+
+    url = f"{BASE}/{date_str}-{hour}.json.gz"
+    part = path + ".part"
+    last_error = None
+    for attempt in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "RealGitRank/1.0"})
+            with urllib.request.urlopen(req, timeout=120) as resp, open(part, "wb") as out:
+                while True:
+                    chunk = resp.read(1 << 16)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+            if not hour_file_is_valid(part):
+                raise ValueError("truncated or empty gzip body")
+            os.replace(part, path)
+            return path
+        except Exception as e:
+            last_error = e
+            if os.path.exists(part):
+                os.remove(part)
+            if attempt + 1 < attempts:
+                delay = RETRY_BACKOFF_SECONDS[min(attempt, len(RETRY_BACKOFF_SECONDS) - 1)]
+                print(f"  retry hour {hour} in {delay}s: {e}", flush=True)
+                time.sleep(delay)
+    print(f"  skip hour {hour}: {last_error}", flush=True)
+    return None
+
+
+def merge_agg(target, source):
+    """Fold one hour's accumulators into the day's accumulator."""
+    for login, d in source.items():
+        current = target.get(login)
+        if current is None:
+            target[login] = d
+            continue
+        for key in _SUM_FIELDS:
+            current[key] = current.get(key, 0) + d.get(key, 0)
+        current["repos"].update(d.get("repos") or ())
+        current["commit_msgs"].update(d.get("commit_msgs") or ())
+        current["hours"].extend(d.get("hours") or ())
+        current["dates"].update(d.get("dates") or ())
+        current["pr_files"].extend(d.get("pr_files") or ())
+        current["merged_pr_refs"].extend(d.get("merged_pr_refs") or ())
+        for repo, count in (d.get("merged_repos") or {}).items():
+            current["merged_repos"][repo] = current["merged_repos"].get(repo, 0) + int(count)
+        if not current.get("org"):
+            current["org"] = d.get("org") or ""
 
 
 def is_bot_login(login):
@@ -337,13 +414,55 @@ def ingest_day(target_date, rolling_dir="data/rolling", write_raw=True):
     if not files:
         return 0
 
+    # Each hour is folded into its own accumulator first, so an hour that fails
+    # to parse can be retried (or skipped) without double counting the events
+    # that were already read from it.
     agg = {}
-    stats = {"events": 0, "bot_events": 0, "hours": len(files)}
-    for f in files:
-        try:
-            aggregate_events(read_events(f), agg, stats)
-        except Exception as e:
-            print(f"  error processing {f}: {e}")
+    stats = {"events": 0, "bot_events": 0}
+    hours_ok = 0
+    failed_hours = []
+    for h in range(24):
+        path = os.path.join(raw_dir, f"{date_str}-{h}.json.gz")
+        hour_ok = False
+        for attempt in range(2):
+            if not os.path.exists(path):
+                path = download_hour(date_str, h, raw_dir, attempts=1)
+                if not path:
+                    break
+            hour_agg = {}
+            hour_stats = {"events": 0, "bot_events": 0}
+            try:
+                aggregate_events(read_events(path), hour_agg, hour_stats)
+                stats["events"] += hour_stats["events"]
+                stats["bot_events"] += hour_stats["bot_events"]
+                merge_agg(agg, hour_agg)
+                hour_ok = True
+                break
+            except Exception as e:
+                # Delete the unreadable body: a cached copy would keep failing and
+                # the hours after the truncation would silently disappear.
+                try:
+                    os.remove(path)
+                except OSError:
+                    pass
+                print(f"  hour {h} unreadable ({e}); refetching", flush=True)
+                path = download_hour(date_str, h, raw_dir, attempts=1) or ""
+        if hour_ok:
+            hours_ok += 1
+        else:
+            failed_hours.append(h)
+
+    stats["hours"] = hours_ok
+    if failed_hours:
+        stats["hours_failed"] = failed_hours
+        print(f"  hours not verified: {failed_hours}", flush=True)
+    if hours_ok < MIN_HOURS_PER_DAY:
+        print(
+            f"FAIL: only {hours_ok}/24 hours of {date_str} verified; refusing to "
+            "record a thin day (the next run retries the same date)",
+            flush=True,
+        )
+        return 0
 
     attribute_ci_pushes(target_date, agg, stats)
     print(f"Aggregated {len(agg)} users from {stats['events']} events "

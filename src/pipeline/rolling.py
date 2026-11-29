@@ -115,6 +115,11 @@ def write_day_shard(date_str, agg, rolling_dir=ROLLING_DIR, stats=None):
             value = int(stats.get(key) or 0)
             if value:
                 payload["stats"][key] = value
+        # Hours the ingest could not verify. Published so a degraded day is
+        # visible instead of looking like a genuinely quiet one.
+        failed = sorted(int(h) for h in (stats.get("hours_failed") or ()))
+        if failed:
+            payload["stats"]["hours_failed"] = failed
     with gzip.open(path, "wt", encoding="utf-8") as f:
         json.dump(payload, f, separators=(",", ":"))
     return path, len(users)
@@ -123,7 +128,7 @@ def write_day_shard(date_str, agg, rolling_dir=ROLLING_DIR, stats=None):
 def window_source_stats(end_date, days=WINDOW_DAYS, rolling_dir=ROLLING_DIR):
     """How much source activity the window actually contains (or None if unknown)."""
     dates = window_dates(end_date, days, rolling_dir)
-    events = bot_events = hours = ci_pushes = 0
+    events = bot_events = hours = ci_pushes = missing_hours = 0
     known_days = 0
     for date_str in dates:
         try:
@@ -138,6 +143,7 @@ def window_source_stats(end_date, days=WINDOW_DAYS, rolling_dir=ROLLING_DIR):
         events += int(stats.get("events") or 0)
         bot_events += int(stats.get("bot_events") or 0)
         hours += int(stats.get("hours") or 0)
+        missing_hours += len(stats.get("hours_failed") or ())
         ci_pushes += int(stats.get("ci_pushes") or 0)
     if not known_days:
         return None
@@ -152,6 +158,8 @@ def window_source_stats(end_date, days=WINDOW_DAYS, rolling_dir=ROLLING_DIR):
     }
     if ci_pushes:
         source["ci_pushes"] = ci_pushes
+    if missing_hours:
+        source["missing_hours"] = missing_hours
     return source
 
 

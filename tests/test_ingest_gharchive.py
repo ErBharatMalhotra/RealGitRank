@@ -3,7 +3,10 @@ from datetime import datetime
 
 import pytest
 
-from ingest_gharchive import aggregate_events, build_rows, has_test_signal, is_bot_login
+from ingest_gharchive import (
+    aggregate_events, build_rows, has_test_signal, hour_file_is_valid, is_bot_login,
+    merge_agg,
+)
 
 
 def event(login, etype, repo="owner/repo", when=None, payload=None):
@@ -158,6 +161,96 @@ def test_bot_accounts_are_skipped():
 def test_users_without_shipping_activity_are_filtered():
     out = rows([event("talker", "IssueCommentEvent")])
     assert out == []
+
+
+def test_truncated_hour_file_is_rejected(tmp_path):
+    """A dropped download must never be trusted as a quiet hour."""
+    import gzip
+    import json
+
+    payload = "\n".join(json.dumps({"n": i}) for i in range(2000))
+    good = tmp_path / "2026-11-24-6.json.gz"
+    with gzip.open(good, "wt", encoding="utf-8") as f:
+        f.write(payload)
+    assert hour_file_is_valid(str(good))
+
+    # Header and part of the body: big enough to pass a size check, still corrupt.
+    truncated = tmp_path / "truncated.json.gz"
+    truncated.write_bytes(good.read_bytes()[: len(good.read_bytes()) // 2])
+    assert not hour_file_is_valid(str(truncated))
+
+    empty = tmp_path / "empty.json.gz"
+    empty.write_bytes(b"")
+    assert not hour_file_is_valid(str(empty))
+
+
+def test_merge_agg_sums_two_hours_of_one_user():
+    first = aggregate_events([push("alice", ["one"], when=datetime(2026, 11, 20, 9))])
+    second = aggregate_events([push("alice", ["two"], when=datetime(2026, 11, 20, 10))])
+    merged = {}
+    merge_agg(merged, first)
+    merge_agg(merged, second)
+
+    r = by_name(build_rows(merged), "alice")
+    assert r["total_pushes"] == 2
+    assert r["distinct_active_hours"] == 2
+    assert r["active_shipping_weeks"] == 1
+
+
+def _write_hours(root, date_str, hours):
+    """Fake hourly files (gzip-valid, above the minimum size) for ingest_day."""
+    import gzip
+    import json
+    import os as _os
+
+    raw = root / "data" / "gharchive_raw"
+    raw.mkdir(parents=True, exist_ok=True)
+    for h in hours:
+        event = {
+            "id": str(h), "type": "PushEvent", "actor": {"login": "bench"},
+            "repo": {"name": "bench/app"}, "org": {}, "created_at": f"{date_str}T{h:02d}:00:00Z",
+            "payload": {"commits": [{"message": _os.urandom(1500).hex()}]},
+        }
+        with gzip.open(raw / f"{date_str}-{h}.json.gz", "wt", encoding="utf-8") as f:
+            f.write(json.dumps(event))
+    return raw
+
+
+def test_ingest_day_uses_only_verified_hours(tmp_path, monkeypatch):
+    import ingest_gharchive as ingest
+
+    date_str = "2026-11-24"
+    raw = _write_hours(tmp_path, date_str, range(24))
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(ingest, "download_hour",
+                        lambda d, h, out, attempts=3: str(raw / f"{d}-{h}.json.gz")
+                        if (raw / f"{d}-{h}.json.gz").exists() else None)
+    monkeypatch.setattr(ingest, "attribute_ci_pushes", lambda *a, **k: None)
+
+    users = ingest.ingest_day(datetime(2026, 11, 24))
+    assert users > 0
+
+    import gzip
+    import json
+    with gzip.open(tmp_path / "data" / "rolling" / f"{date_str}.json.gz", "rt") as f:
+        stats = json.load(f)["stats"]
+    assert stats["hours"] == 24
+    assert "hours_failed" not in stats
+
+
+def test_ingest_day_refuses_to_record_a_thin_day(tmp_path, monkeypatch):
+    import ingest_gharchive as ingest
+
+    date_str = "2026-11-24"
+    raw = _write_hours(tmp_path, date_str, range(18))  # 6 hours never arrive
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(ingest, "download_hour",
+                        lambda d, h, out, attempts=3: str(raw / f"{d}-{h}.json.gz")
+                        if (raw / f"{d}-{h}.json.gz").exists() else None)
+    monkeypatch.setattr(ingest, "attribute_ci_pushes", lambda *a, **k: None)
+
+    assert ingest.ingest_day(datetime(2026, 11, 24)) == 0
+    assert not (tmp_path / "data" / "rolling" / f"{date_str}.json.gz").exists()
 
 
 def test_gharchive_file_round_trip(tmp_path):

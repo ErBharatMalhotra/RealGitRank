@@ -111,10 +111,26 @@ def search_row(entry, page):
     ]
 
 
+def ensure_tail(tail_count):
+    """Refuse to publish a shrunken board when the caller requires the tail.
+
+    ``data/long_tail.json`` is gitignored, so a checkout used for a fast site
+    rebuild does not have it. Without this guard the site silently publishes
+    only the detailed top 50,000 and every ranked account below that line
+    disappears. ``RGR_REQUIRE_TAIL=1`` turns that into a hard failure.
+    """
+    if os.environ.get("RGR_REQUIRE_TAIL") == "1" and tail_count <= 0:
+        raise SystemExit(
+            "refusing to publish: data/long_tail.json is missing or empty, so the "
+            "board would shrink to the detailed top 50,000"
+        )
+
+
 def load_rows():
     """Detailed leaderboard rows plus the compact long tail, in rank order.
 
-    Returns ``(rows, detailed_count)`` so callers can bound the substring index.
+    Returns ``(rows, detailed_count, tail_count)`` so callers can bound the
+    substring index and detect a missing tail.
     """
     with open("data/leaderboard.json", encoding="utf-8") as f:
         detailed = json.load(f)
@@ -131,6 +147,7 @@ def load_rows():
     # the detailed row (it has country, language and profile data) over the copy
     # left behind by an older run.
     seen = {u["username"].lower() for u in rows}
+    tail_count = 0
     for u in tail:
         if not u.get("username"):
             continue
@@ -139,15 +156,17 @@ def load_rows():
             continue
         seen.add(key)
         rows.append(public_row(u))
+        tail_count += 1
     rows.sort(key=lambda u: u.get("rank") or 0)
     detailed_count = sum(1 for u in rows if u["username"].lower() in detailed_names)
-    return rows, detailed_count
+    return rows, detailed_count, tail_count
 
 
 def main():
     os.makedirs(os.path.join(PUBLIC_DATA, "chunks"), exist_ok=True)
 
-    rows, detailed_count = load_rows()
+    rows, detailed_count, tail_count = load_rows()
+    ensure_tail(tail_count)
 
     # The full leaderboard is not used by the site (chunks are) and is the single
     # largest published file, so it is not part of the public layer at all.
@@ -207,7 +226,8 @@ def main():
         os.remove(stale_search)
 
     print(
-        f"Chunks: {pages} pages x {CHUNK_SIZE} = {total} ranked users, "
+        f"Chunks: {pages} pages x {CHUNK_SIZE} = {total} ranked users "
+        f"({detailed_count} detailed + {tail_count} tail), "
         f"search buckets: {len(buckets)}, substring names: {detailed_count} "
         "(classification fields stripped)"
     )

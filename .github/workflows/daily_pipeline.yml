@@ -18,6 +18,7 @@ permissions:
   issues: write
   pages: write
   id-token: write
+  actions: read   # site rebuild downloads the long-tail artifact
 
 env:
   PYTHONUNBUFFERED: "1"
@@ -157,13 +158,30 @@ jobs:
           rsync -a --exclude 'gharchive_raw/' --exclude 'rolling/' --exclude 'raw.parquet' \
             --exclude 'activity/' --exclude 'activity.parquet' \
             --exclude '*.log' --exclude 'enrichment_cache.json' --exclude 'language_cache.json' \
-            --exclude 'leaderboard.json' --exclude 'long_tail.json' --exclude 'history/' \
+            --exclude 'leaderboard.json' --exclude 'long_tail.json*' --exclude 'history/' \
             --exclude 'automation_signals.json' \
             data/ web/public/data/
           python -m src.pipeline.chunks
           cd web
           npm ci
           npm run build
+
+      # The long tail is gitignored (too big to commit) but the site needs it to
+      # publish every ranked account. Keep it as an artifact so a fast site
+      # rebuild can restore the full board instead of shrinking to the top 50k.
+      - name: Cache the ranked long tail
+        run: |
+          gzip -1 -c data/long_tail.json > data/long_tail.json.gz
+          ls -lh data/long_tail.json.gz
+
+      - name: Upload long-tail artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-tail
+          path: data/long_tail.json.gz
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
 
       - name: Commit snapshots + site
         run: |
@@ -225,9 +243,30 @@ jobs:
       - name: Install deps
         run: pip install -r requirements.txt
 
+      # data/long_tail.json is gitignored, so a fresh checkout only has the
+      # detailed top 50,000. Restore the full tail from the newest full run's
+      # artifact first; without it this job would publish a shrunken board.
+      - name: Restore full leaderboard tail
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          artifact_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=long-tail&per_page=20" \
+            --jq '[.artifacts[] | select(.expired == false)][0].id // empty')
+          if [ -z "$artifact_id" ]; then
+            echo "::error::No long-tail artifact from a full pipeline run. Refusing to publish a top-50k-only board."
+            exit 1
+          fi
+          run_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact_id" --jq '.workflow_run.id')
+          gh run download "$run_id" --name long-tail --dir data
+          gunzip -f data/long_tail.json.gz
+          test -s data/long_tail.json
+          echo "Restored long tail from run $run_id"
+
       - name: Rebuild static site
         env:
           PUBLIC_GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+          RGR_REQUIRE_TAIL: "1"
         run: |
           python -m src.pipeline.sitemap
           rm -rf web/public/data
@@ -235,7 +274,7 @@ jobs:
           rsync -a --exclude 'gharchive_raw/' --exclude 'rolling/' --exclude 'raw.parquet' \
             --exclude 'activity/' --exclude 'activity.parquet' \
             --exclude '*.log' --exclude 'enrichment_cache.json' --exclude 'language_cache.json' \
-            --exclude 'leaderboard.json' --exclude 'long_tail.json' --exclude 'history/' \
+            --exclude 'leaderboard.json' --exclude 'long_tail.json*' --exclude 'history/' \
             --exclude 'automation_signals.json' \
             data/ web/public/data/
           python -m src.pipeline.chunks

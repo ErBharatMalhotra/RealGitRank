@@ -12,6 +12,7 @@ web/build.log
 data/enrichment_cache.json
 data/automation_signals.json
 data/long_tail.json
+data/long_tail.json.gz
 data/language_cache.json
 web/public/data/
 web/public/data/chunks/
