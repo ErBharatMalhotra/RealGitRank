@@ -164,13 +164,14 @@ def test_follower_tier_buckets():
     assert follower_tier(0) == "0"
     assert follower_tier(1) == "1-49"
     assert follower_tier(49) == "1-49"
-    assert follower_tier(50) == "50+"
-    assert follower_tier(99) == "50+"
-    assert follower_tier(100) == "100+"
-    assert follower_tier(199) == "100+"
-    assert follower_tier(200) == "200+"
-    assert follower_tier(300) == "300+"
-    assert follower_tier(499) == "300+"
+    assert follower_tier(50) == "50-99"
+    assert follower_tier(99) == "50-99"
+    assert follower_tier(100) == "100-199"
+    assert follower_tier(199) == "100-199"
+    assert follower_tier(200) == "200-299"
+    assert follower_tier(299) == "200-299"
+    assert follower_tier(300) == "300-499"
+    assert follower_tier(499) == "300-499"
     assert follower_tier(500) == "500+"
     assert follower_tier(50_000) == "500+"
 
@@ -178,7 +179,7 @@ def test_follower_tier_buckets():
 def test_compact_user_publishes_follower_tier_only_when_enriched():
     # Enriched: a real 0 is published as tier "0", not "unknown".
     assert compact_user(entry(3, followers=0))["follower_tier"] == "0"
-    assert compact_user(entry(3, followers=120))["follower_tier"] == "100+"
+    assert compact_user(entry(3, followers=120))["follower_tier"] == "100-199"
     # Unenriched: no followers field, so no tier at all (client shows Unknown).
     assert "follower_tier" not in compact_user(entry(4))
 

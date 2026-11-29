@@ -102,7 +102,14 @@ def badge_url(username, rank):
     return f"{SITE}/badges/default.svg"
 
 
-FOLLOWER_TIERS = ((500, "500+"), (300, "300+"), (200, "200+"), (100, "100+"), (50, "50+"), (1, "1-49"))
+FOLLOWER_TIERS = (
+    (500, "500+"),
+    (300, "300-499"),
+    (200, "200-299"),
+    (100, "100-199"),
+    (50, "50-99"),
+    (1, "1-49"),
+)
 
 
 def follower_tier(followers):

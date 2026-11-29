@@ -28,7 +28,7 @@ def test_search_row_never_publishes_a_listed_state():
 
 def test_public_row_adds_follower_tier_only_when_known():
     assert public_row({"username": "a", "followers": 0})["follower_tier"] == "0"
-    assert public_row({"username": "b", "followers": 120})["follower_tier"] == "100+"
+    assert public_row({"username": "b", "followers": 120})["follower_tier"] == "100-199"
     assert "follower_tier" not in public_row({"username": "c"})
 
 
