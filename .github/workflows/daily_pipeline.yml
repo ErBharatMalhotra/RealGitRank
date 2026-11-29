@@ -162,6 +162,7 @@ jobs:
             --exclude 'automation_signals.json' \
             data/ web/public/data/
           python -m src.pipeline.chunks
+          python -m src.pipeline.verify_public
           cd web
           npm ci
           npm run build
@@ -307,6 +308,7 @@ jobs:
             --exclude 'automation_signals.json' \
             data/ web/public/data/
           python -m src.pipeline.chunks
+          python -m src.pipeline.verify_public
           cd web
           npm ci
           npm run build

@@ -5,6 +5,18 @@ const SITE = 'https://realgitrank.bharatdn.com';
 const CORRECTION_URL = 'https://github.com/ErBharatMalhotra/RealGitRank/issues/new?title=Correction%20or%20opt-out%20request&body=GitHub%20username%3A%20%0AWhat%20should%20change%3A%20';
 let coverage = null;
 let validation = null;
+let status = {};
+let boardIndex = {};
+try {
+  status = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), '..', 'data', 'status.json'), 'utf-8'));
+} catch (e) { status = {}; }
+try {
+  boardIndex = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'public', 'data', 'chunks', 'index.json'), 'utf-8'));
+} catch (e) { boardIndex = {}; }
+const rankedTotal = Number(status.users_ranked || status.users_total || 0);
+const listedTotal = Number(status.users_listed || boardIndex.listed || 0);
+const excludedAutomation = Number(status.excluded_automation || 0);
+const snapshotDigest = boardIndex.snapshot_sha256 || '';
 try {
   coverage = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'public', 'data', 'coverage.json'), 'utf-8'));
 } catch (e) { coverage = null; }
@@ -152,6 +164,27 @@ const components = [
     ) : (
       <p class="note">The weekly validation job has not produced a report yet. Until then, treat merge counts as unvalidated.</p>
     )}
+
+    <h2 id="board">Board size and exclusions</h2>
+    <div class="panel">
+      <p>
+        Snapshot <strong>{(String(status.last_run_utc || '')).slice(0, 10) || 'unknown'}</strong>:
+        <strong>{rankedTotal.toLocaleString()}</strong> ranked accounts, of which
+        <strong>{listedTotal.toLocaleString()}</strong> are listed with page chunks and a full component
+        breakdown. The rest are reachable by exact username through the gzip shards.
+      </p>
+      <p>
+        <strong>{excludedAutomation.toLocaleString()}</strong> accounts matched the automation login pattern and are
+        not ranked at all. This is a public naming rule, not a hidden multiplier: the score of every
+        account that remains is still the plain sum of the six event counts.
+      </p>
+      <p class="note" style="margin-bottom:0">
+        Window {status.window_start || '—'} → {status.window_end || '—'}. Account states are published in
+        <code>/data/chunks/index.json</code> (<code>total</code>, <code>listed</code>, <code>pages</code>).
+        {snapshotDigest && <>Snapshot digest: <code>{snapshotDigest.slice(0, 16)}…</code></>}
+        <a href="/status/">Live pipeline status →</a>
+      </p>
+    </div>
 
     <h2>Static JSON API</h2>
     <p>All endpoints are pre-built files on GitHub Pages, so they are cacheable and cost nothing to serve.</p>

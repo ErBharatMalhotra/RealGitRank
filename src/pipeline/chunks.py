@@ -25,6 +25,7 @@ Three public layers are written here:
   user, not just the rows the table has already loaded.
 """
 import gzip
+import hashlib
 import json
 import os
 import sys
@@ -305,9 +306,20 @@ def main():
         if old.endswith(".json") or old.endswith(".json.gz"):
             os.remove(os.path.join(search_dir, old))
 
+    # A digest over the exact published board, so any observer can tell whether
+    # two snapshots are the same without downloading 21.8M rows. Rows are hashed
+    # in rank order as `username\trank\tscore\n`, listed first, then the tail
+    # (which is already rank-ordered).
+    digest = hashlib.sha256()
+
+    def add_digest(entry):
+        score = round(float(entry.get("rank_score") or 0), 1)
+        digest.update(f"{entry['username']}\t{entry.get('rank')}\t{score}\n".encode("utf-8"))
+
     shards = _ShardWriter(search_dir)
     for index, entry in enumerate(listed):
         page = index // CHUNK_SIZE + 1
+        add_digest(entry)
         shards.add(search_bucket(entry["username"]), search_row(entry, page))
 
     # Stream the tail: skipped names already listed, one row at a time.
@@ -322,6 +334,7 @@ def main():
             continue
         seen.add(key)
         entry = public_row(row)
+        add_digest(entry)
         shards.add(search_bucket(name), search_row(entry, 0))
         tail_count += 1
 
@@ -345,6 +358,8 @@ def main():
             "schema": SEARCH_SCHEMA,
             "buckets": buckets,
             "names": "names.json",
+            "snapshot_sha256": digest.hexdigest(),
+            "hash_rule": "sha256 of 'username\\trank\\tscore\\n' for every ranked account in rank order",
         }, f)
 
     # Keep a small manifest so clients can discover the buckets (and the counts)
@@ -354,7 +369,9 @@ def main():
                    "detailed": listed_count, "pages": pages,
                    "chunk_size": CHUNK_SIZE, "bucket_length": BUCKET_LENGTH,
                    "schema": SEARCH_SCHEMA, "buckets": buckets,
-                   "names": "names.json"}, f)
+                   "names": "names.json",
+                   "snapshot_sha256": digest.hexdigest(),
+                   "hash_rule": "sha256 of 'username\\trank\\tscore\\n' for every ranked account in rank order"}, f)
 
     stale_search = os.path.join(PUBLIC_DATA, "search.json")
     if os.path.exists(stale_search):

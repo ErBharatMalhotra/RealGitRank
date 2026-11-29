@@ -1,0 +1,111 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+function readJson(relative) {
+  try {
+    return JSON.parse(fs.readFileSync(path.resolve(process.cwd(), '..', relative), 'utf-8'));
+  } catch (e) {
+    return {};
+  }
+}
+
+const status = readJson('data/status.json');
+const index = readJson('web/public/data/chunks/index.json');
+const coverage = readJson('data/coverage.json');
+const lastRun = String(status.last_run_utc || '');
+const ageHours = Number(status.data_age_hours);
+const stale = Number.isFinite(ageHours) && ageHours > 36;
+const ranked = Number(status.users_ranked || status.users_total || status.users || 0);
+const listed = Number(status.users_listed || index.listed || 0);
+const excluded = Number(status.excluded_automation || 0);
+const events = Number(status.ingest && status.ingest.events || 0);
+const botShare = Number(status.ingest && status.ingest.bot_share_pct || 0);
+const windowStart = status.window_start || '—';
+const windowEnd = status.window_end || '—';
+const digest = index.snapshot_sha256 || '';
+const scoreVersion = status.score_version || 'unknown';
+const source = status.source || 'unknown';
+
+const rows = [
+  ['Last successful run', lastRun || 'not published yet'],
+  ['Data age (hours)', Number.isFinite(ageHours) ? String(ageHours) : 'unknown'],
+  ['Ranked accounts', ranked.toLocaleString()],
+  ['Listed with page chunks', listed.toLocaleString()],
+  ['Automation excluded by login pattern', excluded.toLocaleString()],
+  ['Window', `${windowStart} → ${windowEnd}`],
+  ['Score version', scoreVersion],
+  ['Source', source],
+  ['Events in this snapshot', events.toLocaleString()],
+  ['Bot share of raw events', `${botShare}%`],
+];
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Status — RealGitRank</title>
+    <meta name="description" content="RealGitRank pipeline status: last snapshot, board size, automation exclusions, data window and the snapshot digest." />
+    <link rel="canonical" href="https://realgitrank.bharatdn.com/status/" />
+    <style>
+      :root { --bg: #0b0f19; --panel: #131a2b; --ink: #e8ecf4; --muted: #8a93a6; --accent: #f59e0b; --accent-2: #14b8a6; --line: #1f2740; --bad: #f43f5e; }
+      body { font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; background: var(--bg); color: var(--ink); line-height: 1.6; }
+      h1 { font-size: 2.1rem; margin: 0 0 4px; }
+      h1 span { color: var(--accent); }
+      .sub { color: var(--muted); margin: 0 0 22px; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .banner { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 0 0 18px; background: rgba(20,184,166,0.08); }
+      .banner.stale { background: rgba(244,63,94,0.1); border-color: rgba(244,63,94,0.4); }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      td { padding: 9px 10px; border-bottom: 1px solid var(--line); }
+      td:first-child { color: var(--muted); width: 55%; }
+      code { background: #0b1220; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 12px; word-break: break-all; }
+      .note { color: var(--muted); font-size: 13px; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <a href="/">← Leaderboard</a>
+    <h1>Pipeline <span>status</span></h1>
+    <p class="sub">Everything on this page is computed from the published snapshot, not typed by hand.</p>
+
+    <div class={`banner${stale ? ' stale' : ''}`}>
+      {stale
+        ? `The newest snapshot is ${Number.isFinite(ageHours) ? ageHours + ' hours' : 'older than expected'} old. The daily pipeline may be delayed; the last good data stays online.`
+        : 'The snapshot is fresh: the daily pipeline published it within the expected window.'}
+    </div>
+
+    <table>
+      <tbody>
+        {rows.map(([label, value]) => (
+          <tr><td>{label}</td><td>{value}</td></tr>
+        ))}
+      </tbody>
+    </table>
+
+    {digest && (
+      <p class="note">
+        Snapshot digest: <code>{digest}</code><br />
+        <code>sha256</code> of <code>username⇥rank⇥score⇥newline</code> for every ranked account in rank order.
+        Two identical digests mean the same board; it is published in <a href="/data/chunks/index.json"><code>/data/chunks/index.json</code></a>.
+      </p>
+    )}
+
+    <p class="note">
+      Listed accounts (top 50,000) have page chunks and a component breakdown; the rest of the
+      board is reachable by username through the gzip search shards.
+      Automation is excluded by a public login pattern (<code>-bot</code>, <code>[bot]</code>, <code>-ci</code>,
+      <code>-automation</code>, <code>-mirror</code>, <code>dependabot</code>, <code>renovate</code>,
+      <code>github-actions</code>), never by a hidden score adjustment.
+      <a href="/methodology/">Methodology</a>.
+    </p>
+
+    <p class="note">
+      A failed run does not overwrite this snapshot: the site rebuild refuses to publish a board
+      that shrank by more than 10%. Failures open an issue in
+      <a href="https://github.com/ErBharatMalhotra/RealGitRank/actions" target="_blank" rel="noopener noreferrer">GitHub Actions ↗</a>.
+      {coverage && coverage.validation ? `Last independent validation: ${coverage.validation.match_rate}% match across ${coverage.validation.events_checked} events.` : ''}
+    </p>
+  </body>
+</html>

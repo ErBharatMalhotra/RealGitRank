@@ -13,6 +13,7 @@ urls = [
     "https://realgitrank.bharatdn.com/methodology/",
     "https://realgitrank.bharatdn.com/badges/",
     "https://realgitrank.bharatdn.com/countries/",
+    "https://realgitrank.bharatdn.com/status/",
 ]
 for u in lb[:1000]:
     urls.append(f"https://realgitrank.bharatdn.com/profile/{u['username']}/")
@@ -35,6 +36,22 @@ for u in lb:
 for language, count in sorted(language_counts.items()):
     if count >= MIN_LANGUAGE_USERS:
         urls.append(f"https://realgitrank.bharatdn.com/language/{slug(language)}/")
+
+# Country x language pages exist only with real depth (>= 25 listed developers),
+# matching web/src/pages/country/[country]/[language].astro.
+MIN_COMBO_USERS = 25
+combo_counts = {}
+for u in lb:
+    country = u.get("country")
+    language = u.get("primary_language")
+    if country and language and language != "Unknown":
+        key = (country, language)
+        combo_counts[key] = combo_counts.get(key, 0) + 1
+for (country, language), count in sorted(combo_counts.items()):
+    if count >= MIN_COMBO_USERS:
+        urls.append(
+            f"https://realgitrank.bharatdn.com/country/{slug(country)}/{slug(language)}/"
+        )
 
 lastmod = ""
 try:
