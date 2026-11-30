@@ -1,6 +1,7 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
+import { facetSlugs } from '../data/facetSlug.js';
 
 // The filter lists are built from the whole published board, not the first page
 // of rows: the first 250 ranked accounts only carry a handful of countries, so
@@ -17,6 +18,10 @@ const tally = (pick) => {
 };
 const countryOptions = tally((user) => user.country);
 const languageOptions = tally((user) => user.primary_language);
+// The dropdown value is only a label; the slug names the facet file the build
+// writes for that value (see src/pages/data/facet).
+const countrySlugs = facetSlugs(countryOptions.map(([name]) => name));
+const languageSlugs = facetSlugs(languageOptions.map(([name]) => name));
 ---
 <html lang="en">
   <head>
@@ -187,13 +192,13 @@ const languageOptions = tally((user) => user.primary_language);
       <select id="country">
         <option value="">All countries</option>
         {countryOptions.map(([name, count]) => (
-          <option value={name.toLowerCase()}>{name} ({count})</option>
+          <option value={name.toLowerCase()} data-slug={countrySlugs.get(name)}>{name} ({count})</option>
         ))}
       </select>
       <select id="lang">
         <option value="">All languages</option>
         {languageOptions.map(([name, count]) => (
-          <option value={name.toLowerCase()}>{name} ({count})</option>
+          <option value={name.toLowerCase()} data-slug={languageSlugs.get(name)}>{name} ({count})</option>
         ))}
       </select>
       <select id="followerTier" title="GitHub followers, enriched for the top 50,000 only">
@@ -320,23 +325,80 @@ const languageOptions = tally((user) => user.primary_language);
         return tr;
       }
 
-      function applyFilter() {
-        const v = q.value.toLowerCase();
+      // A country's or language's listed users are spread across the whole
+      // ranked 50,000, not just the 250-row page on screen, so filtering the
+      // loaded rows left most selections with an empty table. The build writes
+      // one file per value (data/facet/<kind>/<slug>.json) holding every listed
+      // user of it; selecting a value loads that file instead.
+      let facetRows = [];
+      let facetKey = '';
+      let filterSeq = 0;
+      const facetCache = new Map();
+
+      async function loadFacet() {
+        const c = countrySel.value;
+        const l = langSel.value;
+        if (!c && !l) { facetKey = ''; facetRows = []; return; }
+        const sel = c ? countrySel : langSel;
+        const option = sel.options[sel.selectedIndex];
+        const slug = option && option.dataset.slug;
+        if (!slug) { facetKey = ''; facetRows = []; return; }
+        const key = `${c ? 'country' : 'language'}/${slug}`;
+        if (key === facetKey) return;
+        facetKey = key;
+        facetRows = [];
+        if (!facetCache.has(key)) {
+          let rows = [];
+          try {
+            const res = await fetch(`/data/facet/${key}.json`);
+            if (res.ok) rows = await res.json();
+          } catch (e) { rows = []; }
+          facetCache.set(key, Array.isArray(rows) ? rows : []);
+        }
+        if (facetKey === key) facetRows = facetCache.get(key) || [];
+      }
+
+      function renderRows(list) {
+        tbody.innerHTML = '';
+        if (!list.length) {
+          tbody.innerHTML = '<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:24px">No listed developers match these filters.</td></tr>';
+          return;
+        }
+        const frag = document.createDocumentFragment();
+        list.forEach((u) => frag.appendChild(row(u)));
+        tbody.appendChild(frag);
+      }
+
+      async function applyFilter() {
+        const seq = ++filterSeq;
+        const v = q.value.trim().toLowerCase();
         const c = countrySel.value;
         const l = langSel.value;
         const f = followerSel.value;
-        let visible = 0;
-        document.querySelectorAll('#tbl tbody tr').forEach(r => {
-          const match = (r.dataset.u.includes(v) || r.dataset.c.includes(v) || r.dataset.l.includes(v))
-            && (!c || r.dataset.c === c) && (!l || r.dataset.l === l)
-            && (!f || r.dataset.f === f);
-          r.style.display = match ? '' : 'none';
-          if (match) visible++;
+        await loadFacet();
+        if (seq !== filterSeq) return;
+        const base = facetKey ? facetRows : allData;
+        const matches = base.filter((u) => {
+          const name = String(u.username || '').toLowerCase();
+          const country = String(u.country || '').toLowerCase();
+          const language = String(u.primary_language || '').toLowerCase();
+          const text = !v || name.includes(v) || country.includes(v) || language.includes(v);
+          return text && (!c || country === c) && (!l || language === l)
+            && (!f || (u.follower_tier || 'unknown') === f);
         });
-        const filtered = c || l || f;
-        stats.textContent = visible === 0 && filtered
-          ? `No match in the ${allData.length} loaded rows — press Load more, or open /countries/ for the full country board.`
-          : `Showing ${visible} of ${allData.length} loaded (${totalPages > 1 ? currentPage + '/' + totalPages + ' pages' : ''})`;
+        renderRows(matches);
+        if (facetKey) {
+          const chosen = c ? countrySel : langSel;
+          const label = (chosen.options[chosen.selectedIndex].textContent || chosen.value)
+            .replace(/\s*\([\d,]+(?:\+)?\)\s*$/, '');
+          stats.textContent = matches.length === facetRows.length
+            ? `Showing all ${facetRows.length.toLocaleString()} listed ${label} developers. Country and language come from GitHub profile enrichment, so accounts without it are not listed under either.`
+            : `Showing ${matches.length.toLocaleString()} of ${facetRows.length.toLocaleString()} listed ${label} developers.`;
+          loadmore.style.display = 'none';
+        } else {
+          stats.textContent = `Showing ${matches.length} of ${allData.length} loaded (${totalPages > 1 ? currentPage + '/' + totalPages + ' pages' : ''})`;
+          loadmore.style.display = currentPage >= totalPages ? 'none' : '';
+        }
         renderRemote(v);
       }
 
@@ -352,7 +414,7 @@ const languageOptions = tally((user) => user.primary_language);
       async function loadPage(p) {
         const r = await fetch(`/data/chunks/page_${p}.json`);
         const data = await r.json();
-        data.forEach(u => { allData.push(u); tbody.appendChild(row(u)); });
+        data.forEach(u => allData.push(u));
         currentPage = p;
         if (p === 1) {
           fetch('/data/status.json').then((r) => r.json()).then((s) => {
@@ -437,7 +499,8 @@ const languageOptions = tally((user) => user.primary_language);
       // from the chunk row already loaded in the table.
       function loadedRow(name) {
         const want = String(name).toLowerCase();
-        return allData.find((u) => (u.username || '').toLowerCase() === want) || null;
+        return allData.find((u) => (u.username || '').toLowerCase() === want)
+          || facetRows.find((u) => (u.username || '').toLowerCase() === want) || null;
       }
 
       async function openDetails(name) {
