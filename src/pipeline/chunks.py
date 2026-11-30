@@ -23,11 +23,20 @@ Three public layers are written here:
 * ``search/names.json`` — ``[username, rank]`` for the listed board so a
   substring search ("bharat" finding "ErBharatMalhotra") can reach every listed
   user, not just the rows the table has already loaded.
+* ``search/detail/<three chars>.json.gz`` — the activity breakdown for the top
+  250,000 ranked accounts (the listed board plus the upper half of the tail):
+  ``[username, rank, score, pushes, merged_prs, closed_issues, reviews,
+  comments, releases, active_days]``. A profile page can show *how* a score was
+  built for every account a visitor is likely to look up, not only the top
+  50,000. Three-character prefixes keep each shard small; the whole layer is
+  built in memory (~250k short rows) and written one file at a time, because
+  ~28,000 open gzip handles would exhaust the process limit.
 """
 import gzip
 import hashlib
 import json
 import os
+import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -36,8 +45,20 @@ from static_api import follower_tier
 CHUNK_SIZE = 250
 PUBLIC_DATA = "web/public/data"
 LONG_TAIL_PATH = "data/long_tail.json"
-SEARCH_SCHEMA = 4
+SEARCH_SCHEMA = 5
 BUCKET_LENGTH = 2
+DETAIL_PREFIX_LENGTH = 3
+DETAIL_RANK_LIMIT = 250000
+# Order matches run.py's tail row: score, then these seven values.
+DETAIL_COMPONENTS = (
+    "total_pushes",
+    "merged_prs",
+    "closed_issues",
+    "pr_reviews",
+    "issue_comments",
+    "releases",
+    "active_days",
+)
 
 # Never published: these describe a per-account judgement, not a score.
 HIDDEN_FIELDS = ("is_bot_classified", "is_human_verified", "bot_penalty", "bot_evidence")
@@ -220,17 +241,83 @@ def iter_tail_rows(path=LONG_TAIL_PATH, block_size=TAIL_BLOCK_BYTES):
             yield obj
 
 
+def _int_or_none(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def normalize_tail_row(obj):
-    """Turn a tail object or ``[username, rank, score]`` array into a dict."""
+    """Turn a tail object or compact array into a dict.
+
+    Arrays carry ``[username, rank, score]`` and, for ranks up to the detail
+    limit, the seven activity components after it. Older runs stop at three, so
+    the extra fields are only read when present.
+    """
     if isinstance(obj, dict):
         return obj if obj.get("username") else None
     if isinstance(obj, (list, tuple)) and obj and obj[0]:
-        return {
+        row = {
             "username": obj[0],
             "rank": obj[1] if len(obj) > 1 else None,
             "rank_score": obj[2] if len(obj) > 2 else None,
         }
+        for offset, name in enumerate(DETAIL_COMPONENTS, start=3):
+            if len(obj) > offset:
+                row[name] = _int_or_none(obj[offset])
+        return row
     return None
+
+
+def detail_prefix(username):
+    """First three lower-case alphanumerics, padded with ``_``.
+
+    ``ErBharatMalhotra`` -> ``erb``, ``x`` -> ``x__``, ``-weird`` -> ``_we``.
+    """
+    name = (username or "").lower()
+    chars = [c if c in SEARCH_BUCKETS else "_" for c in name[:DETAIL_PREFIX_LENGTH]]
+    return "".join(chars).ljust(DETAIL_PREFIX_LENGTH, "_")
+
+
+def detail_row(entry):
+    """Public breakdown record for the detail layer."""
+    row = [
+        entry["username"],
+        entry.get("rank"),
+        round(float(entry.get("rank_score") or 0), 1),
+    ]
+    row.extend(int(entry.get(name) or 0) for name in DETAIL_COMPONENTS)
+    return row
+
+
+class DetailWriter:
+    """Buffer detail rows by 3-character prefix, then write one gzip each.
+
+    ~28,000 distinct prefixes at 250k rows: keeping every output file open the
+    way ``_ShardWriter`` does would hit the per-process file-handle limit, so rows
+    are grouped in memory (a few tens of MB) and each file is written and closed
+    in turn.
+    """
+
+    def __init__(self, directory):
+        self.directory = directory
+        self.groups = {}
+
+    def add(self, entry):
+        self.groups.setdefault(detail_prefix(entry["username"]), []).append(detail_row(entry))
+
+    def close(self):
+        keys = sorted(self.groups)
+        for key in keys:
+            with gzip.open(
+                os.path.join(self.directory, f"{key}.json.gz"),
+                "wt", encoding="utf-8", compresslevel=9,
+            ) as handle:
+                json.dump(self.groups[key], handle, separators=(",", ":"), ensure_ascii=False)
+        total = sum(len(rows) for rows in self.groups.values())
+        self.groups = {}
+        return keys, total
 
 
 def load_rows():
@@ -336,6 +423,11 @@ def main():
         if old.endswith(".json") or old.endswith(".json.gz"):
             os.remove(os.path.join(search_dir, old))
 
+    detail_dir = os.path.join(search_dir, "detail")
+    if os.path.isdir(detail_dir):
+        shutil.rmtree(detail_dir)
+    os.makedirs(detail_dir, exist_ok=True)
+
     # A digest over the exact published board, so any observer can tell whether
     # two snapshots are the same without downloading 21.8M rows. Rows are hashed
     # in rank order as `username\trank\tscore\n`, listed first, then the tail
@@ -347,10 +439,13 @@ def main():
         digest.update(f"{entry['username']}\t{entry.get('rank')}\t{score}\n".encode("utf-8"))
 
     shards = _ShardWriter(search_dir)
+    detail = DetailWriter(detail_dir)
     for index, entry in enumerate(listed):
         page = index // CHUNK_SIZE + 1
         add_digest(entry)
         shards.add(search_bucket(entry["username"]), search_row(entry, page))
+        if (entry.get("rank") or 0) <= DETAIL_RANK_LIMIT:
+            detail.add(entry)
 
     # Stream the tail: skipped names already listed, one row at a time.
     tail_count = 0
@@ -366,9 +461,15 @@ def main():
         entry = public_row(row)
         add_digest(entry)
         shards.add(search_bucket(name), search_row(entry, 0))
+        # Only rows whose tail record actually carries the components: a site
+        # rebuild from an older cached long tail has three-field rows, and
+        # publishing those as a breakdown would show all-zero components.
+        if (entry.get("rank") or 0) <= DETAIL_RANK_LIMIT and "total_pushes" in entry:
+            detail.add(entry)
         tail_count += 1
 
     buckets = shards.close()
+    detail_shards, detail_total = detail.close()
     total = listed_count + tail_count
     ensure_tail(tail_count)
 
@@ -391,6 +492,10 @@ def main():
             "schema": SEARCH_SCHEMA,
             "buckets": buckets,
             "names": "names.json",
+            "detail_prefix": DETAIL_PREFIX_LENGTH,
+            "detail_shards": len(detail_shards),
+            "detail_total": detail_total,
+            "detail_rank_limit": DETAIL_RANK_LIMIT,
             "snapshot_sha256": digest.hexdigest(),
             "hash_rule": "sha256 of 'username\\trank\\tscore\\n' for every ranked account in rank order",
         }, f)
@@ -403,6 +508,10 @@ def main():
                    "chunk_size": CHUNK_SIZE, "bucket_length": BUCKET_LENGTH,
                    "schema": SEARCH_SCHEMA, "buckets": buckets,
                    "names": "names.json",
+                   "detail_prefix": DETAIL_PREFIX_LENGTH,
+                   "detail_shards": len(detail_shards),
+                   "detail_total": detail_total,
+                   "detail_rank_limit": DETAIL_RANK_LIMIT,
                    "snapshot_sha256": digest.hexdigest(),
                    "hash_rule": "sha256 of 'username\\trank\\tscore\\n' for every ranked account in rank order"}, f)
 
@@ -414,6 +523,7 @@ def main():
         f"Chunks: {pages} listed pages x {CHUNK_SIZE} = {listed_count} listed users, "
         f"{total} ranked total ({tail_count} tail), "
         f"{len(buckets)} two-character gzip shards, "
+        f"detail: {detail_total} accounts in {len(detail_shards)} three-character shards, "
         f"name index: {listed_count} (classification fields stripped)"
     )
 

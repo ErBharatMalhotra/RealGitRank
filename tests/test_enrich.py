@@ -68,6 +68,45 @@ def test_missing_users_are_skipped_and_requests_name_the_portfolio_fields(monkey
     assert "stargazerCount" in calls[0]
 
 
+def test_language_enrichment_is_cached_resumable_and_country_first(monkeypatch, tmp_path):
+    """The committed cache is the memory; known-country rows are fetched first."""
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "leaderboard.json").write_text(json.dumps([
+        {"username": "plain", "rank": 1, "country": ""},
+        {"username": "known", "rank": 5, "country": "India"},
+        {"username": "cached", "rank": 3, "country": "India"},
+    ]), encoding="utf-8")
+    (data / "language_cache.json").write_text(json.dumps({"cached": "Go"}), encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    queries = []
+
+    def fake_urlopen(req, timeout=30):
+        queries.append(json.loads(req.data.decode())["query"])
+        return _Resp({"data": {
+            "u0": {"repositories": {"nodes": [{"primaryLanguage": {"name": "Python"}}]}},
+            "u1": {"repositories": {"nodes": [{"primaryLanguage": {"name": "Python"}}]}},
+        }})
+
+    monkeypatch.setattr(enrich, "TOKEN", "test-token")
+    monkeypatch.setattr(enrich.urllib.request, "urlopen", fake_urlopen)
+
+    assert enrich.enrich_language(top_n=10, batch_sleep=0) is True
+
+    assert len(queries) == 1
+    # Country known first, even though "plain" has the better rank.
+    assert queries[0].index("known") < queries[0].index("plain")
+    # An already cached account is never paid for again.
+    assert "cached" not in queries[0]
+
+    cache = json.loads((data / "language_cache.json").read_text(encoding="utf-8"))
+    assert cache["known"] == "Python" and cache["plain"] == "Python"
+    lb = json.loads((data / "leaderboard.json").read_text(encoding="utf-8"))
+    by_name = {u["username"]: u for u in lb}
+    assert by_name["known"]["primary_language"] == "Python"
+    assert by_name["cached"]["primary_language"] == "Go"
+
+
 def test_missing_calendar_defaults_to_zero(monkeypatch):
     fake_graphql(monkeypatch, {"data": {"u0": {
         "login": "dev",

@@ -327,8 +327,62 @@ def enrich(top_n=50000, do_language=False):
     return True
 
 
-def enrich_language(top_n=1000):
-    """One-time: fetch primary language from top repos. Cached permanently."""
+def language_query(logins):
+    """Primary language of the most-starred owned repos, one query per batch."""
+    if not TOKEN:
+        return {}
+    parts = []
+    for j, login in enumerate(logins):
+        safe = login.replace('"', '\\"')
+        parts.append(
+            f'u{j}: user(login: "{safe}") {{ repositories(first: 3, '
+            'orderBy: {field: STARGAZERS, direction: DESC}) '
+            '{ nodes { primaryLanguage { name } } } } }'
+        )
+    query = "query { " + " ".join(parts) + " }"
+    body = json.dumps({"query": query}).encode()
+    req = urllib.request.Request(GQL_URL, data=body, headers={
+        "Authorization": f"Bearer {TOKEN}",
+        "Content-Type": "application/json",
+        "User-Agent": "RealGitRank/1.0",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise RateLimited() from e
+        print(f"  GQL error: {e}")
+        return {}
+    except Exception as e:
+        print(f"  GQL error: {e}")
+        return {}
+    errors = data.get("errors") or []
+    if any("rate limit" in str(err).lower() for err in errors):
+        raise RateLimited()
+    result = {}
+    for j, login in enumerate(logins):
+        u = (data.get("data") or {}).get(f"u{j}")
+        if u:
+            repos = (u.get("repositories") or {}).get("nodes") or []
+            langs = [
+                r.get("primaryLanguage", {}).get("name")
+                for r in repos if r.get("primaryLanguage")
+            ]
+            result[login] = langs[0] if langs else ""
+    return result
+
+
+def enrich_language(top_n=50000, max_seconds=0, batch_sleep=0.35):
+    """Resumable primary-language enrichment for the listed board.
+
+    Language drives the country x language pages, so the cache
+    (``data/language_cache.json``, committed) is the durable store rather than a
+    one-shot lookup: every run adds a budgeted slice, and a rate-limit stop keeps
+    everything fetched so far. Accounts whose country is known are fetched first,
+    because those are the rows that make a country x language page deep enough
+    to publish. ``max_seconds=0`` means no budget.
+    """
     if not TOKEN:
         print("No token — skipping language enrichment")
         return False
@@ -336,49 +390,44 @@ def enrich_language(top_n=1000):
     cache_path = "data/language_cache.json"
     cache = {}
     if os.path.exists(cache_path):
-        with open(cache_path) as f:
+        with open(cache_path, encoding="utf-8") as f:
             cache = json.load(f)
 
-    with open("data/leaderboard.json") as f:
+    with open("data/leaderboard.json", encoding="utf-8") as f:
         lb = json.load(f)
-    top_users = sorted(lb, key=lambda x: x["rank"])[:top_n]
-    to_fetch = [u["username"] for u in top_users if u["username"] not in cache]
+    top_users = sorted(lb, key=lambda x: x.get("rank") or 0)[:top_n]
+    rank_by_name = {u["username"]: u.get("rank") or 0 for u in top_users if u.get("username")}
+    has_country = {u["username"] for u in top_users if u.get("country")}
+    pending = [name for name in rank_by_name if name not in cache]
+    pending.sort(key=lambda name: (0 if name in has_country else 1, rank_by_name[name]))
 
-    print(f"Language enrichment: {len(to_fetch)} new (cached: {len(cache)})")
+    print(
+        f"Language enrichment: {len(pending)} to fetch (cached: {len(cache)}, "
+        f"budget: {max_seconds or 'none'}s)"
+    )
 
-    for i in range(0, len(to_fetch), BATCH):
-        batch = to_fetch[i:i + BATCH]
-        parts = []
-        for j, login in enumerate(batch):
-            safe = login.replace('"', '\\"')
-            parts.append(f'u{j}: user(login: "{safe}") {{ repositories(first: 3, orderBy: {{field: STARGAZERS, direction: DESC}}) {{ nodes {{ primaryLanguage {{ name }} }} }} }}')
-        query = "query { " + " ".join(parts) + " }"
-        body = json.dumps({"query": query}).encode()
-        req = urllib.request.Request(GQL_URL, data=body, headers={
-            "Authorization": f"Bearer {TOKEN}",
-            "Content-Type": "application/json",
-            "User-Agent": "RealGitRank/1.0",
-        })
+    started = time.time()
+    fetched = 0
+    for i in range(0, len(pending), BATCH):
+        if max_seconds and time.time() - started > max_seconds:
+            print("  budget reached; stopping for this run")
+            break
+        batch = pending[i:i + BATCH]
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                data = json.loads(resp.read())
-        except Exception as e:
-            print(f"  GQL error: {e}")
-            continue
-        for j, login in enumerate(batch):
-            u = (data.get("data") or {}).get(f"u{j}")
-            if u:
-                repos = (u.get("repositories") or {}).get("nodes") or []
-                langs = [r.get("primaryLanguage", {}).get("name") for r in repos if r.get("primaryLanguage")]
-                cache[login] = langs[0] if langs else ""
-        time.sleep(1)
-        if (i // BATCH) % 5 == 0:
-            with open(cache_path, "w") as f:
-                json.dump(cache, f)
-            print(f"  {min(i + BATCH, len(to_fetch))}/{len(to_fetch)}")
+            result = language_query(batch)
+        except RateLimited:
+            print("  rate limited; stopping for this run")
+            break
+        cache.update(result)
+        fetched += len(result)
+        if (i // BATCH) % 10 == 0:
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(cache, f, separators=(",", ":"))
+            print(f"  {min(i + BATCH, len(pending))}/{len(pending)} attempted, {fetched} cached")
+        time.sleep(batch_sleep)
 
-    with open(cache_path, "w") as f:
-        json.dump(cache, f)
+    with open(cache_path, "w", encoding="utf-8") as f:
+        json.dump(cache, f, separators=(",", ":"))
 
     # Apply to leaderboard + profiles
     updated = 0
@@ -389,16 +438,16 @@ def enrich_language(top_n=1000):
             updated += 1
             prof_path = f"data/profiles/{u['username']}.json"
             if os.path.exists(prof_path):
-                with open(prof_path) as f:
+                with open(prof_path, encoding="utf-8") as f:
                     prof = json.load(f)
                 prof["primary_language"] = lang
-                with open(prof_path, "w") as f:
+                with open(prof_path, "w", encoding="utf-8") as f:
                     json.dump(prof, f, indent=2)
 
-    with open("data/leaderboard.json", "w") as f:
+    with open("data/leaderboard.json", "w", encoding="utf-8") as f:
         json.dump(lb, f, indent=2)
 
-    print(f"Language enrichment: {updated} updated")
+    print(f"Language enrichment: fetched {fetched}, {updated} updated, cache {len(cache)}")
     return True
 
 

@@ -26,13 +26,17 @@ from history import (
 from profiles import PROFILE_LIMIT, prune_profiles_for_leaderboard
 from quality_gates import users_total_shrink
 from rolling import WINDOW_DAYS, prune_window, window_source_stats
-from scoring_engine import count_excluded, rank_users
+from scoring_engine import COMPONENTS, count_excluded, rank_users
 
 SCORE_VERSION = "v3-activity"
 # Detailed rows committed to git. Everyone else is still ranked and published
 # (profile/score/search); the compact long tail is written to a gitignored file
 # that the chunk step then turns into public payload pages.
 LEADERBOARD_LIMIT = 50000
+# Accounts up to this rank keep their activity components in the compact tail,
+# so the chunk step can publish a detailed breakdown for the top 250,000
+# without a second, full-width leaderboard file.
+DETAIL_TAIL_LIMIT = 250000
 LONG_TAIL_PATH = "data/long_tail.json"
 
 
@@ -135,15 +139,21 @@ def main():
 
     # Arrays, not objects: at ~21.8M rows the field names alone were hundreds of
     # megabytes in the file and in the gzipped artifact the site rebuild restores.
+    # Ranks up to DETAIL_TAIL_LIMIT append the six activity components and the
+    # active-day count, which is what the 3-character detail shards publish.
     def write_tail(entry):
         nonlocal tail_count
         if tail_count:
             tail_file.write(",")
-        tail_file.write(json.dumps([
+        row = [
             entry["username"],
             entry["rank"],
             round(float(entry.get("rank_score") or 0), 1),
-        ], separators=(",", ":"), ensure_ascii=False))
+        ]
+        if entry["rank"] <= DETAIL_TAIL_LIMIT:
+            row.extend(int(entry.get(name) or 0) for name in COMPONENTS)
+            row.append(int(entry.get("active_days") or 0))
+        tail_file.write(json.dumps(row, separators=(",", ":"), ensure_ascii=False))
         tail_count += 1
 
     try:

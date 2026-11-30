@@ -119,10 +119,13 @@ jobs:
           GH_ENRICH_TOKEN: ${{ secrets.GH_ENRICH_TOKEN }}
         run: python src/pipeline/enrich.py || echo "enrichment skipped (no token)"
 
-      - name: Enrich language (one-time, cached) — optional
+      # Language feeds the country x language pages. The cache
+      # (data/language_cache.json) is committed, so the listed board fills in
+      # over successive runs instead of restarting from the top 1,000 each day.
+      - name: Enrich language (resumable, country-first) — optional
         env:
           GH_ENRICH_TOKEN: ${{ secrets.GH_ENRICH_TOKEN }}
-        run: python -c "import sys; sys.path.insert(0,'src/pipeline'); from enrich import enrich_language; enrich_language()" || echo "language enrichment skipped"
+        run: python -c "import sys; sys.path.insert(0,'src/pipeline'); from enrich import enrich_language; enrich_language(top_n=50000, max_seconds=600)" || echo "language enrichment skipped"
 
       # Followers are the only signal behind the follower-tier filter. The full
       # portfolio query is too heavy to batch at scale, so this cheap pass fills

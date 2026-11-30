@@ -1,10 +1,14 @@
 """The public search layer carries an explicit state and the activity score."""
+import gzip
 import json
 
 import pytest
 
 from chunks import (
+    DetailWriter,
     dedupe_rows,
+    detail_prefix,
+    detail_row,
     ensure_tail,
     iter_tail_rows,
     legacy_bucket,
@@ -115,3 +119,86 @@ def test_normalize_tail_row_handles_both_formats():
     assert normalize_tail_row([None, 1, 2]) is None
     assert normalize_tail_row({}) is None
     assert normalize_tail_row("nope") is None
+
+
+def test_normalize_tail_row_reads_the_activity_breakdown():
+    row = normalize_tail_row(["dev", 7, 3.0, 10, 2, 1, 0, 5, 3, 42])
+    assert row["total_pushes"] == 10
+    assert row["merged_prs"] == 2
+    assert row["closed_issues"] == 1
+    assert row["pr_reviews"] == 0
+    assert row["issue_comments"] == 5
+    assert row["releases"] == 3
+    assert row["active_days"] == 42
+    # Older runs stop at the score; no components are invented.
+    assert "total_pushes" not in normalize_tail_row(["old", 900000, 1.0])
+
+
+def test_detail_prefix_pads_to_three_characters():
+    assert detail_prefix("ErBharatMalhotra") == "erb"
+    assert detail_prefix("9lives") == "9li"
+    assert detail_prefix("x") == "x__"
+    assert detail_prefix("-weird") == "_we"
+    assert detail_prefix("") == "___"
+
+
+def test_detail_row_is_the_public_breakdown():
+    assert detail_row({
+        "username": "alice", "rank": 1, "rank_score": 5.0,
+        "total_pushes": 4, "merged_prs": 1, "closed_issues": 0,
+        "pr_reviews": 0, "issue_comments": 0, "releases": 0, "active_days": 3,
+    }) == ["alice", 1, 5.0, 4, 1, 0, 0, 0, 0, 3]
+
+
+def test_main_publishes_detail_shards_and_passes_verification(tmp_path, monkeypatch):
+    """The index advertises the detail layer and verify_public accepts it."""
+    import chunks
+    import verify_public
+
+    monkeypatch.delenv("RGR_REQUIRE_TAIL", raising=False)
+    (tmp_path / "data").mkdir()
+    (tmp_path / "web" / "public" / "data").mkdir(parents=True)
+    listed = [
+        {
+            "username": f"user{i}", "rank": i + 1, "rank_score": 100 - i,
+            "total_pushes": i, "merged_prs": 1, "closed_issues": 0,
+            "pr_reviews": 0, "issue_comments": 0, "releases": 0, "active_days": 5,
+        }
+        for i in range(3)
+    ]
+    (tmp_path / "data" / "leaderboard.json").write_text(json.dumps(listed), encoding="utf-8")
+    tail = [[f"tail{i}", 4 + i, 50 - i, i, 1, 0, 0, 2, 0, 7] for i in range(3)]
+    # An older cached tail stops at the score; it must not become a zero breakdown.
+    tail.append(["oldtail", 7, 5.0])
+    (tmp_path / "data" / "long_tail.json").write_text(json.dumps(tail), encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+
+    chunks.main()
+
+    index = json.loads(
+        (tmp_path / "web" / "public" / "data" / "chunks" / "index.json").read_text(encoding="utf-8")
+    )
+    assert index["detail_total"] == 6
+    assert index["detail_rank_limit"] == 250000
+    detail_files = list((tmp_path / "web" / "public" / "data" / "search" / "detail").glob("*.json.gz"))
+    assert len(detail_files) == index["detail_shards"]
+    assert verify_public.check(
+        "web/public/data", {"users_ranked": 6}, min_buckets=0
+    ) == []
+
+
+def test_detail_writer_groups_rows_into_gzip_shards(tmp_path):
+    writer = DetailWriter(str(tmp_path))
+    writer.add({
+        "username": "alice", "rank": 1, "rank_score": 5.0,
+        "total_pushes": 4, "merged_prs": 1, "closed_issues": 0,
+        "pr_reviews": 0, "issue_comments": 0, "releases": 0, "active_days": 3,
+    })
+    writer.add({"username": "alex", "rank": 2, "rank_score": 2.0})
+    keys, total = writer.close()
+    assert keys == ["ale", "ali"]
+    assert total == 2
+    with gzip.open(tmp_path / "ali.json.gz", "rt", encoding="utf-8") as f:
+        assert json.load(f) == [["alice", 1, 5.0, 4, 1, 0, 0, 0, 0, 3]]
+    with gzip.open(tmp_path / "ale.json.gz", "rt", encoding="utf-8") as f:
+        assert json.load(f) == [["alex", 2, 2.0, 0, 0, 0, 0, 0, 0, 0]]

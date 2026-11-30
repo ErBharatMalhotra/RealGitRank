@@ -5,6 +5,7 @@ search layer, or a tail that silently vanished would otherwise publish a site
 that looks fine on the homepage but cannot answer lookups. These checks are
 cheap and run after the chunks step, in both the full and the site-only job.
 """
+import gzip
 import json
 import math
 import os
@@ -57,6 +58,31 @@ def check(public_data=PUBLIC_DATA, status=None, chunk_size=CHUNK_SIZE, min_bucke
             break
     if not os.path.exists(os.path.join(search_dir, "names.json")):
         errors.append("search/names.json is missing")
+
+    # The detail layer is optional for a fixture built by hand, but when the
+    # index advertises rows it must actually be complete and readable: a
+    # truncated shard would silently empty a profile's breakdown.
+    detail_total = int(index.get("detail_total") or 0)
+    detail_shards = int(index.get("detail_shards") or 0)
+    if detail_total > 0:
+        detail_dir = os.path.join(search_dir, "detail")
+        if not os.path.isdir(detail_dir):
+            errors.append("search/detail is missing but index.detail_total > 0")
+        else:
+            names = sorted(n for n in os.listdir(detail_dir) if n.endswith(".json.gz"))
+            if len(names) != detail_shards:
+                errors.append(
+                    f"search/detail holds {len(names)} shards but index.detail_shards is {detail_shards}"
+                )
+            if names:
+                try:
+                    with gzip.open(os.path.join(detail_dir, names[0]), "rt", encoding="utf-8") as f:
+                        rows = json.load(f)
+                except (OSError, ValueError):
+                    errors.append(f"detail shard {names[0]} is unreadable")
+                else:
+                    if not isinstance(rows, list) or not rows:
+                        errors.append(f"detail shard {names[0]} is not a non-empty array")
 
     # The search layer and the status file must describe the same board. Dedupe
     # can remove a handful of rows, so a small tolerance is allowed; a 50k board
