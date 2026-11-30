@@ -10,6 +10,14 @@ try {
 } catch (e) { coverage = null; }
 const countryMap = {};
 lb.forEach(u => { countryMap[u.country] = (countryMap[u.country] || 0) + 1; });
+// Countries with ranked developers first (most first), then the rest of the
+// world: alphabetical order alone pushed every populated country below dozens
+// of empty cards.
+const countries = [...allCountries].sort((a, b) => {
+  const diff = (countryMap[b] || 0) - (countryMap[a] || 0);
+  return diff !== 0 ? diff : a.localeCompare(b);
+});
+const covered = allCountries.filter((name) => (countryMap[name] || 0) > 0).length;
 ---
 <html lang="en">
   <head>
@@ -37,13 +45,13 @@ lb.forEach(u => { countryMap[u.country] = (countryMap[u.country] || 0) + 1; });
   <body>
     <a href="/">← Leaderboard</a>
     <h1>Countries & Worldwide</h1>
-    <p class="sub">RealGitRank leaderboards for every country in the world. Country comes from optional GitHub profile enrichment{coverage ? `, so it is known for ${coverage.country.pct}% of ranked developers` : ''}; the rest have no country attached and are not counted below.</p>
+    <p class="sub">RealGitRank leaderboards for every country in the world — {covered} of {allCountries.length} have ranked developers so far. Country comes from optional GitHub profile enrichment{coverage ? `, so it is known for ${coverage.country.pct}% of ranked developers` : ''}; the rest have no country attached and are not counted below.</p>
     <a href="/" class="global">
       <div class="name">🌍 Worldwide / Global</div>
       <div class="count">{lb.length} ranked developers across all countries</div>
     </a>
     <div class="grid">
-      {allCountries.map(name => {
+      {countries.map(name => {
         const count = countryMap[name] || 0;
         const slug = name.toLowerCase().replace(/\s+/g, '-');
         return (

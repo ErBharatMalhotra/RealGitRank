@@ -109,6 +109,43 @@
         return /[a-z0-9]/.test(b) ? a + b : `${a}_`;
       }
 
+      // Activity breakdown for the top 250,000 ranked accounts, published as
+      // three-character gzip shards:
+      // [username, rank, score, pushes, merged_prs, closed_issues, reviews,
+      //  comments, releases, active_days].
+      function detailPrefix(name) {
+        const value = String(name || '').toLowerCase();
+        return [value.slice(0, 1), value.slice(1, 2), value.slice(2, 3)]
+          .map((c) => (/[a-z0-9]/.test(c) ? c : '_')).join('');
+      }
+
+      async function fetchDetailRow(username) {
+        if (typeof DecompressionStream === 'undefined') return null;
+        try {
+          const r = await fetch(`/data/search/detail/${detailPrefix(username)}.json.gz`);
+          if (!r.ok) return null;
+          const rows = await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
+          if (!Array.isArray(rows)) return null;
+          const want = String(username).toLowerCase();
+          const hit = rows.find((row) => String(row[0]).toLowerCase() === want);
+          if (!hit) return null;
+          return {
+            username: hit[0],
+            rank: Number(hit[1]) || null,
+            rank_score: Number(hit[2]) || 0,
+            total_pushes: Number(hit[3]) || 0,
+            merged_prs: Number(hit[4]) || 0,
+            closed_issues: Number(hit[5]) || 0,
+            pr_reviews: Number(hit[6]) || 0,
+            issue_comments: Number(hit[7]) || 0,
+            releases: Number(hit[8]) || 0,
+            active_days: Number(hit[9]) || 0,
+          };
+        } catch (e) {
+          return null;
+        }
+      }
+
       async function locate(username) {
         const rows = await fetchShard(searchBucket(username));
         if (!Array.isArray(rows)) return null;
@@ -130,8 +167,8 @@
         const totalPages = idx && idx.pages ? idx.pages : 0;
         const located = await locate(username);
         if (located && !located.page) {
-          // Long-tail account: the shard has its rank and score, but the detailed
-          // breakdown is published for the listed top 50,000 only.
+          // Below the top 250,000: the shard has its rank and score, but no
+          // published breakdown.
           return { username, rank: located.rank, rank_score: located.score, tail: true };
         }
         let center = located && located.page ? located.page : null;
@@ -290,7 +327,7 @@
 
       function tailNote() {
         return `<div class="card"><h3>Why the breakdown is not here</h3>
-          <p style="margin:0" class="muted">This account is ranked in the full board (21.8M+ developers), but the six-component breakdown is published for the listed top 50,000 only. Your rank and score above come from the same snapshot and the same formula.</p></div>`;
+          <p style="margin:0" class="muted">This account is ranked in the full board (21.8M+ developers), but the six-component breakdown is published for the top 250,000 only. Your rank and score above come from the same snapshot and the same formula.</p></div>`;
       }
 
       function renderFromChunk(d) {
@@ -304,7 +341,7 @@
           ${d.bio ? `<div class="card"><h3>Bio</h3><p style="margin:0">${esc(d.bio)}</p></div>` : ''}
           ${sparkBlock(d)}
           ${shareBlock(d.username, d.rank)}
-          <p class="muted" style="font-size:13px">Ranked in today’s snapshot from public GitHub activity over the last 12 months. Detailed per-user JSON is generated for the top 1,000 developers.</p>
+          <p class="muted" style="font-size:13px">Ranked in today’s snapshot from public GitHub activity over the last 12 months. The activity breakdown is published for the top 250,000 developers; the full per-user JSON (history, repos, merges) for the top 1,000.</p>
           <p class="muted" style="font-size:12px">An automated count of public GitHub events, not a statement of fact about a person. <a href="https://github.com/ErBharatMalhotra/RealGitRank/issues/new?title=Correction%20or%20opt-out%20request&body=GitHub%20username%3A%20%0AWhat%20should%20change%3A%20" target="_blank" rel="noopener noreferrer">Request a correction or removal</a>.</p>`;
       }
 
@@ -322,9 +359,12 @@
 
       (async () => {
         if (!u) { el.innerHTML = '<p>No username provided. <a href="/">Go home</a></p>'; return; }
-        // Fresh per-user profile JSON (top 1,000 only); chunks cover everyone else.
+        // Fresh per-user profile JSON (top 1,000 only), then the 3-character
+        // detail shards (top 250,000), then the chunk pages (older snapshots).
         const profile = await fetchJSON(`/data/profiles/${encodeURIComponent(u)}.json`);
         if (profile) { renderFromProfile(profile, u); return; }
+        const detail = await fetchDetailRow(u);
+        if (detail) { renderFromChunk(detail); return; }
         const chunkUser = await findInChunks(u);
         if (chunkUser) { renderFromChunk(chunkUser); return; }
         notRanked(u);

@@ -1,4 +1,22 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
+
+// The filter lists are built from the whole published board, not the first page
+// of rows: the first 250 ranked accounts only carry a handful of countries, so
+// a dropdown filled while rendering page 1 used to show just those.
+const lb = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), '..', 'data', 'leaderboard.json'), 'utf-8'));
+const tally = (pick) => {
+  const counts = new Map();
+  for (const user of lb) {
+    const value = pick(user);
+    if (!value || value === 'Unknown') continue;
+    counts.set(value, (counts.get(value) || 0) + 1);
+  }
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+};
+const countryOptions = tally((user) => user.country);
+const languageOptions = tally((user) => user.primary_language);
 ---
 <html lang="en">
   <head>
@@ -166,8 +184,18 @@
         <input id="q" type="text" placeholder="Search username, country, language..." autocomplete="off" />
         <div class="qres" id="qres" hidden></div>
       </div>
-      <select id="country"><option value="">All countries</option></select>
-      <select id="lang"><option value="">All languages</option></select>
+      <select id="country">
+        <option value="">All countries</option>
+        {countryOptions.map(([name, count]) => (
+          <option value={name.toLowerCase()}>{name} ({count})</option>
+        ))}
+      </select>
+      <select id="lang">
+        <option value="">All languages</option>
+        {languageOptions.map(([name, count]) => (
+          <option value={name.toLowerCase()}>{name} ({count})</option>
+        ))}
+      </select>
       <select id="followerTier" title="GitHub followers, enriched for the top 50,000 only">
         <option value="">All follower tiers</option>
         <option value="0">0 followers</option>
@@ -305,7 +333,10 @@
           r.style.display = match ? '' : 'none';
           if (match) visible++;
         });
-        stats.textContent = `Showing ${visible} of ${allData.length} loaded (${totalPages > 1 ? currentPage + '/' + totalPages + ' pages' : ''})`;
+        const filtered = c || l || f;
+        stats.textContent = visible === 0 && filtered
+          ? `No match in the ${allData.length} loaded rows — press Load more, or open /countries/ for the full country board.`
+          : `Showing ${visible} of ${allData.length} loaded (${totalPages > 1 ? currentPage + '/' + totalPages + ' pages' : ''})`;
         renderRemote(v);
       }
 
@@ -323,12 +354,7 @@
         const data = await r.json();
         data.forEach(u => { allData.push(u); tbody.appendChild(row(u)); });
         currentPage = p;
-        // populate dropdowns on first load
         if (p === 1) {
-          const countries = [...new Set(allData.map(u => u.country).filter(Boolean))].sort();
-          const langs = [...new Set(allData.map(u => u.primary_language).filter(Boolean))].sort();
-          countries.forEach(c => { const o = document.createElement('option'); o.value = c.toLowerCase(); o.textContent = c; countrySel.appendChild(o); });
-          langs.forEach(l => { const o = document.createElement('option'); o.value = l.toLowerCase(); o.textContent = l; langSel.appendChild(o); });
           fetch('/data/status.json').then((r) => r.json()).then((s) => {
             document.getElementById('total').textContent = (s.users_ranked ?? s.users ?? 0).toLocaleString();
           }).catch(() => {});
