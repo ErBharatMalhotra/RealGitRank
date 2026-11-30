@@ -4,15 +4,15 @@
   "primary_language": "JavaScript",
   "total_pushes": 21436,
   "merged_prs": 2065,
-  "closed_issues": 749,
+  "closed_issues": 751,
   "pr_reviews": 4,
-  "issue_comments": 11475,
+  "issue_comments": 11476,
   "releases": 1,
   "active_days": 17,
-  "window_days": 391,
-  "activity": 35730,
-  "rank_score": 35730,
-  "rank": 720,
+  "window_days": 392,
+  "activity": 35733,
+  "rank_score": 35733,
+  "rank": 719,
   "avatar_url": "https://avatars.githubusercontent.com/u/1431904?u=eef2c91c80a671714d3fd8c08ef91b297840056b&v=4",
   "bio": "I \u2764\ufe0f\u200d\ud83d\udd25 open-source.\r\nI in \ud83e\udd70 with Rust, JavaScript, C#, C++, Python.",
   "company": "@link-foundation @link-assistant @linksplatform @deep-foundation",
@@ -20,7 +20,7 @@
   "followers": 377,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-28",
+  "window_end": "2026-11-29",
   "counted_merges": [
     {
       "repo": "link-assistant/formal-ai",
@@ -47,10 +47,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 736,
-  "prev_score": 35728.0,
-  "rank_delta": 16,
-  "score_delta": 2.0,
+  "prev_rank": 720,
+  "prev_score": 35730.0,
+  "rank_delta": 1,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -61,6 +61,11 @@
       "d": "2026-11-29",
       "r": 720,
       "s": 35730.0
+    },
+    {
+      "d": "2026-11-30",
+      "r": 719,
+      "s": 35733.0
     }
   ]
 }
