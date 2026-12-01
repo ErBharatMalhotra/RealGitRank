@@ -2,16 +2,16 @@
   "username": "rajnishpandey21",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 46361,
+  "total_pushes": 46362,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 12,
-  "window_days": 392,
-  "activity": 46361,
-  "rank_score": 46361,
+  "active_days": 13,
+  "window_days": 393,
+  "activity": 46362,
+  "rank_score": 46362,
   "rank": 569,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-29",
+  "window_end": "2026-11-30",
   "prev_rank": 569,
   "prev_score": 46361.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -40,6 +40,11 @@
       "d": "2026-11-30",
       "r": 569,
       "s": 46361.0
+    },
+    {
+      "d": "2026-12-01",
+      "r": 569,
+      "s": 46362.0
     }
   ]
 }

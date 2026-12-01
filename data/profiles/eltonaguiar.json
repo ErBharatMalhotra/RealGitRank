@@ -2,16 +2,16 @@
   "username": "eltonaguiar",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 76570,
+  "total_pushes": 76574,
   "merged_prs": 211,
   "closed_issues": 10,
   "pr_reviews": 14,
   "issue_comments": 238,
   "releases": 0,
-  "active_days": 19,
-  "window_days": 392,
-  "activity": 77043,
-  "rank_score": 77043,
+  "active_days": 20,
+  "window_days": 393,
+  "activity": 77047,
+  "rank_score": 77047,
   "rank": 337,
   "avatar_url": "https://avatars.githubusercontent.com/u/38769710?v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 8,
   "score_version": "v3-activity",
   "window_start": "2025-11-01",
-  "window_end": "2026-11-29",
+  "window_end": "2026-11-30",
   "counted_merges": [
     {
       "repo": "eltonaguiar/findtorontoevents_antigravity.ca",
@@ -30,7 +30,7 @@
   "prev_rank": 337,
   "prev_score": 77043.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -51,6 +51,11 @@
       "d": "2026-11-30",
       "r": 337,
       "s": 77043.0
+    },
+    {
+      "d": "2026-12-01",
+      "r": 337,
+      "s": 77047.0
     }
   ]
 }
