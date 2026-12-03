@@ -2,29 +2,29 @@
   "username": "skylathadani-ms",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 165756,
+  "total_pushes": 165754,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 393,
-  "activity": 165756,
-  "rank_score": 165756,
-  "rank": 137,
+  "window_days": 366,
+  "activity": 165754,
+  "rank_score": 165754,
+  "rank": 108,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 9,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 137,
   "prev_score": 165756.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 29,
+  "score_delta": -2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 137,
       "s": 165756.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 108,
+      "s": 165754.0
     }
   ]
 }

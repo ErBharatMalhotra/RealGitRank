@@ -1,0 +1,31 @@
+{
+  "username": "valter-silva-au",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 25874,
+  "merged_prs": 5,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 4,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 25883,
+  "rank_score": 25883,
+  "rank": 957,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 28,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 957,
+      "s": 25883.0
+    }
+  ]
+}

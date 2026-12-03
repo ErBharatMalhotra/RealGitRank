@@ -2,29 +2,29 @@
   "username": "loganfoxdale",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 338165,
+  "total_pushes": 338223,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 23,
-  "window_days": 393,
-  "activity": 338165,
-  "rank_score": 338165,
-  "rank": 43,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 338223,
+  "rank_score": 338223,
+  "rank": 36,
   "avatar_url": "https://avatars.githubusercontent.com/u/226597508?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 43,
-  "prev_score": 338113.0,
-  "rank_delta": 0,
-  "score_delta": 52.0,
+  "prev_score": 338165.0,
+  "rank_delta": 7,
+  "score_delta": 58.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 43,
       "s": 338165.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 36,
+      "s": 338223.0
     }
   ]
 }

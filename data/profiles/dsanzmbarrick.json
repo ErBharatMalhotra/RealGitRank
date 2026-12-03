@@ -2,29 +2,29 @@
   "username": "dsanzmbarrick",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 48585,
+  "total_pushes": 48588,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 393,
-  "activity": 48585,
-  "rank_score": 48585,
-  "rank": 535,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 48588,
+  "rank_score": 48588,
+  "rank": 495,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 535,
-  "prev_score": 48583.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 48585.0,
+  "rank_delta": 40,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 535,
       "s": 48585.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 495,
+      "s": 48588.0
     }
   ]
 }

@@ -2,29 +2,29 @@
   "username": "FTSStreams",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 93912,
+  "total_pushes": 80254,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 19,
-  "window_days": 393,
-  "activity": 93912,
-  "rank_score": 93912,
-  "rank": 274,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 80254,
+  "rank_score": 80254,
+  "rank": 298,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 274,
-  "prev_score": 93910.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 93912.0,
+  "rank_delta": -24,
+  "score_delta": -13658.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 274,
       "s": 93912.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 298,
+      "s": 80254.0
     }
   ]
 }

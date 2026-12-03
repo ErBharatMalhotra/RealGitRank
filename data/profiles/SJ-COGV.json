@@ -2,29 +2,29 @@
   "username": "SJ-COGV",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 80836,
+  "total_pushes": 70011,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 20,
-  "window_days": 393,
-  "activity": 80836,
-  "rank_score": 80836,
-  "rank": 328,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 70011,
+  "rank_score": 70011,
+  "rank": 338,
   "avatar_url": "https://avatars.githubusercontent.com/u/225481061?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 328,
-  "prev_score": 80830.0,
-  "rank_delta": 0,
-  "score_delta": 6.0,
+  "prev_score": 80836.0,
+  "rank_delta": -10,
+  "score_delta": -10825.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 328,
       "s": 80836.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 338,
+      "s": 70011.0
     }
   ]
 }

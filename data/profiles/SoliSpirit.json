@@ -2,29 +2,29 @@
   "username": "SoliSpirit",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 1244408,
+  "total_pushes": 1121221,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 20,
-  "window_days": 393,
-  "activity": 1244408,
-  "rank_score": 1244408,
-  "rank": 4,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 1121221,
+  "rank_score": 1121221,
+  "rank": 5,
   "avatar_url": "https://avatars.githubusercontent.com/u/51359078?u=7dd0a08bcdd70382c4fa9e5cfe5a5a2fde712a5d&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 358,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 4,
   "prev_score": 1244408.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -1,
+  "score_delta": -123187.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 4,
       "s": 1244408.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 5,
+      "s": 1121221.0
     }
   ]
 }

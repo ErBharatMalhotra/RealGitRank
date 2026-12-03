@@ -1,0 +1,31 @@
+{
+  "username": "50thycal",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 26323,
+  "merged_prs": 256,
+  "closed_issues": 0,
+  "pr_reviews": 1,
+  "issue_comments": 8,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 26588,
+  "rank_score": 26588,
+  "rank": 931,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 7,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 931,
+      "s": 26588.0
+    }
+  ]
+}

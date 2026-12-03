@@ -2,29 +2,29 @@
   "username": "eliotblow",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 326086,
+  "total_pushes": 282449,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 393,
-  "activity": 326086,
-  "rank_score": 326086,
-  "rank": 45,
+  "window_days": 366,
+  "activity": 282449,
+  "rank_score": 282449,
+  "rank": 50,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 45,
   "prev_score": 326086.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -5,
+  "score_delta": -43637.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 45,
       "s": 326086.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 50,
+      "s": 282449.0
     }
   ]
 }

@@ -2,28 +2,28 @@
   "username": "kranoley",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 229004,
+  "total_pushes": 162733,
   "merged_prs": 0,
-  "closed_issues": 3,
+  "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 1,
   "active_days": 0,
-  "window_days": 393,
-  "activity": 229008,
-  "rank_score": 229008,
-  "rank": 79,
+  "window_days": 366,
+  "activity": 162736,
+  "rank_score": 162736,
+  "rank": 113,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 79,
   "prev_score": 229008.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -34,
+  "score_delta": -66272.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -44,6 +44,11 @@
       "d": "2026-12-01",
       "r": 79,
       "s": 229008.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 113,
+      "s": 162736.0
     }
   ]
 }

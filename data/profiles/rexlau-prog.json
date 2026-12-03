@@ -1,0 +1,31 @@
+{
+  "username": "rexlau-prog",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 25791,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 25791,
+  "rank_score": 25791,
+  "rank": 966,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 2,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 966,
+      "s": 25791.0
+    }
+  ]
+}

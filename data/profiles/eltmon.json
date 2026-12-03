@@ -1,0 +1,31 @@
+{
+  "username": "eltmon",
+  "country": "",
+  "primary_language": "TypeScript",
+  "total_pushes": 24234,
+  "merged_prs": 74,
+  "closed_issues": 240,
+  "pr_reviews": 14,
+  "issue_comments": 1024,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 25586,
+  "rank_score": 25586,
+  "rank": 973,
+  "avatar_url": "https://avatars.githubusercontent.com/u/678719?u=14223ca34c09ce6dbe4a20914c5ded3b54045ab1&v=4",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 15,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 973,
+      "s": 25586.0
+    }
+  ]
+}

@@ -2,17 +2,17 @@
   "username": "snowykami",
   "country": "United Kingdom",
   "primary_language": "Python",
-  "total_pushes": 52181,
+  "total_pushes": 50933,
   "merged_prs": 3,
-  "closed_issues": 4,
-  "pr_reviews": 3,
-  "issue_comments": 6,
+  "closed_issues": 2,
+  "pr_reviews": 2,
+  "issue_comments": 5,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 393,
-  "activity": 52197,
-  "rank_score": 52197,
-  "rank": 510,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 50945,
+  "rank_score": 50945,
+  "rank": 475,
   "avatar_url": "https://avatars.githubusercontent.com/u/79104275?u=780c64b07b0a1c1230bac7ba28367ea90ad516d5&v=4",
   "bio": "Full-Stack / OpenSource / HomeLab",
   "company": "@TencentBlueKing @RedrockTeam @LiteyukiStudio",
@@ -22,18 +22,12 @@
   "stars_total": 0,
   "repos_total": 46,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
-  "counted_merges": [
-    {
-      "repo": "LiteyukiStudio/luna-devops",
-      "prs": 1
-    }
-  ],
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 510,
   "prev_score": 52197.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 35,
+  "score_delta": -1252.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -54,6 +48,11 @@
       "d": "2026-12-01",
       "r": 510,
       "s": 52197.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 475,
+      "s": 50945.0
     }
   ]
 }

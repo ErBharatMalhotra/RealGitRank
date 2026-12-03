@@ -2,29 +2,29 @@
   "username": "oceanloversy",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 557192,
+  "total_pushes": 416129,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 393,
-  "activity": 557192,
-  "rank_score": 557192,
-  "rank": 17,
+  "window_days": 366,
+  "activity": 416129,
+  "rank_score": 416129,
+  "rank": 24,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 17,
   "prev_score": 557192.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -7,
+  "score_delta": -141063.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 17,
       "s": 557192.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 24,
+      "s": 416129.0
     }
   ]
 }

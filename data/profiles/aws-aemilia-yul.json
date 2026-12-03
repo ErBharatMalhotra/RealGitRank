@@ -2,29 +2,29 @@
   "username": "aws-aemilia-yul",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 93914,
+  "total_pushes": 81500,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 393,
-  "activity": 93914,
-  "rank_score": 93914,
-  "rank": 273,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 81500,
+  "rank_score": 81500,
+  "rank": 287,
   "avatar_url": "https://avatars.githubusercontent.com/u/104661415?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 4,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 273,
-  "prev_score": 93913.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 93914.0,
+  "rank_delta": -14,
+  "score_delta": -12414.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 273,
       "s": 93914.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 287,
+      "s": 81500.0
     }
   ]
 }

@@ -2,29 +2,29 @@
   "username": "liferay-continuous-integration",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 459,
+  "total_pushes": 401,
   "merged_prs": 4,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 49542,
+  "issue_comments": 39423,
   "releases": 0,
   "active_days": 1,
-  "window_days": 393,
-  "activity": 50005,
-  "rank_score": 50005,
-  "rank": 527,
+  "window_days": 366,
+  "activity": 39828,
+  "rank_score": 39828,
+  "rank": 586,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 101,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 527,
-  "prev_score": 49998.0,
-  "rank_delta": 0,
-  "score_delta": 7.0,
+  "prev_score": 50005.0,
+  "rank_delta": -59,
+  "score_delta": -10177.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 527,
       "s": 50005.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 586,
+      "s": 39828.0
     }
   ]
 }

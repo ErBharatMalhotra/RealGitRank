@@ -1,0 +1,31 @@
+{
+  "username": "fladroid",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 27346,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 27346,
+  "rank_score": 27346,
+  "rank": 899,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 2,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 899,
+      "s": 27346.0
+    }
+  ]
+}

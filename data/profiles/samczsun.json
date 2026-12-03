@@ -2,29 +2,29 @@
   "username": "samczsun",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 26475,
+  "total_pushes": 23036,
   "merged_prs": 0,
   "closed_issues": 0,
-  "pr_reviews": 14370,
+  "pr_reviews": 11255,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 393,
-  "activity": 40845,
-  "rank_score": 40845,
-  "rank": 633,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 34291,
+  "rank_score": 34291,
+  "rank": 693,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1769,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 633,
-  "prev_score": 40847.0,
-  "rank_delta": 0,
-  "score_delta": -2.0,
+  "prev_score": 40845.0,
+  "rank_delta": -60,
+  "score_delta": -6554.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 633,
       "s": 40845.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 693,
+      "s": 34291.0
     }
   ]
 }

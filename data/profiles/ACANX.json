@@ -2,29 +2,29 @@
   "username": "ACANX",
   "country": "China",
   "primary_language": "HTML",
-  "total_pushes": 70463,
+  "total_pushes": 70328,
   "merged_prs": 52,
   "closed_issues": 1,
   "pr_reviews": 17,
   "issue_comments": 4,
-  "releases": 2,
-  "active_days": 21,
-  "window_days": 393,
-  "activity": 70539,
-  "rank_score": 70539,
-  "rank": 373,
+  "releases": 1,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 70403,
+  "rank_score": 70403,
+  "rank": 337,
   "avatar_url": "https://avatars.githubusercontent.com/u/12597131?u=d62fe8a00e584e2ccd3ab070f57928c225e3a577&v=4",
   "bio": "\u9762\u671d\u5927\u6d77\uff0c\u6625\u6696\u82b1\u5f00",
   "company": "",
   "location": "China  HangZhou",
   "followers": 25,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 373,
-  "prev_score": 70528.0,
-  "rank_delta": 0,
-  "score_delta": 11.0,
+  "prev_score": 70539.0,
+  "rank_delta": 36,
+  "score_delta": -136.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 373,
       "s": 70539.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 337,
+      "s": 70403.0
     }
   ]
 }

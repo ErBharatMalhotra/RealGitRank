@@ -2,29 +2,29 @@
   "username": "jmp1016",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 155093,
+  "total_pushes": 133266,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 393,
-  "activity": 155093,
-  "rank_score": 155093,
-  "rank": 143,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 133266,
+  "rank_score": 133266,
+  "rank": 152,
   "avatar_url": "https://avatars.githubusercontent.com/u/176315752?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 4,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 143,
   "prev_score": 155093.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -9,
+  "score_delta": -21827.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 143,
       "s": 155093.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 152,
+      "s": 133266.0
     }
   ]
 }

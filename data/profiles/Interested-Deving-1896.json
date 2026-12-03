@@ -2,35 +2,29 @@
   "username": "Interested-Deving-1896",
   "country": "",
   "primary_language": "Shell",
-  "total_pushes": 60935,
+  "total_pushes": 60936,
   "merged_prs": 61,
   "closed_issues": 1,
   "pr_reviews": 1,
-  "issue_comments": 28,
+  "issue_comments": 38,
   "releases": 3,
-  "active_days": 9,
-  "window_days": 393,
-  "activity": 61029,
-  "rank_score": 61029,
-  "rank": 452,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 61040,
+  "rank_score": 61040,
+  "rank": 400,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 140,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
-  "counted_merges": [
-    {
-      "repo": "Interested-Deving-1896/fork-sync-all",
-      "prs": 1
-    }
-  ],
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 452,
-  "prev_score": 61027.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 61029.0,
+  "rank_delta": 52,
+  "score_delta": 11.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -51,6 +45,11 @@
       "d": "2026-12-01",
       "r": 452,
       "s": 61029.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 400,
+      "s": 61040.0
     }
   ]
 }

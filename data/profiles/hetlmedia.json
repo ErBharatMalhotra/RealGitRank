@@ -2,29 +2,29 @@
   "username": "hetlmedia",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 64747,
+  "total_pushes": 64752,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 21,
-  "window_days": 393,
-  "activity": 64747,
-  "rank_score": 64747,
-  "rank": 420,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 64752,
+  "rank_score": 64752,
+  "rank": 372,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 420,
-  "prev_score": 64744.0,
-  "rank_delta": 0,
-  "score_delta": 3.0,
+  "prev_score": 64747.0,
+  "rank_delta": 48,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 420,
       "s": 64747.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 372,
+      "s": 64752.0
     }
   ]
 }

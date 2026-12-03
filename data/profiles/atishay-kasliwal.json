@@ -1,0 +1,31 @@
+{
+  "username": "atishay-kasliwal",
+  "country": "United States",
+  "primary_language": "Unknown",
+  "total_pushes": 26998,
+  "merged_prs": 4,
+  "closed_issues": 0,
+  "pr_reviews": 5,
+  "issue_comments": 3,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 27010,
+  "rank_score": 27010,
+  "rank": 914,
+  "avatar_url": "https://avatars.githubusercontent.com/u/61780293?u=43cace4f0c3e8a117617e1912e037ae67fde6ae1&v=4",
+  "bio": "SWE | MS Data Science @ Stony Brook '26 | Python, TypeScript, AI/ML | Building Atriveo | Open to SWE/AI-ML roles",
+  "company": "Stony Brook University",
+  "location": "New York",
+  "followers": 25,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 914,
+      "s": 27010.0
+    }
+  ]
+}

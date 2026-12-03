@@ -2,29 +2,29 @@
   "username": "hspublicapis",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 219591,
+  "total_pushes": 166250,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 393,
-  "activity": 219591,
-  "rank_score": 219591,
-  "rank": 83,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 166250,
+  "rank_score": 166250,
+  "rank": 107,
   "avatar_url": "https://avatars.githubusercontent.com/u/166868229?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 83,
-  "prev_score": 219590.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 219591.0,
+  "rank_delta": -24,
+  "score_delta": -53341.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 83,
       "s": 219591.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 107,
+      "s": 166250.0
     }
   ]
 }

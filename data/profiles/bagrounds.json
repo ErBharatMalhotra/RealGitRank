@@ -1,0 +1,31 @@
+{
+  "username": "bagrounds",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 25216,
+  "merged_prs": 484,
+  "closed_issues": 21,
+  "pr_reviews": 51,
+  "issue_comments": 22,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 25794,
+  "rank_score": 25794,
+  "rank": 965,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 13,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 965,
+      "s": 25794.0
+    }
+  ]
+}

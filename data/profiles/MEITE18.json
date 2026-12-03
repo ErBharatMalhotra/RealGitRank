@@ -2,29 +2,29 @@
   "username": "MEITE18",
   "country": "",
   "primary_language": "R",
-  "total_pushes": 200066,
+  "total_pushes": 169432,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 393,
-  "activity": 200066,
-  "rank_score": 200066,
-  "rank": 91,
+  "window_days": 366,
+  "activity": 169432,
+  "rank_score": 169432,
+  "rank": 103,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 91,
   "prev_score": 200066.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -12,
+  "score_delta": -30634.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 91,
       "s": 200066.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 103,
+      "s": 169432.0
     }
   ]
 }

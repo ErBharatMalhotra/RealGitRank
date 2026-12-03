@@ -2,29 +2,29 @@
   "username": "leejeeooo",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 43938,
+  "total_pushes": 40893,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 393,
-  "activity": 43938,
-  "rank_score": 43938,
-  "rank": 603,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 40893,
+  "rank_score": 40893,
+  "rank": 576,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 603,
   "prev_score": 43938.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 27,
+  "score_delta": -3045.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -50,6 +50,11 @@
       "d": "2026-12-01",
       "r": 603,
       "s": 43938.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 576,
+      "s": 40893.0
     }
   ]
 }

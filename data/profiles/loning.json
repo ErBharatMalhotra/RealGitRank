@@ -1,0 +1,57 @@
+{
+  "username": "loning",
+  "country": "",
+  "primary_language": "C#",
+  "total_pushes": 21645,
+  "merged_prs": 297,
+  "closed_issues": 142,
+  "pr_reviews": 3,
+  "issue_comments": 3128,
+  "releases": 6,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 25221,
+  "rank_score": 25221,
+  "rank": 987,
+  "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 68,
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "counted_merges": [
+    {
+      "repo": "the-omega-institute/trureturing-books",
+      "prs": 4
+    },
+    {
+      "repo": "ChronoAIProject/chrono-metaverse",
+      "prs": 1
+    },
+    {
+      "repo": "chrono-harness/chrono-harness-pr",
+      "prs": 1
+    },
+    {
+      "repo": "mathesis-papers/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset",
+      "prs": 1
+    },
+    {
+      "repo": "the-omega-institute/lean4human-prover-example-a008365",
+      "prs": 1
+    },
+    {
+      "repo": "the-omega-institute/trureturing",
+      "prs": 1
+    }
+  ],
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 987,
+      "s": 25221.0
+    }
+  ]
+}

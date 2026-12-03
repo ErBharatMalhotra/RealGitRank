@@ -2,29 +2,29 @@
   "username": "o2Cloud-fr",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 29880,
+  "total_pushes": 29069,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 393,
-  "activity": 29880,
-  "rank_score": 29880,
-  "rank": 908,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 29069,
+  "rank_score": 29069,
+  "rank": 838,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-11-01",
-  "window_end": "2026-11-30",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
   "prev_rank": 908,
   "prev_score": 29880.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 70,
+  "score_delta": -811.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -45,6 +45,11 @@
       "d": "2026-12-01",
       "r": 908,
       "s": 29880.0
+    },
+    {
+      "d": "2026-12-03",
+      "r": 838,
+      "s": 29069.0
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "username": "eadafykito",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 27959,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 27959,
+  "rank_score": 27959,
+  "rank": 873,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2025-12-01",
+  "window_end": "2026-12-02",
+  "history": [
+    {
+      "d": "2026-12-03",
+      "r": 873,
+      "s": 27959.0
+    }
+  ]
+}
