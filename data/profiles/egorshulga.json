@@ -2,16 +2,16 @@
   "username": "egorshulga",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 47780,
+  "total_pushes": 47781,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 3,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 47783,
-  "rank_score": 47783,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 47784,
+  "rank_score": 47784,
   "rank": 504,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 13,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 487,
-  "prev_score": 55185.0,
-  "rank_delta": -17,
-  "score_delta": -7402.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 504,
+  "prev_score": 47783.0,
+  "rank_delta": 0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -50,6 +50,11 @@
       "d": "2026-12-03",
       "r": 504,
       "s": 47783.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 504,
+      "s": 47784.0
     }
   ]
 }

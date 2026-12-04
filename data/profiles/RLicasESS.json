@@ -2,16 +2,16 @@
   "username": "RLicasESS",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 193376,
+  "total_pushes": 193378,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 193376,
-  "rank_score": 193376,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 193378,
+  "rank_score": 193378,
   "rank": 86,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 87,
-  "prev_score": 207389.0,
-  "rank_delta": 1,
-  "score_delta": -14013.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 86,
+  "prev_score": 193376.0,
+  "rank_delta": 0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -55,6 +55,11 @@
       "d": "2026-12-03",
       "r": 86,
       "s": 193376.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 86,
+      "s": 193378.0
     }
   ]
 }

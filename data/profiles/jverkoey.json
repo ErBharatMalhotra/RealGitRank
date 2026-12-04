@@ -2,16 +2,16 @@
   "username": "jverkoey",
   "country": "United States",
   "primary_language": "Ruby",
-  "total_pushes": 25038,
-  "merged_prs": 12289,
+  "total_pushes": 25039,
+  "merged_prs": 12293,
   "closed_issues": 16,
   "pr_reviews": 7,
   "issue_comments": 72,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 37422,
-  "rank_score": 37422,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 37427,
+  "rank_score": 37427,
   "rank": 629,
   "avatar_url": "https://avatars.githubusercontent.com/u/45670?u=927810ea447867116b0968537626045dd3175b94&v=4",
   "bio": "Building a company for people who use cars.",
@@ -20,7 +20,7 @@
   "followers": 1666,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
+  "window_end": "2026-12-03",
   "counted_merges": [
     {
       "repo": "OBDb/Audi-A4",
@@ -43,6 +43,14 @@
       "prs": 1
     },
     {
+      "repo": "OBDb/Genesis-GV80",
+      "prs": 1
+    },
+    {
+      "repo": "OBDb/Hyundai-Tucson",
+      "prs": 1
+    },
+    {
       "repo": "OBDb/Kia-EV9",
       "prs": 1
     },
@@ -55,10 +63,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 624,
-  "prev_score": 41756.0,
-  "rank_delta": -5,
-  "score_delta": -4334.0,
+  "prev_rank": 629,
+  "prev_score": 37422.0,
+  "rank_delta": 0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -89,6 +97,11 @@
       "d": "2026-12-03",
       "r": 629,
       "s": 37422.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 629,
+      "s": 37427.0
     }
   ]
 }

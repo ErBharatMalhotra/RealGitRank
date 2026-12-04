@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "JavaScript",
   "total_pushes": 20334,
-  "merged_prs": 2066,
+  "merged_prs": 2067,
   "closed_issues": 653,
   "pr_reviews": 2,
-  "issue_comments": 10768,
+  "issue_comments": 10770,
   "releases": 1,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 33824,
-  "rank_score": 33824,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 33827,
+  "rank_score": 33827,
   "rank": 709,
   "avatar_url": "https://avatars.githubusercontent.com/u/1431904?u=eef2c91c80a671714d3fd8c08ef91b297840056b&v=4",
   "bio": "I \u2764\ufe0f\u200d\ud83d\udd25 open-source.\r\nI in \ud83e\udd70 with Rust, JavaScript, C#, C++, Python.",
@@ -20,17 +20,21 @@
   "followers": 377,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
+  "window_end": "2026-12-03",
   "counted_merges": [
+    {
+      "repo": "link-assistant/agent",
+      "prs": 1
+    },
     {
       "repo": "link-foundation/universal-translator",
       "prs": 1
     }
   ],
-  "prev_rank": 720,
-  "prev_score": 35729.0,
-  "rank_delta": 11,
-  "score_delta": -1905.0,
+  "prev_rank": 709,
+  "prev_score": 33824.0,
+  "rank_delta": 0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -56,6 +60,11 @@
       "d": "2026-12-03",
       "r": 709,
       "s": 33824.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 709,
+      "s": 33827.0
     }
   ]
 }

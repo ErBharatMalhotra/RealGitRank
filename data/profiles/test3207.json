@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "Python",
   "total_pushes": 92713,
-  "merged_prs": 11,
+  "merged_prs": 12,
   "closed_issues": 32,
-  "pr_reviews": 58,
+  "pr_reviews": 59,
   "issue_comments": 26,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 92840,
-  "rank_score": 92840,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 92842,
+  "rank_score": 92842,
   "rank": 241,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,17 @@
   "followers": 7,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 238,
-  "prev_score": 104622.0,
-  "rank_delta": -3,
-  "score_delta": -11782.0,
+  "window_end": "2026-12-03",
+  "counted_merges": [
+    {
+      "repo": "test3207/copilot-toolkit",
+      "prs": 1
+    }
+  ],
+  "prev_rank": 241,
+  "prev_score": 92840.0,
+  "rank_delta": 0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -50,6 +56,11 @@
       "d": "2026-12-03",
       "r": 241,
       "s": 92840.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 241,
+      "s": 92842.0
     }
   ]
 }

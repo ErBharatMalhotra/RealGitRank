@@ -3,15 +3,15 @@
   "country": "United Kingdom",
   "primary_language": "Shell",
   "total_pushes": 41822,
-  "merged_prs": 1718,
+  "merged_prs": 1720,
   "closed_issues": 1763,
   "pr_reviews": 462,
-  "issue_comments": 7977,
+  "issue_comments": 7978,
   "releases": 513,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 54255,
-  "rank_score": 54255,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 54258,
+  "rank_score": 54258,
   "rank": 455,
   "avatar_url": "https://avatars.githubusercontent.com/u/6428977?u=135e0cc0e5b6e10572147e5ad35c0b563c4135c3&v=4",
   "bio": "Building aidevops.sh, and lots of cool things with it.\r\n\r\nOpen-Source wins.\r\n\r\nYou can't lose what you give freely.\r\n\r\nKnowledge shared, multiplies.",
@@ -20,11 +20,17 @@
   "followers": 287,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 498,
-  "prev_score": 54387.0,
-  "rank_delta": 43,
-  "score_delta": -132.0,
+  "window_end": "2026-12-03",
+  "counted_merges": [
+    {
+      "repo": "marcusquinn/aidevops",
+      "prs": 2
+    }
+  ],
+  "prev_rank": 455,
+  "prev_score": 54255.0,
+  "rank_delta": 0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -55,6 +61,11 @@
       "d": "2026-12-03",
       "r": 455,
       "s": 54255.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 455,
+      "s": 54258.0
     }
   ]
 }

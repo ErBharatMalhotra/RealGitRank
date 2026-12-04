@@ -2,16 +2,16 @@
   "username": "andychu221",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 51761,
+  "total_pushes": 51762,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 366,
-  "activity": 51761,
-  "rank_score": 51761,
+  "active_days": 1,
+  "window_days": 367,
+  "activity": 51762,
+  "rank_score": 51762,
   "rank": 469,
   "avatar_url": "https://avatars.githubusercontent.com/u/222430580?u=1a3deb40553d3d7fce9dfb1d923f49c556d7d7d6&v=4",
   "bio": "My focus is on applying AI and analytics to solve complex challenges in risk management, forecasting, automation, and operational efficiency.",
@@ -20,11 +20,11 @@
   "followers": 7,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 472,
-  "prev_score": 57055.0,
-  "rank_delta": 3,
-  "score_delta": -5294.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 469,
+  "prev_score": 51761.0,
+  "rank_delta": 0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -50,6 +50,11 @@
       "d": "2026-12-03",
       "r": 469,
       "s": 51761.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 469,
+      "s": 51762.0
     }
   ]
 }

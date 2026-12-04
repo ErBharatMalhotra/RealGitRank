@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "Ruby",
   "total_pushes": 15326,
-  "merged_prs": 12856,
+  "merged_prs": 12859,
   "closed_issues": 7,
   "pr_reviews": 0,
   "issue_comments": 2,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 28191,
-  "rank_score": 28191,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 28194,
+  "rank_score": 28194,
   "rank": 863,
   "avatar_url": "https://avatars.githubusercontent.com/u/1589480?u=d55ba445072da72e816348cc5b87be1148ba60a9&v=4",
   "bio": "I build things for @Homebrew.",
@@ -20,21 +20,25 @@
   "followers": 498,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
+  "window_end": "2026-12-03",
   "counted_merges": [
     {
       "repo": "Homebrew/homebrew-cask",
-      "prs": 3
+      "prs": 5
     },
     {
       "repo": "Homebrew/advisory-database",
       "prs": 1
+    },
+    {
+      "repo": "Homebrew/homebrew-core",
+      "prs": 1
     }
   ],
-  "prev_rank": 893,
-  "prev_score": 30302.0,
-  "rank_delta": 30,
-  "score_delta": -2111.0,
+  "prev_rank": 863,
+  "prev_score": 28191.0,
+  "rank_delta": 0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +69,11 @@
       "d": "2026-12-03",
       "r": 863,
       "s": 28191.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 863,
+      "s": 28194.0
     }
   ]
 }

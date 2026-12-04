@@ -6,12 +6,12 @@
   "merged_prs": 568,
   "closed_issues": 121,
   "pr_reviews": 0,
-  "issue_comments": 21038,
+  "issue_comments": 21041,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 55141,
-  "rank_score": 55141,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 55144,
+  "rank_score": 55144,
   "rank": 444,
   "avatar_url": "https://avatars.githubusercontent.com/u/16698198?u=156fb2547ff82d3c8efb713566634defbf79de01&v=4",
   "bio": "Please ping @conda-forge/core to contact.",
@@ -20,11 +20,11 @@
   "followers": 56,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 434,
-  "prev_score": 62672.0,
-  "rank_delta": -10,
-  "score_delta": -7531.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 444,
+  "prev_score": 55141.0,
+  "rank_delta": 0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -55,6 +55,11 @@
       "d": "2026-12-03",
       "r": 444,
       "s": 55141.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 444,
+      "s": 55144.0
     }
   ]
 }

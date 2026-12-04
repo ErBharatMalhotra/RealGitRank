@@ -9,7 +9,7 @@
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 366,
+  "window_days": 367,
   "activity": 88978,
   "rank_score": 88978,
   "rank": 257,
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 300,
-  "prev_score": 89008.0,
-  "rank_delta": 43,
-  "score_delta": -30.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 257,
+  "prev_score": 88978.0,
+  "rank_delta": 0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -48,6 +48,11 @@
     },
     {
       "d": "2026-12-03",
+      "r": 257,
+      "s": 88978.0
+    },
+    {
+      "d": "2026-12-04",
       "r": 257,
       "s": 88978.0
     }

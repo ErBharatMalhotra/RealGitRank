@@ -2,16 +2,16 @@
   "username": "hobakpi",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 385710,
+  "total_pushes": 385715,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 385710,
-  "rank_score": 385710,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 385715,
+  "rank_score": 385715,
   "rank": 28,
   "avatar_url": "https://avatars.githubusercontent.com/u/228905838?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 15,
-  "prev_score": 582415.0,
-  "rank_delta": -13,
-  "score_delta": -196705.0,
+  "window_end": "2026-12-03",
+  "prev_rank": 28,
+  "prev_score": 385710.0,
+  "rank_delta": 0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -55,6 +55,11 @@
       "d": "2026-12-03",
       "r": 28,
       "s": 385710.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 28,
+      "s": 385715.0
     }
   ]
 }

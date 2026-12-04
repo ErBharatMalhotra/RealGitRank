@@ -2,16 +2,16 @@
   "username": "jeong-sik",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 23210,
-  "merged_prs": 2979,
+  "total_pushes": 23211,
+  "merged_prs": 2984,
   "closed_issues": 548,
-  "pr_reviews": 1254,
-  "issue_comments": 2514,
+  "pr_reviews": 1256,
+  "issue_comments": 2517,
   "releases": 45,
-  "active_days": 1,
-  "window_days": 366,
-  "activity": 30550,
-  "rank_score": 30550,
+  "active_days": 2,
+  "window_days": 367,
+  "activity": 30561,
+  "rank_score": 30561,
   "rank": 795,
   "avatar_url": "https://avatars.githubusercontent.com/u/45959991?u=08b0956755a65174b79d2249f8b0957e2477c3a2&v=4",
   "bio": "anyang sleepers",
@@ -20,11 +20,17 @@
   "followers": 138,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-02",
-  "prev_rank": 887,
-  "prev_score": 30525.0,
-  "rank_delta": 92,
-  "score_delta": 25.0,
+  "window_end": "2026-12-03",
+  "counted_merges": [
+    {
+      "repo": "jeong-sik/masc",
+      "prs": 5
+    }
+  ],
+  "prev_rank": 795,
+  "prev_score": 30550.0,
+  "rank_delta": 0,
+  "score_delta": 11.0,
   "history": [
     {
       "d": "2026-11-21",
@@ -75,6 +81,11 @@
       "d": "2026-12-03",
       "r": 795,
       "s": 30550.0
+    },
+    {
+      "d": "2026-12-04",
+      "r": 795,
+      "s": 30561.0
     }
   ]
 }
