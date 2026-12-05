@@ -2,17 +2,17 @@
   "username": "aws-aemilia-sin",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 81501,
+  "total_pushes": 81502,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 367,
-  "activity": 81501,
-  "rank_score": 81501,
-  "rank": 287,
+  "active_days": 1,
+  "window_days": 368,
+  "activity": 81502,
+  "rank_score": 81502,
+  "rank": 286,
   "avatar_url": "https://avatars.githubusercontent.com/u/104661223?v=4",
   "bio": "",
   "company": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
-  "prev_rank": 286,
+  "window_end": "2026-12-04",
+  "prev_rank": 287,
   "prev_score": 81501.0,
-  "rank_delta": -1,
-  "score_delta": 0.0,
+  "rank_delta": 1,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -55,6 +55,11 @@
       "d": "2026-12-04",
       "r": 287,
       "s": 81501.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 286,
+      "s": 81502.0
     }
   ]
 }

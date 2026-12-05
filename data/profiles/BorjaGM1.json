@@ -2,16 +2,16 @@
   "username": "BorjaGM1",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 205618,
+  "total_pushes": 205619,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 367,
-  "activity": 205618,
-  "rank_score": 205618,
+  "active_days": 2,
+  "window_days": 368,
+  "activity": 205619,
+  "rank_score": 205619,
   "rank": 80,
   "avatar_url": "",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 8,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 80,
-  "prev_score": 205617.0,
+  "prev_score": 205618.0,
   "rank_delta": 0,
   "score_delta": 1.0,
   "history": [
@@ -55,6 +55,11 @@
       "d": "2026-12-04",
       "r": 80,
       "s": 205618.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 80,
+      "s": 205619.0
     }
   ]
 }

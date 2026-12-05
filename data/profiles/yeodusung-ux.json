@@ -2,16 +2,16 @@
   "username": "yeodusung-ux",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 41311,
+  "total_pushes": 41312,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 8,
-  "active_days": 1,
-  "window_days": 367,
-  "activity": 41319,
-  "rank_score": 41319,
+  "active_days": 2,
+  "window_days": 368,
+  "activity": 41320,
+  "rank_score": 41320,
   "rank": 572,
   "avatar_url": "",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 572,
-  "prev_score": 41318.0,
+  "prev_score": 41319.0,
   "rank_delta": 0,
   "score_delta": 1.0,
   "history": [
@@ -60,6 +60,11 @@
       "d": "2026-12-04",
       "r": 572,
       "s": 41319.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 572,
+      "s": 41320.0
     }
   ]
 }

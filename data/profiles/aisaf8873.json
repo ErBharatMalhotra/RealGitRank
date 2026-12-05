@@ -2,16 +2,16 @@
   "username": "aisaf8873",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 361060,
+  "total_pushes": 361068,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 367,
-  "activity": 361060,
-  "rank_score": 361060,
+  "active_days": 2,
+  "window_days": 368,
+  "activity": 361068,
+  "rank_score": 361068,
   "rank": 35,
   "avatar_url": "https://avatars.githubusercontent.com/u/218378547?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 4,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 35,
   "prev_score": 361060.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -60,6 +60,11 @@
       "d": "2026-12-04",
       "r": 35,
       "s": 361060.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 35,
+      "s": 361068.0
     }
   ]
 }

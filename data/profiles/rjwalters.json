@@ -4,14 +4,14 @@
   "primary_language": "Python",
   "total_pushes": 31533,
   "merged_prs": 4889,
-  "closed_issues": 1786,
+  "closed_issues": 1784,
   "pr_reviews": 26,
-  "issue_comments": 5574,
+  "issue_comments": 5562,
   "releases": 19,
   "active_days": 2,
-  "window_days": 367,
-  "activity": 43827,
-  "rank_score": 43827,
+  "window_days": 368,
+  "activity": 43813,
+  "rank_score": 43813,
   "rank": 551,
   "avatar_url": "https://avatars.githubusercontent.com/u/2687775?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 551,
-  "prev_score": 43809.0,
+  "prev_score": 43827.0,
   "rank_delta": 0,
-  "score_delta": 18.0,
+  "score_delta": -14.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -60,6 +60,11 @@
       "d": "2026-12-04",
       "r": 551,
       "s": 43827.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 551,
+      "s": 43813.0
     }
   ]
 }

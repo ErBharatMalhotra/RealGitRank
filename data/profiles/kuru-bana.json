@@ -2,16 +2,16 @@
   "username": "kuru-bana",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 134476,
+  "total_pushes": 134484,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 367,
-  "activity": 134476,
-  "rank_score": 134476,
+  "active_days": 3,
+  "window_days": 368,
+  "activity": 134484,
+  "rank_score": 134484,
   "rank": 150,
   "avatar_url": "https://avatars.githubusercontent.com/u/272727910?v=4",
   "bio": "Choco-Tube-Plus&Choco-Chat",
@@ -20,11 +20,11 @@
   "followers": 19,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 150,
-  "prev_score": 134473.0,
+  "prev_score": 134476.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -60,6 +60,11 @@
       "d": "2026-12-04",
       "r": 150,
       "s": 134476.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 150,
+      "s": 134484.0
     }
   ]
 }

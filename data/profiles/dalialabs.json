@@ -2,16 +2,16 @@
   "username": "dalialabs",
   "country": "",
   "primary_language": "CSS",
-  "total_pushes": 95877,
+  "total_pushes": 95880,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 367,
-  "activity": 95877,
-  "rank_score": 95877,
+  "active_days": 2,
+  "window_days": 368,
+  "activity": 95880,
+  "rank_score": 95880,
   "rank": 232,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 232,
   "prev_score": 95877.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -55,6 +55,11 @@
       "d": "2026-12-04",
       "r": 232,
       "s": 95877.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 232,
+      "s": 95880.0
     }
   ]
 }

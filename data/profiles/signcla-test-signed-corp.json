@@ -2,16 +2,16 @@
   "username": "signcla-test-signed-corp",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 18952,
+  "total_pushes": 18953,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 6659,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 367,
-  "activity": 25611,
-  "rank_score": 25611,
+  "active_days": 2,
+  "window_days": 368,
+  "activity": 25612,
+  "rank_score": 25612,
   "rank": 972,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 5,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "prev_rank": 972,
   "prev_score": 25611.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -55,6 +55,11 @@
       "d": "2026-12-04",
       "r": 972,
       "s": 25611.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 972,
+      "s": 25612.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "hyperpolymath",
   "country": "United Kingdom",
   "primary_language": "Rust",
-  "total_pushes": 32796,
-  "merged_prs": 1734,
+  "total_pushes": 32801,
+  "merged_prs": 1737,
   "closed_issues": 97,
   "pr_reviews": 503,
   "issue_comments": 228,
   "releases": 53,
   "active_days": 2,
-  "window_days": 367,
-  "activity": 35411,
-  "rank_score": 35411,
+  "window_days": 368,
+  "activity": 35419,
+  "rank_score": 35419,
   "rank": 663,
   "avatar_url": "https://avatars.githubusercontent.com/u/6759885?u=271d5cd7dfc157c1805658db5c85e29b0bad29ff&v=4",
   "bio": "NUJ NEC | Open University | Formal Verification, Language Design, Dependable.& Distributed Safety-Critical Systems | Available for collaborations.",
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-03",
+  "window_end": "2026-12-04",
   "counted_merges": [
     {
       "repo": "hyperpolymath/choreographic-types",
@@ -29,12 +29,24 @@
     {
       "repo": "hyperpolymath/cicd-squabbler",
       "prs": 1
+    },
+    {
+      "repo": "hyperpolymath/julia-ecosystem",
+      "prs": 1
+    },
+    {
+      "repo": "hyperpolymath/reposystem",
+      "prs": 1
+    },
+    {
+      "repo": "hyperpolymath/verisimdb-data",
+      "prs": 1
     }
   ],
   "prev_rank": 663,
-  "prev_score": 35410.0,
+  "prev_score": 35411.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -85,6 +97,11 @@
       "d": "2026-12-04",
       "r": 663,
       "s": 35411.0
+    },
+    {
+      "d": "2026-12-05",
+      "r": 663,
+      "s": 35419.0
     }
   ]
 }
