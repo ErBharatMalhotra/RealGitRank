@@ -2,16 +2,16 @@
   "username": "SuncNoob",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 39111,
+  "total_pushes": 39133,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 368,
-  "activity": 39111,
-  "rank_score": 39111,
+  "active_days": 3,
+  "window_days": 369,
+  "activity": 39133,
+  "rank_score": 39133,
   "rank": 598,
   "avatar_url": "https://avatars.githubusercontent.com/u/128777774?u=3fd67a48936f8a6e5adb31d3966d373d153758a4&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
-  "prev_rank": 599,
-  "prev_score": 39105.0,
-  "rank_delta": 1,
-  "score_delta": 6.0,
+  "window_end": "2026-12-05",
+  "prev_rank": 598,
+  "prev_score": 39111.0,
+  "rank_delta": 0,
+  "score_delta": 22.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 598,
       "s": 39111.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 598,
+      "s": 39133.0
     }
   ]
 }

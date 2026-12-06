@@ -2,16 +2,16 @@
   "username": "regro-cf-autotick-bot-staging",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 59481,
+  "total_pushes": 59483,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 3576,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 368,
-  "activity": 63057,
-  "rank_score": 63057,
+  "active_days": 1,
+  "window_days": 369,
+  "activity": 63059,
+  "rank_score": 63059,
   "rank": 385,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 385,
   "prev_score": 63057.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -60,6 +60,11 @@
       "d": "2026-12-05",
       "r": 385,
       "s": 63057.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 385,
+      "s": 63059.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "amoccia",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 159667,
+  "total_pushes": 159715,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 3,
-  "window_days": 368,
-  "activity": 159667,
-  "rank_score": 159667,
+  "active_days": 4,
+  "window_days": 369,
+  "activity": 159715,
+  "rank_score": 159715,
   "rank": 118,
   "avatar_url": "https://avatars.githubusercontent.com/u/61195586?u=f023c6dcf33a771e87d5ca840cee116a5fcc0b08&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 118,
-  "prev_score": 159629.0,
+  "prev_score": 159667.0,
   "rank_delta": 0,
-  "score_delta": 38.0,
+  "score_delta": 48.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 118,
       "s": 159667.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 118,
+      "s": 159715.0
     }
   ]
 }

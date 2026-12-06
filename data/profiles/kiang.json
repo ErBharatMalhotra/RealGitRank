@@ -2,16 +2,16 @@
   "username": "kiang",
   "country": "",
   "primary_language": "PHP",
-  "total_pushes": 84292,
+  "total_pushes": 84294,
   "merged_prs": 0,
   "closed_issues": 1,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 368,
-  "activity": 84294,
-  "rank_score": 84294,
+  "active_days": 3,
+  "window_days": 369,
+  "activity": 84296,
+  "rank_score": 84296,
   "rank": 265,
   "avatar_url": "https://avatars.githubusercontent.com/u/47844?u=957cc6b433d1a88983fbb47c0798df9a8845f5fd&v=4",
   "bio": "\u8eab\u70ba\u53f0\u5357\u4eba\uff0c\u95dc\u5fc3\u53f0\u5357\u4e8b\u3002\u79d1\u6280\u8de8\u57df\uff0c\u53f0\u5357\u5347\u7d1a\uff01",
@@ -20,9 +20,9 @@
   "followers": 401,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 265,
-  "prev_score": 84292.0,
+  "prev_score": 84294.0,
   "rank_delta": 0,
   "score_delta": 2.0,
   "history": [
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 265,
       "s": 84294.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 265,
+      "s": 84296.0
     }
   ]
 }

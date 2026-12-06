@@ -2,16 +2,16 @@
   "username": "blok30zalivanje",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 30398,
+  "total_pushes": 30401,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 368,
-  "activity": 30398,
-  "rank_score": 30398,
+  "active_days": 3,
+  "window_days": 369,
+  "activity": 30401,
+  "rank_score": 30401,
   "rank": 798,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 798,
-  "prev_score": 30397.0,
+  "prev_score": 30398.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -60,6 +60,11 @@
       "d": "2026-12-05",
       "r": 798,
       "s": 30398.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 798,
+      "s": 30401.0
     }
   ]
 }

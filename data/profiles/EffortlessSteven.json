@@ -2,16 +2,16 @@
   "username": "EffortlessSteven",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 32726,
+  "total_pushes": 32727,
   "merged_prs": 3629,
-  "closed_issues": 746,
-  "pr_reviews": 2139,
-  "issue_comments": 6307,
+  "closed_issues": 748,
+  "pr_reviews": 2133,
+  "issue_comments": 6309,
   "releases": 7,
   "active_days": 3,
-  "window_days": 368,
-  "activity": 45554,
-  "rank_score": 45554,
+  "window_days": 369,
+  "activity": 45553,
+  "rank_score": 45553,
   "rank": 534,
   "avatar_url": "https://avatars.githubusercontent.com/u/15812269?u=f3553150e1b2ed3089482b343e013bb2b9114bde&v=4",
   "bio": "PR Glass Cockpit \u2022 Agentic SDLC + PR telemetry \u2022 Finance exec (PE/regulated turnarounds)",
@@ -20,7 +20,7 @@
   "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "counted_merges": [
     {
       "repo": "EffortlessMetrics/ripr-swarm",
@@ -32,9 +32,9 @@
     }
   ],
   "prev_rank": 534,
-  "prev_score": 45546.0,
+  "prev_score": 45554.0,
   "rank_delta": 0,
-  "score_delta": 8.0,
+  "score_delta": -1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -75,6 +75,11 @@
       "d": "2026-12-05",
       "r": 534,
       "s": 45554.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 534,
+      "s": 45553.0
     }
   ]
 }

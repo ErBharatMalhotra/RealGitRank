@@ -2,16 +2,16 @@
   "username": "jhutar",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 90938,
+  "total_pushes": 90948,
   "merged_prs": 9,
   "closed_issues": 1,
   "pr_reviews": 16,
   "issue_comments": 23,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 368,
-  "activity": 90987,
-  "rank_score": 90987,
+  "active_days": 2,
+  "window_days": 369,
+  "activity": 90997,
+  "rank_score": 90997,
   "rank": 245,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 16,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 245,
-  "prev_score": 90984.0,
+  "prev_score": 90987.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 10.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 245,
       "s": 90987.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 245,
+      "s": 90997.0
     }
   ]
 }

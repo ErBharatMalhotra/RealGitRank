@@ -2,16 +2,16 @@
   "username": "cemilparlar",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 96621,
+  "total_pushes": 96630,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 368,
-  "activity": 96621,
-  "rank_score": 96621,
+  "active_days": 3,
+  "window_days": 369,
+  "activity": 96630,
+  "rank_score": 96630,
   "rank": 229,
   "avatar_url": "https://avatars.githubusercontent.com/u/70106026?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 229,
-  "prev_score": 96618.0,
+  "prev_score": 96621.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 229,
       "s": 96621.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 229,
+      "s": 96630.0
     }
   ]
 }

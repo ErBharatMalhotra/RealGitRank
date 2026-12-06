@@ -2,16 +2,16 @@
   "username": "kimeisele",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 38202,
+  "total_pushes": 38207,
   "merged_prs": 202,
   "closed_issues": 13,
   "pr_reviews": 0,
   "issue_comments": 36,
   "releases": 0,
-  "active_days": 3,
-  "window_days": 368,
-  "activity": 38453,
-  "rank_score": 38453,
+  "active_days": 4,
+  "window_days": 369,
+  "activity": 38458,
+  "rank_score": 38458,
   "rank": 614,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 5,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
-  "prev_rank": 613,
-  "prev_score": 38451.0,
-  "rank_delta": -1,
-  "score_delta": 2.0,
+  "window_end": "2026-12-05",
+  "prev_rank": 614,
+  "prev_score": 38453.0,
+  "rank_delta": 0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 614,
       "s": 38453.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 614,
+      "s": 38458.0
     }
   ]
 }

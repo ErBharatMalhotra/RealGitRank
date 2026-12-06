@@ -2,16 +2,16 @@
   "username": "mac-lang-volpe",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 166757,
+  "total_pushes": 166796,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 368,
-  "activity": 166757,
-  "rank_score": 166757,
+  "active_days": 3,
+  "window_days": 369,
+  "activity": 166796,
+  "rank_score": 166796,
   "rank": 106,
   "avatar_url": "https://avatars.githubusercontent.com/u/141448582?u=928830e35f522638a974c6e802d7ebcc8982ffdb&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-04",
+  "window_end": "2026-12-05",
   "prev_rank": 106,
-  "prev_score": 166730.0,
+  "prev_score": 166757.0,
   "rank_delta": 0,
-  "score_delta": 27.0,
+  "score_delta": 39.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -65,6 +65,11 @@
       "d": "2026-12-05",
       "r": 106,
       "s": 166757.0
+    },
+    {
+      "d": "2026-12-06",
+      "r": 106,
+      "s": 166796.0
     }
   ]
 }
