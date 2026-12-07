@@ -2,17 +2,17 @@
   "username": "loning",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 21655,
-  "merged_prs": 313,
-  "closed_issues": 146,
+  "total_pushes": 21659,
+  "merged_prs": 318,
+  "closed_issues": 149,
   "pr_reviews": 4,
-  "issue_comments": 3200,
+  "issue_comments": 3209,
   "releases": 7,
-  "active_days": 4,
-  "window_days": 369,
-  "activity": 25325,
-  "rank_score": 25325,
-  "rank": 984,
+  "active_days": 5,
+  "window_days": 370,
+  "activity": 25346,
+  "rank_score": 25346,
+  "rank": 983,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
   "company": "",
@@ -20,15 +20,19 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing-books",
-      "prs": 16
+      "prs": 17
     },
     {
       "repo": "the-omega-institute/trureturing",
-      "prs": 3
+      "prs": 4
+    },
+    {
+      "repo": "the-omega-institute/trureturing-experiments",
+      "prs": 4
     },
     {
       "repo": "ChronoAIProject/chrono-metaverse",
@@ -45,16 +49,12 @@
     {
       "repo": "the-omega-institute/lean4human-prover-example-a008365",
       "prs": 1
-    },
-    {
-      "repo": "the-omega-institute/trureturing-experiments",
-      "prs": 1
     }
   ],
-  "prev_rank": 986,
-  "prev_score": 25299.0,
-  "rank_delta": 2,
-  "score_delta": 26.0,
+  "prev_rank": 984,
+  "prev_score": 25325.0,
+  "rank_delta": 1,
+  "score_delta": 21.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -75,6 +75,11 @@
       "d": "2026-12-06",
       "r": 984,
       "s": 25325.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 983,
+      "s": 25346.0
     }
   ]
 }

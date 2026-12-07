@@ -2,16 +2,16 @@
   "username": "Dicklesworthstone",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 88700,
+  "total_pushes": 88703,
   "merged_prs": 11,
   "closed_issues": 551,
   "pr_reviews": 1,
   "issue_comments": 1199,
   "releases": 103,
-  "active_days": 3,
-  "window_days": 369,
-  "activity": 90565,
-  "rank_score": 90565,
+  "active_days": 4,
+  "window_days": 370,
+  "activity": 90568,
+  "rank_score": 90568,
   "rank": 247,
   "avatar_url": "https://avatars.githubusercontent.com/u/35050222?u=c715075cd36c39b7605d0b21dabf70b679ea71f1&v=4",
   "bio": "Building in NY",
@@ -20,7 +20,7 @@
   "followers": 3590,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/meta_skill",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 247,
-  "prev_score": 90564.0,
+  "prev_score": 90565.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -91,6 +91,11 @@
       "d": "2026-12-06",
       "r": 247,
       "s": 90565.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 247,
+      "s": 90568.0
     }
   ]
 }

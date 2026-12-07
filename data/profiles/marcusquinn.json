@@ -3,13 +3,13 @@
   "country": "United Kingdom",
   "primary_language": "Shell",
   "total_pushes": 41823,
-  "merged_prs": 1720,
-  "closed_issues": 1764,
+  "merged_prs": 1721,
+  "closed_issues": 1763,
   "pr_reviews": 462,
   "issue_comments": 7983,
   "releases": 513,
   "active_days": 4,
-  "window_days": 369,
+  "window_days": 370,
   "activity": 54265,
   "rank_score": 54265,
   "rank": 455,
@@ -20,17 +20,17 @@
   "followers": 287,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "counted_merges": [
     {
       "repo": "marcusquinn/aidevops",
-      "prs": 2
+      "prs": 3
     }
   ],
   "prev_rank": 455,
-  "prev_score": 54262.0,
+  "prev_score": 54265.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -74,6 +74,11 @@
     },
     {
       "d": "2026-12-06",
+      "r": 455,
+      "s": 54265.0
+    },
+    {
+      "d": "2026-12-07",
       "r": 455,
       "s": 54265.0
     }

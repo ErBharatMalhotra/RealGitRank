@@ -2,16 +2,16 @@
   "username": "gorgo-dotcom",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 38511,
+  "total_pushes": 38532,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 369,
-  "activity": 38511,
-  "rank_score": 38511,
+  "active_days": 5,
+  "window_days": 370,
+  "activity": 38532,
+  "rank_score": 38532,
   "rank": 612,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
-  "prev_rank": 613,
-  "prev_score": 38459.0,
-  "rank_delta": 1,
-  "score_delta": 52.0,
+  "window_end": "2026-12-06",
+  "prev_rank": 612,
+  "prev_score": 38511.0,
+  "rank_delta": 0,
+  "score_delta": 21.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -70,6 +70,11 @@
       "d": "2026-12-06",
       "r": 612,
       "s": 38511.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 612,
+      "s": 38532.0
     }
   ]
 }

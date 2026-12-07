@@ -2,16 +2,16 @@
   "username": "jverkoey",
   "country": "United States",
   "primary_language": "Ruby",
-  "total_pushes": 25040,
-  "merged_prs": 12301,
+  "total_pushes": 25041,
+  "merged_prs": 12303,
   "closed_issues": 16,
   "pr_reviews": 7,
   "issue_comments": 72,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 369,
-  "activity": 37436,
-  "rank_score": 37436,
+  "active_days": 5,
+  "window_days": 370,
+  "activity": 37439,
+  "rank_score": 37439,
   "rank": 629,
   "avatar_url": "https://avatars.githubusercontent.com/u/45670?u=927810ea447867116b0968537626045dd3175b94&v=4",
   "bio": "Building a company for people who use cars.",
@@ -20,7 +20,7 @@
   "followers": 1666,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "counted_merges": [
     {
       "repo": "OBDb/Acura-Integra",
@@ -64,7 +64,7 @@
     }
   ],
   "prev_rank": 629,
-  "prev_score": 37433.0,
+  "prev_score": 37436.0,
   "rank_delta": 0,
   "score_delta": 3.0,
   "history": [
@@ -112,6 +112,11 @@
       "d": "2026-12-06",
       "r": 629,
       "s": 37436.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 629,
+      "s": 37439.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "davidfue",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 307387,
+  "total_pushes": 307399,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 369,
-  "activity": 307387,
-  "rank_score": 307387,
+  "active_days": 5,
+  "window_days": 370,
+  "activity": 307399,
+  "rank_score": 307399,
   "rank": 41,
   "avatar_url": "https://avatars.githubusercontent.com/u/208293329?v=4",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "prev_rank": 41,
-  "prev_score": 307375.0,
+  "prev_score": 307387.0,
   "rank_delta": 0,
   "score_delta": 12.0,
   "history": [
@@ -70,6 +70,11 @@
       "d": "2026-12-06",
       "r": 41,
       "s": 307387.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 41,
+      "s": 307399.0
     }
   ]
 }

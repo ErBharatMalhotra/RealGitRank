@@ -3,13 +3,13 @@
   "country": "",
   "primary_language": "C",
   "total_pushes": 84731,
-  "merged_prs": 155,
-  "closed_issues": 52,
+  "merged_prs": 156,
+  "closed_issues": 53,
   "pr_reviews": 16,
-  "issue_comments": 179,
+  "issue_comments": 177,
   "releases": 57,
   "active_days": 4,
-  "window_days": 369,
+  "window_days": 370,
   "activity": 85190,
   "rank_score": 85190,
   "rank": 263,
@@ -20,7 +20,7 @@
   "followers": 304,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "counted_merges": [
     {
       "repo": "jordanhubbard/Aviation",
@@ -29,12 +29,16 @@
     {
       "repo": "jordanhubbard/daemonarchy",
       "prs": 1
+    },
+    {
+      "repo": "jordanhubbard/loom",
+      "prs": 1
     }
   ],
   "prev_rank": 263,
-  "prev_score": 85186.0,
+  "prev_score": 85190.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -73,6 +77,11 @@
     },
     {
       "d": "2026-12-06",
+      "r": 263,
+      "s": 85190.0
+    },
+    {
+      "d": "2026-12-07",
       "r": 263,
       "s": 85190.0
     }

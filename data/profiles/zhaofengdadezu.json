@@ -2,16 +2,16 @@
   "username": "zhaofengdadezu",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 152446,
+  "total_pushes": 152453,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 3,
-  "window_days": 369,
-  "activity": 152446,
-  "rank_score": 152446,
+  "active_days": 4,
+  "window_days": 370,
+  "activity": 152453,
+  "rank_score": 152453,
   "rank": 125,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "prev_rank": 125,
-  "prev_score": 152443.0,
+  "prev_score": 152446.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 7.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -70,6 +70,11 @@
       "d": "2026-12-06",
       "r": 125,
       "s": 152446.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 125,
+      "s": 152453.0
     }
   ]
 }

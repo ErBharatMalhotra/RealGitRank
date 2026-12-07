@@ -2,16 +2,16 @@
   "username": "adilalim041",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 25750,
+  "total_pushes": 25752,
   "merged_prs": 2,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 369,
-  "activity": 25752,
-  "rank_score": 25752,
+  "active_days": 2,
+  "window_days": 370,
+  "activity": 25754,
+  "rank_score": 25754,
   "rank": 968,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "prev_rank": 968,
-  "prev_score": 25749.0,
+  "prev_score": 25752.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -45,6 +45,11 @@
       "d": "2026-12-06",
       "r": 968,
       "s": 25752.0
+    },
+    {
+      "d": "2026-12-07",
+      "r": 968,
+      "s": 25754.0
     }
   ]
 }
