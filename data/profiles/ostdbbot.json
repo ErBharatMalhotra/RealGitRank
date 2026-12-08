@@ -9,7 +9,7 @@
   "issue_comments": 66,
   "releases": 0,
   "active_days": 2,
-  "window_days": 370,
+  "window_days": 371,
   "activity": 26408,
   "rank_score": 26408,
   "rank": 936,
@@ -20,7 +20,7 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "counted_merges": [
     {
       "repo": "OSTDB/soundtracks",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 936,
-  "prev_score": 26409.0,
+  "prev_score": 26408.0,
   "rank_delta": 0,
-  "score_delta": -1.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -54,6 +54,11 @@
     },
     {
       "d": "2026-12-07",
+      "r": 936,
+      "s": 26408.0
+    },
+    {
+      "d": "2026-12-08",
       "r": 936,
       "s": 26408.0
     }

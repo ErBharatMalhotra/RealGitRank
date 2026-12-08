@@ -6,12 +6,12 @@
   "merged_prs": 156,
   "closed_issues": 53,
   "pr_reviews": 16,
-  "issue_comments": 177,
+  "issue_comments": 183,
   "releases": 57,
-  "active_days": 4,
-  "window_days": 370,
-  "activity": 85190,
-  "rank_score": 85190,
+  "active_days": 5,
+  "window_days": 371,
+  "activity": 85196,
+  "rank_score": 85196,
   "rank": 263,
   "avatar_url": "https://avatars.githubusercontent.com/u/5066252?u=46b3f82624645dbb1bb377deaeddbc068c460112&v=4",
   "bio": "I wrote some code once",
@@ -20,7 +20,7 @@
   "followers": 304,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "counted_merges": [
     {
       "repo": "jordanhubbard/Aviation",
@@ -38,7 +38,7 @@
   "prev_rank": 263,
   "prev_score": 85190.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 6.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -84,6 +84,11 @@
       "d": "2026-12-07",
       "r": 263,
       "s": 85190.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 263,
+      "s": 85196.0
     }
   ]
 }

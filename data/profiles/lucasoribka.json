@@ -2,16 +2,16 @@
   "username": "lucasoribka",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 34599,
+  "total_pushes": 34601,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 370,
-  "activity": 34599,
-  "rank_score": 34599,
+  "active_days": 5,
+  "window_days": 371,
+  "activity": 34601,
+  "rank_score": 34601,
   "rank": 683,
   "avatar_url": "https://avatars.githubusercontent.com/u/36754304?u=2e3d5f01836400ac7dbcd4baa4e39a7df92d8dd6&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "prev_rank": 683,
-  "prev_score": 34594.0,
+  "prev_score": 34599.0,
   "rank_delta": 0,
-  "score_delta": 5.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -75,6 +75,11 @@
       "d": "2026-12-07",
       "r": 683,
       "s": 34599.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 683,
+      "s": 34601.0
     }
   ]
 }

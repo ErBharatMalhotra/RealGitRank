@@ -2,16 +2,16 @@
   "username": "InfernusScripts",
   "country": "",
   "primary_language": "Lua",
-  "total_pushes": 132375,
+  "total_pushes": 132376,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 370,
-  "activity": 132375,
-  "rank_score": 132375,
+  "active_days": 6,
+  "window_days": 371,
+  "activity": 132376,
+  "rank_score": 132376,
   "rank": 156,
   "avatar_url": "https://avatars.githubusercontent.com/u/139264639?u=2e95eff56c7aea9ea701ce47393c7f7ce207691f&v=4",
   "bio": "NEW MAIN GITHUB ACCOUNT:\r\nhttps://github.com/Its-Kawi",
@@ -20,11 +20,11 @@
   "followers": 18,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "prev_rank": 156,
-  "prev_score": 132373.0,
+  "prev_score": 132375.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -70,6 +70,11 @@
       "d": "2026-12-07",
       "r": 156,
       "s": 132375.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 156,
+      "s": 132376.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "CodyCBakerPhD",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 38243,
-  "merged_prs": 95,
+  "total_pushes": 38244,
+  "merged_prs": 97,
   "closed_issues": 106,
   "pr_reviews": 348,
   "issue_comments": 319,
   "releases": 7,
-  "active_days": 4,
-  "window_days": 370,
-  "activity": 39118,
-  "rank_score": 39118,
+  "active_days": 5,
+  "window_days": 371,
+  "activity": 39121,
+  "rank_score": 39121,
   "rank": 599,
   "avatar_url": "https://avatars.githubusercontent.com/u/51133164?u=2d8519cefcf362edff54ce08de73825dd41b31b4&v=4",
   "bio": "Data-driven problem solver",
@@ -20,11 +20,21 @@
   "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
+  "counted_merges": [
+    {
+      "repo": "dandi-cache/dandi-cache-utils",
+      "prs": 1
+    },
+    {
+      "repo": "dandi-cache/valid-nwb-file-to-out-degrees",
+      "prs": 1
+    }
+  ],
   "prev_rank": 599,
-  "prev_score": 39112.0,
+  "prev_score": 39118.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -75,6 +85,11 @@
       "d": "2026-12-07",
       "r": 599,
       "s": 39118.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 599,
+      "s": 39121.0
     }
   ]
 }

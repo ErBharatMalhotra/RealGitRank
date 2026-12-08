@@ -3,15 +3,15 @@
   "country": "Canada",
   "primary_language": "TypeScript",
   "total_pushes": 64240,
-  "merged_prs": 1762,
-  "closed_issues": 1888,
+  "merged_prs": 1763,
+  "closed_issues": 1889,
   "pr_reviews": 5,
   "issue_comments": 915,
   "releases": 177,
-  "active_days": 1,
-  "window_days": 370,
-  "activity": 68987,
-  "rank_score": 68987,
+  "active_days": 2,
+  "window_days": 371,
+  "activity": 68989,
+  "rank_score": 68989,
   "rank": 345,
   "avatar_url": "https://avatars.githubusercontent.com/u/28634424?v=4",
   "bio": "Multi-Cloud Sales Engineer focusing on building AI enabled Infrastructure.",
@@ -20,11 +20,17 @@
   "followers": 41,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
+  "counted_merges": [
+    {
+      "repo": "f5-sales-demo/terraform-provider-xcsh",
+      "prs": 1
+    }
+  ],
   "prev_rank": 345,
   "prev_score": 68987.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -70,6 +76,11 @@
       "d": "2026-12-07",
       "r": 345,
       "s": 68987.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 345,
+      "s": 68989.0
     }
   ]
 }

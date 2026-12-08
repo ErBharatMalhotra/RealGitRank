@@ -2,17 +2,17 @@
   "username": "MaxHalford",
   "country": "France",
   "primary_language": "Python",
-  "total_pushes": 112979,
+  "total_pushes": 113026,
   "merged_prs": 12,
   "closed_issues": 12,
   "pr_reviews": 3,
   "issue_comments": 18,
   "releases": 1,
-  "active_days": 5,
-  "window_days": 370,
-  "activity": 113025,
-  "rank_score": 113025,
-  "rank": 191,
+  "active_days": 6,
+  "window_days": 371,
+  "activity": 113072,
+  "rank_score": 113072,
+  "rank": 190,
   "avatar_url": "https://avatars.githubusercontent.com/u/8095957?v=4",
   "bio": "Previously @carbonfact @alan-eu @hellofresh",
   "company": "@turbopuffer",
@@ -20,11 +20,11 @@
   "followers": 1094,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "prev_rank": 191,
-  "prev_score": 112883.0,
-  "rank_delta": 0,
-  "score_delta": 142.0,
+  "prev_score": 113025.0,
+  "rank_delta": 1,
+  "score_delta": 47.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -75,6 +75,11 @@
       "d": "2026-12-07",
       "r": 191,
       "s": 113025.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 190,
+      "s": 113072.0
     }
   ]
 }

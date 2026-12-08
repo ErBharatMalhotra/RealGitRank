@@ -2,16 +2,16 @@
   "username": "waylaidwanderer",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 233339,
+  "total_pushes": 233340,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 3,
-  "window_days": 370,
-  "activity": 233339,
-  "rank_score": 233339,
+  "active_days": 4,
+  "window_days": 371,
+  "activity": 233340,
+  "rank_score": 233340,
   "rank": 67,
   "avatar_url": "https://avatars.githubusercontent.com/u/2882110?u=b33c73078bd190ec971a857d7454e46e32dc28e3&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 372,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "prev_rank": 67,
-  "prev_score": 233335.0,
+  "prev_score": 233339.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -70,6 +70,11 @@
       "d": "2026-12-07",
       "r": 67,
       "s": 233339.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 67,
+      "s": 233340.0
     }
   ]
 }

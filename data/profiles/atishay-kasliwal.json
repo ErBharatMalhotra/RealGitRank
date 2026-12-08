@@ -3,15 +3,15 @@
   "country": "United States",
   "primary_language": "Unknown",
   "total_pushes": 26998,
-  "merged_prs": 4,
+  "merged_prs": 5,
   "closed_issues": 0,
   "pr_reviews": 5,
   "issue_comments": 3,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 370,
-  "activity": 27010,
-  "rank_score": 27010,
+  "active_days": 1,
+  "window_days": 371,
+  "activity": 27011,
+  "rank_score": 27011,
   "rank": 914,
   "avatar_url": "https://avatars.githubusercontent.com/u/61780293?u=43cace4f0c3e8a117617e1912e037ae67fde6ae1&v=4",
   "bio": "SWE | MS Data Science @ Stony Brook '26 | Python, TypeScript, AI/ML | Building Atriveo | Open to SWE/AI-ML roles",
@@ -20,11 +20,17 @@
   "followers": 25,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
+  "counted_merges": [
+    {
+      "repo": "kubescape/kubescape",
+      "prs": 1
+    }
+  ],
   "prev_rank": 914,
   "prev_score": 27010.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -50,6 +56,11 @@
       "d": "2026-12-07",
       "r": 914,
       "s": 27010.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 914,
+      "s": 27011.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "Tampyou",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 108550,
+  "total_pushes": 108554,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 370,
-  "activity": 108550,
-  "rank_score": 108550,
+  "active_days": 6,
+  "window_days": 371,
+  "activity": 108554,
+  "rank_score": 108554,
   "rank": 200,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-06",
+  "window_end": "2026-12-07",
   "prev_rank": 200,
-  "prev_score": 108545.0,
+  "prev_score": 108550.0,
   "rank_delta": 0,
-  "score_delta": 5.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -75,6 +75,11 @@
       "d": "2026-12-07",
       "r": 200,
       "s": 108550.0
+    },
+    {
+      "d": "2026-12-08",
+      "r": 200,
+      "s": 108554.0
     }
   ]
 }
