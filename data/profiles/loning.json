@@ -2,16 +2,16 @@
   "username": "loning",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 21662,
-  "merged_prs": 323,
-  "closed_issues": 154,
+  "total_pushes": 21663,
+  "merged_prs": 328,
+  "closed_issues": 156,
   "pr_reviews": 4,
-  "issue_comments": 3221,
-  "releases": 7,
-  "active_days": 6,
-  "window_days": 371,
-  "activity": 25371,
-  "rank_score": 25371,
+  "issue_comments": 3231,
+  "releases": 8,
+  "active_days": 7,
+  "window_days": 372,
+  "activity": 25390,
+  "rank_score": 25390,
   "rank": 983,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing-books",
@@ -32,14 +32,26 @@
     },
     {
       "repo": "the-omega-institute/trureturing-experiments",
-      "prs": 5
+      "prs": 6
     },
     {
       "repo": "ChronoAIProject/chrono-metaverse",
       "prs": 2
     },
     {
+      "repo": "ChronoAIProject/chrono-app-template",
+      "prs": 1
+    },
+    {
       "repo": "chrono-harness/chrono-harness-pr",
+      "prs": 1
+    },
+    {
+      "repo": "lean4human/L4H-20261208-130105-06BD-SchmidtTuraProblem84PositiveDistanceEigenvalues",
+      "prs": 1
+    },
+    {
+      "repo": "lean4human/L4H-20261208-222452-E32D-EncisoNearestNeighborLastSiteDivergence",
       "prs": 1
     },
     {
@@ -47,14 +59,14 @@
       "prs": 1
     },
     {
-      "repo": "the-omega-institute/lean4human-prover-example-a008365",
+      "repo": "the-omega-institute/lean4human",
       "prs": 1
     }
   ],
   "prev_rank": 983,
-  "prev_score": 25346.0,
+  "prev_score": 25371.0,
   "rank_delta": 0,
-  "score_delta": 25.0,
+  "score_delta": 19.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -85,6 +97,11 @@
       "d": "2026-12-08",
       "r": 983,
       "s": 25371.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 983,
+      "s": 25390.0
     }
   ]
 }

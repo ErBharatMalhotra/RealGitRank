@@ -6,12 +6,12 @@
   "merged_prs": 4,
   "closed_issues": 80,
   "pr_reviews": 1,
-  "issue_comments": 195,
+  "issue_comments": 194,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 371,
-  "activity": 125999,
-  "rank_score": 125999,
+  "active_days": 3,
+  "window_days": 372,
+  "activity": 125998,
+  "rank_score": 125998,
   "rank": 171,
   "avatar_url": "https://avatars.githubusercontent.com/u/56100?u=c66a1dced9fd7ab3ea5c363342763f0f1b0c7d91&v=4",
   "bio": "I am the API Evangelist, making sense of the history, technology, business, politics, and governance of APIs since 2010.",
@@ -20,11 +20,11 @@
   "followers": 736,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "prev_rank": 171,
-  "prev_score": 125998.0,
+  "prev_score": 125999.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": -1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -80,6 +80,11 @@
       "d": "2026-12-08",
       "r": 171,
       "s": 125999.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 171,
+      "s": 125998.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "leandrohstein",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 244428,
+  "total_pushes": 244432,
   "merged_prs": 47708,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 371,
-  "activity": 292136,
-  "rank_score": 292136,
+  "active_days": 6,
+  "window_days": 372,
+  "activity": 292140,
+  "rank_score": 292140,
   "rank": 49,
   "avatar_url": "https://avatars.githubusercontent.com/u/6018363?u=3c883634e23518e81840b98267019770dcecd0b0&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 8,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "prev_rank": 49,
-  "prev_score": 292135.0,
+  "prev_score": 292136.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -75,6 +75,11 @@
       "d": "2026-12-08",
       "r": 49,
       "s": 292136.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 49,
+      "s": 292140.0
     }
   ]
 }

@@ -2,17 +2,17 @@
   "username": "dimitrilaouanis-tech",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 39084,
+  "total_pushes": 39125,
   "merged_prs": 1,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 5,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 371,
-  "activity": 39090,
-  "rank_score": 39090,
-  "rank": 600,
+  "active_days": 5,
+  "window_days": 372,
+  "activity": 39131,
+  "rank_score": 39131,
+  "rank": 599,
   "avatar_url": "",
   "bio": "",
   "company": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "prev_rank": 600,
-  "prev_score": 39061.0,
-  "rank_delta": 0,
-  "score_delta": 29.0,
+  "prev_score": 39090.0,
+  "rank_delta": 1,
+  "score_delta": 41.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -80,6 +80,11 @@
       "d": "2026-12-08",
       "r": 600,
       "s": 39090.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 599,
+      "s": 39131.0
     }
   ]
 }

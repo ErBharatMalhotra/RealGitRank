@@ -2,16 +2,16 @@
   "username": "Vecens",
   "country": "",
   "primary_language": "Markdown",
-  "total_pushes": 447975,
+  "total_pushes": 447996,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 371,
-  "activity": 447975,
-  "rank_score": 447975,
+  "active_days": 7,
+  "window_days": 372,
+  "activity": 447996,
+  "rank_score": 447996,
   "rank": 20,
   "avatar_url": "https://avatars.githubusercontent.com/u/231064293?u=c1a30cb2ece4fb0adce132933d3d0f42e689d7d2&v=4",
   "bio": "Vecens Official Repository",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "prev_rank": 20,
-  "prev_score": 447968.0,
+  "prev_score": 447975.0,
   "rank_delta": 0,
-  "score_delta": 7.0,
+  "score_delta": 21.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -80,6 +80,11 @@
       "d": "2026-12-08",
       "r": 20,
       "s": 447975.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 20,
+      "s": 447996.0
     }
   ]
 }

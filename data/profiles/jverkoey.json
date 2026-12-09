@@ -3,15 +3,15 @@
   "country": "United States",
   "primary_language": "Ruby",
   "total_pushes": 25041,
-  "merged_prs": 12304,
+  "merged_prs": 12313,
   "closed_issues": 16,
   "pr_reviews": 7,
   "issue_comments": 72,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 371,
-  "activity": 37440,
-  "rank_score": 37440,
+  "active_days": 7,
+  "window_days": 372,
+  "activity": 37449,
+  "rank_score": 37449,
   "rank": 629,
   "avatar_url": "https://avatars.githubusercontent.com/u/45670?u=927810ea447867116b0968537626045dd3175b94&v=4",
   "bio": "Building a company for people who use cars.",
@@ -20,8 +20,16 @@
   "followers": 1666,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "counted_merges": [
+    {
+      "repo": "OBDb/Kia-Sorento",
+      "prs": 2
+    },
+    {
+      "repo": "OBDb/Acura-CSX",
+      "prs": 1
+    },
     {
       "repo": "OBDb/Acura-Integra",
       "prs": 1
@@ -39,34 +47,26 @@
       "prs": 1
     },
     {
+      "repo": "OBDb/Audi-S3",
+      "prs": 1
+    },
+    {
       "repo": "OBDb/BMW-3-Series",
       "prs": 1
     },
     {
-      "repo": "OBDb/Chevrolet-Silverado-1500",
+      "repo": "OBDb/BMW-Z4",
       "prs": 1
     },
     {
-      "repo": "OBDb/Ford-Fiesta",
-      "prs": 1
-    },
-    {
-      "repo": "OBDb/Ford-Focus-Electric",
-      "prs": 1
-    },
-    {
-      "repo": "OBDb/Ford-Ranger",
-      "prs": 1
-    },
-    {
-      "repo": "OBDb/Genesis-GV80",
+      "repo": "OBDb/Cadillac-ATS",
       "prs": 1
     }
   ],
   "prev_rank": 629,
-  "prev_score": 37439.0,
+  "prev_score": 37440.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -122,6 +122,11 @@
       "d": "2026-12-08",
       "r": 629,
       "s": 37440.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 629,
+      "s": 37449.0
     }
   ]
 }

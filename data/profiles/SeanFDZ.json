@@ -2,16 +2,16 @@
   "username": "SeanFDZ",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 77818,
-  "merged_prs": 0,
+  "total_pushes": 77820,
+  "merged_prs": 1,
   "closed_issues": 1,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 1,
-  "active_days": 5,
-  "window_days": 371,
-  "activity": 77821,
-  "rank_score": 77821,
+  "active_days": 6,
+  "window_days": 372,
+  "activity": 77824,
+  "rank_score": 77824,
   "rank": 307,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,17 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
+  "counted_merges": [
+    {
+      "repo": "SeanFDZ/agent-gate",
+      "prs": 1
+    }
+  ],
   "prev_rank": 307,
-  "prev_score": 77819.0,
+  "prev_score": 77821.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -80,6 +86,11 @@
       "d": "2026-12-08",
       "r": 307,
       "s": 77821.0
+    },
+    {
+      "d": "2026-12-09",
+      "r": 307,
+      "s": 77824.0
     }
   ]
 }
