@@ -9,7 +9,7 @@
   "issue_comments": 0,
   "releases": 0,
   "active_days": 5,
-  "window_days": 372,
+  "window_days": 373,
   "activity": 38151,
   "rank_score": 38151,
   "rank": 619,
@@ -20,7 +20,7 @@
   "followers": 1901,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "counted_merges": [
     {
       "repo": "Euro-Office/editors-android",
@@ -96,6 +96,11 @@
     },
     {
       "d": "2026-12-09",
+      "r": 619,
+      "s": 38151.0
+    },
+    {
+      "d": "2026-12-10",
       "r": 619,
       "s": 38151.0
     }

@@ -6,12 +6,12 @@
   "merged_prs": 1314,
   "closed_issues": 87,
   "pr_reviews": 0,
-  "issue_comments": 28797,
+  "issue_comments": 28799,
   "releases": 0,
   "active_days": 4,
-  "window_days": 372,
-  "activity": 30720,
-  "rank_score": 30720,
+  "window_days": 373,
+  "activity": 30722,
+  "rank_score": 30722,
   "rank": 789,
   "avatar_url": "https://avatars.githubusercontent.com/u/45397632?u=ab98a0fcff77248c3afe39d178c5c5b8d896e9de&v=4",
   "bio": "I'm a bot, *bleep*",
@@ -20,7 +20,7 @@
   "followers": 67,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "counted_merges": [
     {
       "repo": "flathub/com.getpostman.Postman",
@@ -32,7 +32,7 @@
     }
   ],
   "prev_rank": 789,
-  "prev_score": 30718.0,
+  "prev_score": 30720.0,
   "rank_delta": 0,
   "score_delta": 2.0,
   "history": [
@@ -90,6 +90,11 @@
       "d": "2026-12-09",
       "r": 789,
       "s": 30720.0
+    },
+    {
+      "d": "2026-12-10",
+      "r": 789,
+      "s": 30722.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "themiralay",
   "country": "Turkey",
   "primary_language": "Python",
-  "total_pushes": 30573,
+  "total_pushes": 30574,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 372,
-  "activity": 30573,
-  "rank_score": 30573,
+  "active_days": 3,
+  "window_days": 373,
+  "activity": 30574,
+  "rank_score": 30574,
   "rank": 794,
   "avatar_url": "https://avatars.githubusercontent.com/u/53035239?u=dbd54e732e85e96b1f5bdf62c70b51caf2b6b1fa&v=4",
   "bio": "Senior Software Engineer | Banking & Fintech Infrastructure | Algorithmic Trading Systems | Distributed Scraping & Web Intelligence",
@@ -20,11 +20,11 @@
   "followers": 3114,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "prev_rank": 794,
   "prev_score": 30573.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -80,6 +80,11 @@
       "d": "2026-12-09",
       "r": 794,
       "s": 30573.0
+    },
+    {
+      "d": "2026-12-10",
+      "r": 794,
+      "s": 30574.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "computer-chess-index",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 31930,
+  "total_pushes": 31940,
   "merged_prs": 0,
   "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 13,
-  "active_days": 0,
-  "window_days": 372,
-  "activity": 31946,
-  "rank_score": 31946,
+  "active_days": 1,
+  "window_days": 373,
+  "activity": 31956,
+  "rank_score": 31956,
   "rank": 751,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 10,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "prev_rank": 751,
   "prev_score": 31946.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 10.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -80,6 +80,11 @@
       "d": "2026-12-09",
       "r": 751,
       "s": 31946.0
+    },
+    {
+      "d": "2026-12-10",
+      "r": 751,
+      "s": 31956.0
     }
   ]
 }

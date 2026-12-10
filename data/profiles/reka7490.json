@@ -2,16 +2,16 @@
   "username": "reka7490",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 40087,
+  "total_pushes": 40090,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 372,
-  "activity": 40087,
-  "rank_score": 40087,
+  "active_days": 5,
+  "window_days": 373,
+  "activity": 40090,
+  "rank_score": 40090,
   "rank": 585,
   "avatar_url": "https://avatars.githubusercontent.com/u/111941389?u=304cea28f4c3988cc4d62a2854e32f3c1352a9a0&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "prev_rank": 585,
-  "prev_score": 40086.0,
+  "prev_score": 40087.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -85,6 +85,11 @@
       "d": "2026-12-09",
       "r": 585,
       "s": 40087.0
+    },
+    {
+      "d": "2026-12-10",
+      "r": 585,
+      "s": 40090.0
     }
   ]
 }

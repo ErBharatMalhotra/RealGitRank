@@ -2,16 +2,16 @@
   "username": "hobsRKM",
   "country": "",
   "primary_language": "SCSS",
-  "total_pushes": 571393,
+  "total_pushes": 571398,
   "merged_prs": 0,
   "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 2,
   "releases": 1,
-  "active_days": 7,
-  "window_days": 372,
-  "activity": 571398,
-  "rank_score": 571398,
+  "active_days": 8,
+  "window_days": 373,
+  "activity": 571403,
+  "rank_score": 571403,
   "rank": 12,
   "avatar_url": "https://avatars.githubusercontent.com/u/11420858?u=eb94e074683c207a488a371d09322b074136e801&v=4",
   "bio": "A passionate full-stack developer.",
@@ -20,11 +20,11 @@
   "followers": 11,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-08",
+  "window_end": "2026-12-09",
   "prev_rank": 12,
-  "prev_score": 571394.0,
+  "prev_score": 571398.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -85,6 +85,11 @@
       "d": "2026-12-09",
       "r": 12,
       "s": 571398.0
+    },
+    {
+      "d": "2026-12-10",
+      "r": 12,
+      "s": 571403.0
     }
   ]
 }
