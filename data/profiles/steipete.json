@@ -2,16 +2,16 @@
   "username": "steipete",
   "country": "United States",
   "primary_language": "Rust",
-  "total_pushes": 71299,
+  "total_pushes": 71301,
   "merged_prs": 2013,
   "closed_issues": 3318,
   "pr_reviews": 108,
   "issue_comments": 8716,
   "releases": 150,
-  "active_days": 3,
-  "window_days": 373,
-  "activity": 85604,
-  "rank_score": 85604,
+  "active_days": 4,
+  "window_days": 374,
+  "activity": 85606,
+  "rank_score": 85606,
   "rank": 261,
   "avatar_url": "https://avatars.githubusercontent.com/u/58493?u=95a4fccef3d341039661c427695691a664e333ba&v=4",
   "bio": "Came back from retirement to mess with AI. Clawdfather @OpenClaw\r\n\r\nPreviously: Founder of @PSPDFKit.",
@@ -20,7 +20,7 @@
   "followers": 53705,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "openclaw/openclaw",
@@ -40,9 +40,9 @@
     }
   ],
   "prev_rank": 261,
-  "prev_score": 85601.0,
+  "prev_score": 85604.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -123,6 +123,11 @@
       "d": "2026-12-10",
       "r": 261,
       "s": 85604.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 261,
+      "s": 85606.0
     }
   ]
 }

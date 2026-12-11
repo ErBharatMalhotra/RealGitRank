@@ -2,17 +2,17 @@
   "username": "AlejoBSmith",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 105370,
+  "total_pushes": 105377,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 1,
-  "active_days": 8,
-  "window_days": 373,
-  "activity": 105371,
-  "rank_score": 105371,
-  "rank": 209,
+  "active_days": 9,
+  "window_days": 374,
+  "activity": 105378,
+  "rank_score": 105378,
+  "rank": 208,
   "avatar_url": "",
   "bio": "",
   "company": "",
@@ -20,11 +20,11 @@
   "followers": 14,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "prev_rank": 209,
-  "prev_score": 105370.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 105371.0,
+  "rank_delta": 1,
+  "score_delta": 7.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -90,6 +90,11 @@
       "d": "2026-12-10",
       "r": 209,
       "s": 105371.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 208,
+      "s": 105378.0
     }
   ]
 }

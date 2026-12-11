@@ -9,7 +9,7 @@
   "issue_comments": 10773,
   "releases": 1,
   "active_days": 4,
-  "window_days": 373,
+  "window_days": 374,
   "activity": 33836,
   "rank_score": 33836,
   "rank": 709,
@@ -20,7 +20,7 @@
   "followers": 377,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "link-foundation/universal-translator",
@@ -101,6 +101,11 @@
     },
     {
       "d": "2026-12-10",
+      "r": 709,
+      "s": 33836.0
+    },
+    {
+      "d": "2026-12-11",
       "r": 709,
       "s": 33836.0
     }

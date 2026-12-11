@@ -2,16 +2,16 @@
   "username": "ACANX",
   "country": "China",
   "primary_language": "HTML",
-  "total_pushes": 70379,
+  "total_pushes": 70388,
   "merged_prs": 52,
   "closed_issues": 1,
   "pr_reviews": 17,
   "issue_comments": 4,
   "releases": 1,
-  "active_days": 8,
-  "window_days": 373,
-  "activity": 70454,
-  "rank_score": 70454,
+  "active_days": 9,
+  "window_days": 374,
+  "activity": 70463,
+  "rank_score": 70463,
   "rank": 337,
   "avatar_url": "https://avatars.githubusercontent.com/u/12597131?u=d62fe8a00e584e2ccd3ab070f57928c225e3a577&v=4",
   "bio": "\u9762\u671d\u5927\u6d77\uff0c\u6625\u6696\u82b1\u5f00",
@@ -20,11 +20,11 @@
   "followers": 25,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "prev_rank": 337,
-  "prev_score": 70439.0,
+  "prev_score": 70454.0,
   "rank_delta": 0,
-  "score_delta": 15.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -90,6 +90,11 @@
       "d": "2026-12-10",
       "r": 337,
       "s": 70454.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 337,
+      "s": 70463.0
     }
   ]
 }

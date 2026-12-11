@@ -2,16 +2,16 @@
   "username": "petertodd",
   "country": "Canada",
   "primary_language": "Python",
-  "total_pushes": 90069,
+  "total_pushes": 90074,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 5,
   "releases": 0,
-  "active_days": 7,
-  "window_days": 373,
-  "activity": 90074,
-  "rank_score": 90074,
+  "active_days": 8,
+  "window_days": 374,
+  "activity": 90079,
+  "rank_score": 90079,
   "rank": 248,
   "avatar_url": "https://avatars.githubusercontent.com/u/7042?u=57b50a05caa63fb86d8f910668719907e9ecf667&v=4",
   "bio": "Applied Cryptography Consultant (what the cool kids call 'blockchain tech')",
@@ -20,11 +20,11 @@
   "followers": 2215,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "prev_rank": 248,
-  "prev_score": 90072.0,
+  "prev_score": 90074.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -90,6 +90,11 @@
       "d": "2026-12-10",
       "r": 248,
       "s": 90074.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 248,
+      "s": 90079.0
     }
   ]
 }

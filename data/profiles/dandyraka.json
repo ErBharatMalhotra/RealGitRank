@@ -2,16 +2,16 @@
   "username": "dandyraka",
   "country": "Indonesia",
   "primary_language": "PHP",
-  "total_pushes": 35033,
+  "total_pushes": 35037,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 373,
-  "activity": 35033,
-  "rank_score": 35033,
+  "active_days": 7,
+  "window_days": 374,
+  "activity": 35037,
+  "rank_score": 35037,
   "rank": 670,
   "avatar_url": "https://avatars.githubusercontent.com/u/18587059?u=ba97240429b714c98bf732710d5720e145f1d7f7&v=4",
   "bio": "Lontang lantung",
@@ -20,11 +20,11 @@
   "followers": 225,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "prev_rank": 670,
-  "prev_score": 35027.0,
+  "prev_score": 35033.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -90,6 +90,11 @@
       "d": "2026-12-10",
       "r": 670,
       "s": 35033.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 670,
+      "s": 35037.0
     }
   ]
 }

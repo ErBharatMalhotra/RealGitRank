@@ -130,5 +130,16 @@
     "bot_rate": 0.0,
     "score_version": "v3-activity",
     "date": "2026-12-10"
+  },
+  {
+    "rows": 50000,
+    "null_usernames": 0,
+    "score_min": 959.0,
+    "score_max": 1671124.0,
+    "score_mean": 4264.907,
+    "score_std": 22484.38,
+    "bot_rate": 0.0,
+    "score_version": "v3-activity",
+    "date": "2026-12-11"
   }
 ]

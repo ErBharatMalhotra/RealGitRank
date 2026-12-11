@@ -6,12 +6,12 @@
   "merged_prs": 1745,
   "closed_issues": 97,
   "pr_reviews": 506,
-  "issue_comments": 229,
+  "issue_comments": 230,
   "releases": 53,
-  "active_days": 6,
-  "window_days": 373,
-  "activity": 35431,
-  "rank_score": 35431,
+  "active_days": 7,
+  "window_days": 374,
+  "activity": 35432,
+  "rank_score": 35432,
   "rank": 663,
   "avatar_url": "https://avatars.githubusercontent.com/u/6759885?u=271d5cd7dfc157c1805658db5c85e29b0bad29ff&v=4",
   "bio": "NUJ NEC | Open University | Formal Verification, Language Design, Dependable.& Distributed Safety-Critical Systems | Available for collaborations.",
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "hyperpolymath/choreographic-types",
@@ -64,9 +64,9 @@
     }
   ],
   "prev_rank": 663,
-  "prev_score": 35429.0,
+  "prev_score": 35431.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -147,6 +147,11 @@
       "d": "2026-12-10",
       "r": 663,
       "s": 35431.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 663,
+      "s": 35432.0
     }
   ]
 }

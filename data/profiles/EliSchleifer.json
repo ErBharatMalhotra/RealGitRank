@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "Python",
   "total_pushes": 4483,
-  "merged_prs": 30997,
+  "merged_prs": 31004,
   "closed_issues": 0,
   "pr_reviews": 6,
-  "issue_comments": 30570,
+  "issue_comments": 30573,
   "releases": 2,
-  "active_days": 8,
-  "window_days": 373,
-  "activity": 66058,
-  "rank_score": 66058,
+  "active_days": 9,
+  "window_days": 374,
+  "activity": 66068,
+  "rank_score": 66068,
   "rank": 361,
   "avatar_url": "https://avatars.githubusercontent.com/u/1265982?v=4",
   "bio": "",
@@ -20,19 +20,19 @@
   "followers": 244,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "merge-demo/mergequeue-bazel",
-      "prs": 22
+      "prs": 25
     },
     {
       "repo": "merge-demo/mergequeue-st",
-      "prs": 19
+      "prs": 21
     },
     {
       "repo": "merge-demo/mergequeue-turborepo",
-      "prs": 12
+      "prs": 14
     },
     {
       "repo": "trunk-io/flake-farm-staging",
@@ -56,9 +56,9 @@
     }
   ],
   "prev_rank": 361,
-  "prev_score": 66040.0,
+  "prev_score": 66058.0,
   "rank_delta": 0,
-  "score_delta": 18.0,
+  "score_delta": 10.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -124,6 +124,11 @@
       "d": "2026-12-10",
       "r": 361,
       "s": 66058.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 361,
+      "s": 66068.0
     }
   ]
 }

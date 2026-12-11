@@ -2,16 +2,16 @@
   "username": "hello-world-1989",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 28287,
+  "total_pushes": 28289,
   "merged_prs": 0,
   "closed_issues": 1,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 2,
-  "active_days": 3,
-  "window_days": 373,
-  "activity": 28291,
-  "rank_score": 28291,
+  "active_days": 4,
+  "window_days": 374,
+  "activity": 28293,
+  "rank_score": 28293,
   "rank": 860,
   "avatar_url": "https://avatars.githubusercontent.com/u/103631137?u=0e5511b53b5e16c997ab5e1c5cee0d2a93b3dce1&v=4",
   "bio": "\u5927\u7ffb\u5899\u8fd0\u52a8\r\n\r\n\u7f16\u7a0b\u968f\u60f3\u962e\u6653\u5bf0\u5165\u72f1,\u4f20\u64ad\u62c6\u9664\u9632\u706b\u5899\u58f0\u63f4\r\n \r\n\u58f0\u63f4\u62c6\u5899\u8fd0\u52a8\u53d1\u8d77\u4eba\u4e54\u946b\u946b(\u6768\u6cfd\u4f1f)\u88ab\u8de8\u5883\u6293\u6355\r\n\r\n\u63a8\u5899\u5927\u8054\u76df",
@@ -23,11 +23,11 @@
   "repos_total": 12,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "prev_rank": 860,
   "prev_score": 28291.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -88,6 +88,11 @@
       "d": "2026-12-10",
       "r": 860,
       "s": 28291.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 860,
+      "s": 28293.0
     }
   ]
 }

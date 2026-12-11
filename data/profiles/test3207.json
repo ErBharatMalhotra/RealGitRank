@@ -9,7 +9,7 @@
   "issue_comments": 26,
   "releases": 0,
   "active_days": 2,
-  "window_days": 373,
+  "window_days": 374,
   "activity": 92842,
   "rank_score": 92842,
   "rank": 241,
@@ -20,7 +20,7 @@
   "followers": 7,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "test3207/copilot-toolkit",
@@ -89,6 +89,11 @@
     },
     {
       "d": "2026-12-10",
+      "r": 241,
+      "s": 92842.0
+    },
+    {
+      "d": "2026-12-11",
       "r": 241,
       "s": 92842.0
     }

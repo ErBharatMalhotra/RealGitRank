@@ -2,16 +2,16 @@
   "username": "conda-forge-admin",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 33417,
+  "total_pushes": 33421,
   "merged_prs": 569,
   "closed_issues": 121,
   "pr_reviews": 0,
-  "issue_comments": 21069,
+  "issue_comments": 21075,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 373,
-  "activity": 55176,
-  "rank_score": 55176,
+  "active_days": 6,
+  "window_days": 374,
+  "activity": 55186,
+  "rank_score": 55186,
   "rank": 443,
   "avatar_url": "https://avatars.githubusercontent.com/u/16698198?u=156fb2547ff82d3c8efb713566634defbf79de01&v=4",
   "bio": "Please ping @conda-forge/core to contact.",
@@ -20,7 +20,7 @@
   "followers": 56,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "conda-forge/go-compiler-feedstock",
@@ -28,7 +28,7 @@
     }
   ],
   "prev_rank": 443,
-  "prev_score": 55166.0,
+  "prev_score": 55176.0,
   "rank_delta": 0,
   "score_delta": 10.0,
   "history": [
@@ -96,6 +96,11 @@
       "d": "2026-12-10",
       "r": 443,
       "s": 55176.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 443,
+      "s": 55186.0
     }
   ]
 }

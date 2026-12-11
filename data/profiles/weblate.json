@@ -2,16 +2,16 @@
   "username": "weblate",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 35548,
+  "total_pushes": 35549,
   "merged_prs": 2599,
   "closed_issues": 0,
   "pr_reviews": 4,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 373,
-  "activity": 38151,
-  "rank_score": 38151,
+  "active_days": 6,
+  "window_days": 374,
+  "activity": 38152,
+  "rank_score": 38152,
   "rank": 619,
   "avatar_url": "https://avatars.githubusercontent.com/u/1607653?u=bc5f37f930de877a8f9fed40f80ab0516b2a7974&v=4",
   "bio": "I'm user pushing changes from Hosted Weblate. See @WeblateOrg for our code.",
@@ -20,7 +20,7 @@
   "followers": 1901,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "Euro-Office/editors-android",
@@ -42,7 +42,7 @@
   "prev_rank": 619,
   "prev_score": 38151.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -103,6 +103,11 @@
       "d": "2026-12-10",
       "r": 619,
       "s": 38151.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 619,
+      "s": 38152.0
     }
   ]
 }

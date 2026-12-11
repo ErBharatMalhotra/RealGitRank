@@ -2,17 +2,17 @@
   "username": "loning",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 21664,
-  "merged_prs": 337,
-  "closed_issues": 159,
+  "total_pushes": 21667,
+  "merged_prs": 351,
+  "closed_issues": 163,
   "pr_reviews": 4,
-  "issue_comments": 3243,
-  "releases": 8,
-  "active_days": 8,
-  "window_days": 373,
-  "activity": 25415,
-  "rank_score": 25415,
-  "rank": 981,
+  "issue_comments": 3266,
+  "releases": 9,
+  "active_days": 9,
+  "window_days": 374,
+  "activity": 25460,
+  "rank_score": 25460,
+  "rank": 979,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
   "company": "",
@@ -20,7 +20,7 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing-books",
@@ -28,14 +28,18 @@
     },
     {
       "repo": "the-omega-institute/trureturing",
-      "prs": 9
+      "prs": 11
     },
     {
       "repo": "the-omega-institute/trureturing-experiments",
-      "prs": 6
+      "prs": 10
     },
     {
       "repo": "ChronoAIProject/chrono-metaverse",
+      "prs": 2
+    },
+    {
+      "repo": "the-omega-institute/lean4human",
       "prs": 2
     },
     {
@@ -57,16 +61,12 @@
     {
       "repo": "lean4human/L4H-20261209-001330-6C8E-pronko-2025-fredkin-noncyclic-annihilation",
       "prs": 1
-    },
-    {
-      "repo": "lean4human/L4H-20261209-021029-1DE8-CiglerMotzkinHankelGeneratingDenominator",
-      "prs": 1
     }
   ],
-  "prev_rank": 983,
-  "prev_score": 25390.0,
+  "prev_rank": 981,
+  "prev_score": 25415.0,
   "rank_delta": 2,
-  "score_delta": 25.0,
+  "score_delta": 45.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -107,6 +107,11 @@
       "d": "2026-12-10",
       "r": 981,
       "s": 25415.0
+    },
+    {
+      "d": "2026-12-11",
+      "r": 979,
+      "s": 25460.0
     }
   ]
 }
