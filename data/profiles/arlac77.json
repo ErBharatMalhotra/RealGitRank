@@ -3,15 +3,15 @@
   "country": "Germany",
   "primary_language": "JavaScript",
   "total_pushes": 26944,
-  "merged_prs": 2885,
+  "merged_prs": 2886,
   "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 417,
   "releases": 24,
-  "active_days": 2,
-  "window_days": 374,
-  "activity": 30272,
-  "rank_score": 30272,
+  "active_days": 3,
+  "window_days": 375,
+  "activity": 30273,
+  "rank_score": 30273,
   "rank": 802,
   "avatar_url": "https://avatars.githubusercontent.com/u/158862?u=856b5cb98e1668e1136fa00817f226c3b64214c5&v=4",
   "bio": "Software Delivery Consultant",
@@ -20,17 +20,21 @@
   "followers": 27,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-10",
+  "window_end": "2026-12-11",
   "counted_merges": [
     {
       "repo": "Kronos-Integration/service-admin",
       "prs": 1
+    },
+    {
+      "repo": "arlac77/browser-ava",
+      "prs": 1
     }
   ],
   "prev_rank": 802,
-  "prev_score": 30259.0,
+  "prev_score": 30272.0,
   "rank_delta": 0,
-  "score_delta": 13.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -96,6 +100,11 @@
       "d": "2026-12-11",
       "r": 802,
       "s": 30272.0
+    },
+    {
+      "d": "2026-12-12",
+      "r": 802,
+      "s": 30273.0
     }
   ]
 }

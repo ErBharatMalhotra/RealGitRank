@@ -2,17 +2,17 @@
   "username": "Farshid222",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 56050,
+  "total_pushes": 56058,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 374,
-  "activity": 56050,
-  "rank_score": 56050,
-  "rank": 435,
+  "active_days": 9,
+  "window_days": 375,
+  "activity": 56058,
+  "rank_score": 56058,
+  "rank": 436,
   "avatar_url": "https://avatars.githubusercontent.com/u/68829020?u=a676725f815f56125911b37db612d899c176010d&v=4",
   "bio": "\r\n    \r\n",
   "company": "AdroTech",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-10",
+  "window_end": "2026-12-11",
   "prev_rank": 435,
-  "prev_score": 56036.0,
-  "rank_delta": 0,
-  "score_delta": 14.0,
+  "prev_score": 56050.0,
+  "rank_delta": -1,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -95,6 +95,11 @@
       "d": "2026-12-11",
       "r": 435,
       "s": 56050.0
+    },
+    {
+      "d": "2026-12-12",
+      "r": 436,
+      "s": 56058.0
     }
   ]
 }

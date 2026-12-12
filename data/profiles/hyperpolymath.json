@@ -3,13 +3,13 @@
   "country": "United Kingdom",
   "primary_language": "Rust",
   "total_pushes": 32801,
-  "merged_prs": 1745,
+  "merged_prs": 1746,
   "closed_issues": 97,
   "pr_reviews": 506,
-  "issue_comments": 230,
+  "issue_comments": 229,
   "releases": 53,
   "active_days": 7,
-  "window_days": 374,
+  "window_days": 375,
   "activity": 35432,
   "rank_score": 35432,
   "rank": 663,
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-10",
+  "window_end": "2026-12-11",
   "counted_merges": [
     {
       "repo": "hyperpolymath/choreographic-types",
@@ -28,6 +28,10 @@
     },
     {
       "repo": "hyperpolymath/cicd-squabbler",
+      "prs": 1
+    },
+    {
+      "repo": "hyperpolymath/dicti0nary-attack",
       "prs": 1
     },
     {
@@ -57,16 +61,12 @@
     {
       "repo": "hyperpolymath/veridical-simulation-core",
       "prs": 1
-    },
-    {
-      "repo": "hyperpolymath/verisimdb-data",
-      "prs": 1
     }
   ],
   "prev_rank": 663,
-  "prev_score": 35431.0,
+  "prev_score": 35432.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -150,6 +150,11 @@
     },
     {
       "d": "2026-12-11",
+      "r": 663,
+      "s": 35432.0
+    },
+    {
+      "d": "2026-12-12",
       "r": 663,
       "s": 35432.0
     }
