@@ -9,7 +9,7 @@
   "issue_comments": 1199,
   "releases": 103,
   "active_days": 7,
-  "window_days": 375,
+  "window_days": 376,
   "activity": 90576,
   "rank_score": 90576,
   "rank": 247,
@@ -20,7 +20,7 @@
   "followers": 3590,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-11",
+  "window_end": "2026-12-12",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/beads_rust",
@@ -123,6 +123,11 @@
     },
     {
       "d": "2026-12-12",
+      "r": 247,
+      "s": 90576.0
+    },
+    {
+      "d": "2026-12-13",
       "r": 247,
       "s": 90576.0
     }
