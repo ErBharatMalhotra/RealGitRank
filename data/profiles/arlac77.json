@@ -9,7 +9,7 @@
   "issue_comments": 417,
   "releases": 24,
   "active_days": 3,
-  "window_days": 376,
+  "window_days": 377,
   "activity": 30273,
   "rank_score": 30273,
   "rank": 802,
@@ -20,7 +20,7 @@
   "followers": 27,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-12",
+  "window_end": "2026-12-13",
   "counted_merges": [
     {
       "repo": "Kronos-Integration/service-admin",
@@ -108,6 +108,11 @@
     },
     {
       "d": "2026-12-13",
+      "r": 802,
+      "s": 30273.0
+    },
+    {
+      "d": "2026-12-14",
       "r": 802,
       "s": 30273.0
     }
