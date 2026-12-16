@@ -2,16 +2,16 @@
   "username": "z-apply",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 61504,
+  "total_pushes": 61505,
   "merged_prs": 10,
   "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 2,
   "releases": 0,
-  "active_days": 10,
-  "window_days": 377,
-  "activity": 61518,
-  "rank_score": 61518,
+  "active_days": 11,
+  "window_days": 378,
+  "activity": 61519,
+  "rank_score": 61519,
   "rank": 395,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-14",
   "prev_rank": 395,
-  "prev_score": 61510.0,
+  "prev_score": 61518.0,
   "rank_delta": 0,
-  "score_delta": 8.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -110,6 +110,11 @@
       "d": "2026-12-14",
       "r": 395,
       "s": 61518.0
+    },
+    {
+      "d": "2026-12-15",
+      "r": 395,
+      "s": 61519.0
     }
   ]
 }

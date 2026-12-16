@@ -3,16 +3,16 @@
   "country": "",
   "primary_language": "Unknown",
   "total_pushes": 522,
-  "merged_prs": 1316,
+  "merged_prs": 1319,
   "closed_issues": 87,
   "pr_reviews": 0,
-  "issue_comments": 28812,
+  "issue_comments": 28818,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 377,
-  "activity": 30737,
-  "rank_score": 30737,
-  "rank": 788,
+  "active_days": 6,
+  "window_days": 378,
+  "activity": 30746,
+  "rank_score": 30746,
+  "rank": 787,
   "avatar_url": "https://avatars.githubusercontent.com/u/45397632?u=ab98a0fcff77248c3afe39d178c5c5b8d896e9de&v=4",
   "bio": "I'm a bot, *bleep*",
   "company": "@flathub ",
@@ -20,10 +20,14 @@
   "followers": 67,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-14",
   "counted_merges": [
     {
       "repo": "flathub/com.getpostman.Postman",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/com.timopartl.workinghours",
       "prs": 1
     },
     {
@@ -35,14 +39,22 @@
       "prs": 1
     },
     {
+      "repo": "flathub/org.kde.kanagram",
+      "prs": 1
+    },
+    {
+      "repo": "flathub/org.kde.peruse",
+      "prs": 1
+    },
+    {
       "repo": "flathub/org.localsend.localsend_app",
       "prs": 1
     }
   ],
-  "prev_rank": 787,
-  "prev_score": 30742.0,
-  "rank_delta": -1,
-  "score_delta": -5.0,
+  "prev_rank": 788,
+  "prev_score": 30737.0,
+  "rank_delta": 1,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -123,6 +135,11 @@
       "d": "2026-12-14",
       "r": 788,
       "s": 30737.0
+    },
+    {
+      "d": "2026-12-15",
+      "r": 787,
+      "s": 30746.0
     }
   ]
 }

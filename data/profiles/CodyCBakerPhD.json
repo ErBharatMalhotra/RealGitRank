@@ -9,7 +9,7 @@
   "issue_comments": 319,
   "releases": 7,
   "active_days": 8,
-  "window_days": 377,
+  "window_days": 378,
   "activity": 39133,
   "rank_score": 39133,
   "rank": 600,
@@ -20,7 +20,7 @@
   "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-14",
   "counted_merges": [
     {
       "repo": "dandi-cache/dandi-cache-utils",
@@ -32,9 +32,9 @@
     }
   ],
   "prev_rank": 600,
-  "prev_score": 39128.0,
+  "prev_score": 39133.0,
   "rank_delta": 0,
-  "score_delta": 5.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -118,6 +118,11 @@
     },
     {
       "d": "2026-12-14",
+      "r": 600,
+      "s": 39133.0
+    },
+    {
+      "d": "2026-12-15",
       "r": 600,
       "s": 39133.0
     }

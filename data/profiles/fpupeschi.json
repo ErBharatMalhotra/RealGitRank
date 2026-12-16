@@ -2,16 +2,16 @@
   "username": "fpupeschi",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 75223,
+  "total_pushes": 75224,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 377,
-  "activity": 75223,
-  "rank_score": 75223,
+  "active_days": 10,
+  "window_days": 378,
+  "activity": 75224,
+  "rank_score": 75224,
   "rank": 315,
   "avatar_url": "https://avatars.githubusercontent.com/u/271055641?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-14",
   "prev_rank": 315,
-  "prev_score": 75220.0,
+  "prev_score": 75223.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -110,6 +110,11 @@
       "d": "2026-12-14",
       "r": 315,
       "s": 75223.0
+    },
+    {
+      "d": "2026-12-15",
+      "r": 315,
+      "s": 75224.0
     }
   ]
 }

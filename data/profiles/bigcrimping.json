@@ -2,16 +2,16 @@
   "username": "bigcrimping",
   "country": "",
   "primary_language": "C",
-  "total_pushes": 146859,
+  "total_pushes": 146860,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 10,
-  "window_days": 377,
-  "activity": 146859,
-  "rank_score": 146859,
+  "active_days": 11,
+  "window_days": 378,
+  "activity": 146860,
+  "rank_score": 146860,
   "rank": 132,
   "avatar_url": "https://avatars.githubusercontent.com/u/74270551?u=ee6e3aab6b420366682ee15b51013ac36dfe284f&v=4",
   "bio": "I used to do HW. I still do, but I used to, too.",
@@ -20,11 +20,11 @@
   "followers": 20,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-14",
   "prev_rank": 132,
-  "prev_score": 146853.0,
+  "prev_score": 146859.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -110,6 +110,11 @@
       "d": "2026-12-14",
       "r": 132,
       "s": 146859.0
+    },
+    {
+      "d": "2026-12-15",
+      "r": 132,
+      "s": 146860.0
     }
   ]
 }
