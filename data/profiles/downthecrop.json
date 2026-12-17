@@ -2,16 +2,16 @@
   "username": "downthecrop",
   "country": "",
   "primary_language": "Kotlin",
-  "total_pushes": 26112,
+  "total_pushes": 26114,
   "merged_prs": 0,
   "closed_issues": 3,
   "pr_reviews": 0,
   "issue_comments": 5,
   "releases": 1,
-  "active_days": 5,
-  "window_days": 379,
-  "activity": 26121,
-  "rank_score": 26121,
+  "active_days": 6,
+  "window_days": 380,
+  "activity": 26123,
+  "rank_score": 26123,
   "rank": 947,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 102,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "prev_rank": 947,
   "prev_score": 26121.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -115,6 +115,11 @@
       "d": "2026-12-16",
       "r": 947,
       "s": 26121.0
+    },
+    {
+      "d": "2026-12-17",
+      "r": 947,
+      "s": 26123.0
     }
   ]
 }

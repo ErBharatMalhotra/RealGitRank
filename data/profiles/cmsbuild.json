@@ -2,16 +2,16 @@
   "username": "cmsbuild",
   "country": "",
   "primary_language": "C++",
-  "total_pushes": 28938,
+  "total_pushes": 28940,
   "merged_prs": 6,
   "closed_issues": 155,
   "pr_reviews": 0,
-  "issue_comments": 3183,
+  "issue_comments": 3184,
   "releases": 5,
-  "active_days": 6,
-  "window_days": 379,
-  "activity": 32287,
-  "rank_score": 32287,
+  "active_days": 7,
+  "window_days": 380,
+  "activity": 32290,
+  "rank_score": 32290,
   "rank": 742,
   "avatar_url": "https://avatars.githubusercontent.com/u/4170616?u=fa4dbdb2edc4b04fe36f7496e816532cacfaa30d&v=4",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 33,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "prev_rank": 742,
-  "prev_score": 32284.0,
+  "prev_score": 32287.0,
   "rank_delta": 0,
   "score_delta": 3.0,
   "history": [
@@ -115,6 +115,11 @@
       "d": "2026-12-16",
       "r": 742,
       "s": 32287.0
+    },
+    {
+      "d": "2026-12-17",
+      "r": 742,
+      "s": 32290.0
     }
   ]
 }

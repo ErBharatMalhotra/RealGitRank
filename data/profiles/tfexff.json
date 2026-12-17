@@ -2,16 +2,16 @@
   "username": "tfexff",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 96875,
+  "total_pushes": 96883,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 12,
-  "window_days": 379,
-  "activity": 96875,
-  "rank_score": 96875,
+  "active_days": 13,
+  "window_days": 380,
+  "activity": 96883,
+  "rank_score": 96883,
   "rank": 228,
   "avatar_url": "https://avatars.githubusercontent.com/u/264424674?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "prev_rank": 228,
-  "prev_score": 96871.0,
+  "prev_score": 96875.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -120,6 +120,11 @@
       "d": "2026-12-16",
       "r": 228,
       "s": 96875.0
+    },
+    {
+      "d": "2026-12-17",
+      "r": 228,
+      "s": 96883.0
     }
   ]
 }
