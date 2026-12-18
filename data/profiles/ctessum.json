@@ -2,16 +2,16 @@
   "username": "ctessum",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 53954,
+  "total_pushes": 53955,
   "merged_prs": 12,
   "closed_issues": 29,
   "pr_reviews": 7,
   "issue_comments": 11,
   "releases": 1,
-  "active_days": 0,
-  "window_days": 380,
-  "activity": 54014,
-  "rank_score": 54014,
+  "active_days": 1,
+  "window_days": 381,
+  "activity": 54015,
+  "rank_score": 54015,
   "rank": 457,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 69,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 457,
   "prev_score": 54014.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 457,
       "s": 54014.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 457,
+      "s": 54015.0
     }
   ]
 }

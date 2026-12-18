@@ -2,16 +2,16 @@
   "username": "claude89757",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 57560,
+  "total_pushes": 57562,
   "merged_prs": 12,
   "closed_issues": 0,
   "pr_reviews": 1,
   "issue_comments": 21,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 380,
-  "activity": 57594,
-  "rank_score": 57594,
+  "active_days": 6,
+  "window_days": 381,
+  "activity": 57596,
+  "rank_score": 57596,
   "rank": 425,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 20,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 425,
   "prev_score": 57594.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 425,
       "s": 57594.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 425,
+      "s": 57596.0
     }
   ]
 }

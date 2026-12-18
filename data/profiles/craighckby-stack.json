@@ -2,16 +2,16 @@
   "username": "craighckby-stack",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 25551,
+  "total_pushes": 25552,
   "merged_prs": 2,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 1,
-  "active_days": 0,
-  "window_days": 380,
-  "activity": 25554,
-  "rank_score": 25554,
+  "active_days": 1,
+  "window_days": 381,
+  "activity": 25555,
+  "rank_score": 25555,
   "rank": 975,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 450,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 975,
   "prev_score": 25554.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -100,6 +100,11 @@
       "d": "2026-12-17",
       "r": 975,
       "s": 25554.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 975,
+      "s": 25555.0
     }
   ]
 }

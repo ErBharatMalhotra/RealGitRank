@@ -2,17 +2,17 @@
   "username": "loning",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 21672,
-  "merged_prs": 380,
-  "closed_issues": 180,
-  "pr_reviews": 4,
-  "issue_comments": 3359,
+  "total_pushes": 21676,
+  "merged_prs": 384,
+  "closed_issues": 181,
+  "pr_reviews": 5,
+  "issue_comments": 3364,
   "releases": 12,
-  "active_days": 15,
-  "window_days": 380,
-  "activity": 25607,
-  "rank_score": 25607,
-  "rank": 974,
+  "active_days": 16,
+  "window_days": 381,
+  "activity": 25622,
+  "rank_score": 25622,
+  "rank": 972,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
   "company": "",
@@ -20,7 +20,7 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing",
@@ -36,14 +36,14 @@
     },
     {
       "repo": "the-omega-institute/lean4human",
-      "prs": 4
-    },
-    {
-      "repo": "ChronoAIProject/chrono-metaverse",
-      "prs": 2
+      "prs": 5
     },
     {
       "repo": "the-omega-institute/omegammX",
+      "prs": 3
+    },
+    {
+      "repo": "ChronoAIProject/chrono-metaverse",
       "prs": 2
     },
     {
@@ -64,9 +64,9 @@
     }
   ],
   "prev_rank": 974,
-  "prev_score": 25569.0,
-  "rank_delta": 0,
-  "score_delta": 38.0,
+  "prev_score": 25607.0,
+  "rank_delta": 2,
+  "score_delta": 15.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -142,6 +142,11 @@
       "d": "2026-12-17",
       "r": 974,
       "s": 25607.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 972,
+      "s": 25622.0
     }
   ]
 }

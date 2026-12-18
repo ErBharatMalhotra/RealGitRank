@@ -2,16 +2,16 @@
   "username": "xiaoandy1974g",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 564195,
+  "total_pushes": 564203,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 380,
-  "activity": 564195,
-  "rank_score": 564195,
+  "active_days": 15,
+  "window_days": 381,
+  "activity": 564203,
+  "rank_score": 564203,
   "rank": 13,
   "avatar_url": "https://avatars.githubusercontent.com/u/85111447?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 13,
-  "prev_score": 564185.0,
+  "prev_score": 564195.0,
   "rank_delta": 0,
-  "score_delta": 10.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -125,6 +125,11 @@
       "d": "2026-12-17",
       "r": 13,
       "s": 564195.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 13,
+      "s": 564203.0
     }
   ]
 }

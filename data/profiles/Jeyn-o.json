@@ -2,16 +2,16 @@
   "username": "Jeyn-o",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 33056,
+  "total_pushes": 33058,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 7,
-  "window_days": 380,
-  "activity": 33056,
-  "rank_score": 33056,
+  "active_days": 8,
+  "window_days": 381,
+  "activity": 33058,
+  "rank_score": 33058,
   "rank": 723,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 723,
   "prev_score": 33056.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 723,
       "s": 33056.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 723,
+      "s": 33058.0
     }
   ]
 }

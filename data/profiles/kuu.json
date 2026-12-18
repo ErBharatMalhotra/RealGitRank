@@ -2,17 +2,17 @@
   "username": "kuu",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 52076,
+  "total_pushes": 52078,
   "merged_prs": 8,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 380,
-  "activity": 52084,
-  "rank_score": 52084,
-  "rank": 467,
+  "active_days": 1,
+  "window_days": 381,
+  "activity": 52086,
+  "rank_score": 52086,
+  "rank": 468,
   "avatar_url": "",
   "bio": "",
   "company": "",
@@ -20,11 +20,11 @@
   "followers": 43,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 467,
   "prev_score": 52084.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -1,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 467,
       "s": 52084.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 468,
+      "s": 52086.0
     }
   ]
 }

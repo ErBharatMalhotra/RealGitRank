@@ -2,16 +2,16 @@
   "username": "tomvanwehaege",
   "country": "",
   "primary_language": "Arduino",
-  "total_pushes": 72920,
+  "total_pushes": 72928,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 10,
-  "window_days": 380,
-  "activity": 72920,
-  "rank_score": 72920,
+  "active_days": 11,
+  "window_days": 381,
+  "activity": 72928,
+  "rank_score": 72928,
   "rank": 324,
   "avatar_url": "https://avatars.githubusercontent.com/u/12275696?v=4",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 324,
-  "prev_score": 72912.0,
+  "prev_score": 72920.0,
   "rank_delta": 0,
   "score_delta": 8.0,
   "history": [
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 324,
       "s": 72920.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 324,
+      "s": 72928.0
     }
   ]
 }

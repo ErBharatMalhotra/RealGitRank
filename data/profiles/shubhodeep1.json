@@ -2,16 +2,16 @@
   "username": "shubhodeep1",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 50947,
+  "total_pushes": 50974,
   "merged_prs": 286,
   "closed_issues": 348,
   "pr_reviews": 27,
-  "issue_comments": 4511,
+  "issue_comments": 4518,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 380,
-  "activity": 56119,
-  "rank_score": 56119,
+  "active_days": 14,
+  "window_days": 381,
+  "activity": 56153,
+  "rank_score": 56153,
   "rank": 435,
   "avatar_url": "https://avatars.githubusercontent.com/u/11442166?v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "counted_merges": [
     {
       "repo": "shubhodeep1/coding-workflows",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 435,
-  "prev_score": 56089.0,
+  "prev_score": 56119.0,
   "rank_delta": 0,
-  "score_delta": 30.0,
+  "score_delta": 34.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -131,6 +131,11 @@
       "d": "2026-12-17",
       "r": 435,
       "s": 56119.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 435,
+      "s": 56153.0
     }
   ]
 }

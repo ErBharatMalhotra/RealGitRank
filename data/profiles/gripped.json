@@ -2,16 +2,16 @@
   "username": "gripped",
   "country": "",
   "primary_language": "HLSL",
-  "total_pushes": 50818,
+  "total_pushes": 50825,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 380,
-  "activity": 50819,
-  "rank_score": 50819,
+  "active_days": 9,
+  "window_days": 381,
+  "activity": 50826,
+  "rank_score": 50826,
   "rank": 476,
   "avatar_url": "https://avatars.githubusercontent.com/u/3513053?v=4",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 11,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "prev_rank": 476,
-  "prev_score": 50812.0,
+  "prev_score": 50819.0,
   "rank_delta": 0,
   "score_delta": 7.0,
   "history": [
@@ -120,6 +120,11 @@
       "d": "2026-12-17",
       "r": 476,
       "s": 50819.0
+    },
+    {
+      "d": "2026-12-18",
+      "r": 476,
+      "s": 50826.0
     }
   ]
 }
