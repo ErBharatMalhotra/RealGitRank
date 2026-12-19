@@ -9,7 +9,7 @@
   "issue_comments": 2535,
   "releases": 45,
   "active_days": 15,
-  "window_days": 381,
+  "window_days": 382,
   "activity": 30643,
   "rank_score": 30643,
   "rank": 793,
@@ -20,7 +20,7 @@
   "followers": 138,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "jeong-sik/masc",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 793,
-  "prev_score": 30639.0,
+  "prev_score": 30643.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-21",
@@ -154,6 +154,11 @@
     },
     {
       "d": "2026-12-18",
+      "r": 793,
+      "s": 30643.0
+    },
+    {
+      "d": "2026-12-19",
       "r": 793,
       "s": 30643.0
     }

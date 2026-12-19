@@ -2,16 +2,16 @@
   "username": "asafamos",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 97078,
+  "total_pushes": 97080,
   "merged_prs": 2,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 1,
-  "active_days": 13,
-  "window_days": 381,
-  "activity": 97081,
-  "rank_score": 97081,
+  "active_days": 14,
+  "window_days": 382,
+  "activity": 97083,
+  "rank_score": 97083,
   "rank": 227,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "prev_rank": 227,
-  "prev_score": 97069.0,
+  "prev_score": 97081.0,
   "rank_delta": 0,
-  "score_delta": 12.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -130,6 +130,11 @@
       "d": "2026-12-18",
       "r": 227,
       "s": 97081.0
+    },
+    {
+      "d": "2026-12-19",
+      "r": 227,
+      "s": 97083.0
     }
   ]
 }

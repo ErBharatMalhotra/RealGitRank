@@ -3,15 +3,15 @@
   "country": "United States",
   "primary_language": "Ruby",
   "total_pushes": 25057,
-  "merged_prs": 12349,
+  "merged_prs": 12350,
   "closed_issues": 16,
   "pr_reviews": 7,
   "issue_comments": 72,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 381,
-  "activity": 37501,
-  "rank_score": 37501,
+  "active_days": 17,
+  "window_days": 382,
+  "activity": 37502,
+  "rank_score": 37502,
   "rank": 628,
   "avatar_url": "https://avatars.githubusercontent.com/u/45670?u=927810ea447867116b0968537626045dd3175b94&v=4",
   "bio": "Building a company for people who use cars.",
@@ -20,7 +20,7 @@
   "followers": 1666,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "OBDb/Kia-Sorento",
@@ -64,9 +64,9 @@
     }
   ],
   "prev_rank": 628,
-  "prev_score": 37497.0,
+  "prev_score": 37501.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -172,6 +172,11 @@
       "d": "2026-12-18",
       "r": 628,
       "s": 37501.0
+    },
+    {
+      "d": "2026-12-19",
+      "r": 628,
+      "s": 37502.0
     }
   ]
 }

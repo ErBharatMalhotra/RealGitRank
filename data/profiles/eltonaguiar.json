@@ -9,7 +9,7 @@
   "issue_comments": 254,
   "releases": 0,
   "active_days": 15,
-  "window_days": 381,
+  "window_days": 382,
   "activity": 77153,
   "rank_score": 77153,
   "rank": 309,
@@ -20,7 +20,7 @@
   "followers": 8,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "eltonaguiar/findtorontoevents_antigravity.ca",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 309,
-  "prev_score": 77143.0,
+  "prev_score": 77153.0,
   "rank_delta": 0,
-  "score_delta": 10.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -134,6 +134,11 @@
     },
     {
       "d": "2026-12-18",
+      "r": 309,
+      "s": 77153.0
+    },
+    {
+      "d": "2026-12-19",
       "r": 309,
       "s": 77153.0
     }

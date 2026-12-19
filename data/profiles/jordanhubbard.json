@@ -2,16 +2,16 @@
   "username": "jordanhubbard",
   "country": "",
   "primary_language": "C",
-  "total_pushes": 84734,
-  "merged_prs": 158,
+  "total_pushes": 84735,
+  "merged_prs": 161,
   "closed_issues": 54,
   "pr_reviews": 16,
-  "issue_comments": 185,
+  "issue_comments": 186,
   "releases": 57,
-  "active_days": 7,
-  "window_days": 381,
-  "activity": 85204,
-  "rank_score": 85204,
+  "active_days": 8,
+  "window_days": 382,
+  "activity": 85209,
+  "rank_score": 85209,
   "rank": 263,
   "avatar_url": "https://avatars.githubusercontent.com/u/5066252?u=46b3f82624645dbb1bb377deaeddbc068c460112&v=4",
   "bio": "I wrote some code once",
@@ -20,14 +20,18 @@
   "followers": 304,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "jordanhubbard/daemonarchy",
-      "prs": 2
+      "prs": 4
     },
     {
       "repo": "jordanhubbard/Aviation",
+      "prs": 1
+    },
+    {
+      "repo": "jordanhubbard/daemonarchy-src",
       "prs": 1
     },
     {
@@ -40,9 +44,9 @@
     }
   ],
   "prev_rank": 263,
-  "prev_score": 85202.0,
+  "prev_score": 85204.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -143,6 +147,11 @@
       "d": "2026-12-18",
       "r": 263,
       "s": 85204.0
+    },
+    {
+      "d": "2026-12-19",
+      "r": 263,
+      "s": 85209.0
     }
   ]
 }

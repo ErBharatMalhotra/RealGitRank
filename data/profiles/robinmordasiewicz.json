@@ -3,16 +3,16 @@
   "country": "Canada",
   "primary_language": "TypeScript",
   "total_pushes": 64240,
-  "merged_prs": 1769,
-  "closed_issues": 1893,
+  "merged_prs": 1770,
+  "closed_issues": 1894,
   "pr_reviews": 5,
   "issue_comments": 915,
   "releases": 177,
-  "active_days": 7,
-  "window_days": 381,
-  "activity": 68999,
-  "rank_score": 68999,
-  "rank": 345,
+  "active_days": 8,
+  "window_days": 382,
+  "activity": 69001,
+  "rank_score": 69001,
+  "rank": 344,
   "avatar_url": "https://avatars.githubusercontent.com/u/28634424?v=4",
   "bio": "Multi-Cloud Sales Engineer focusing on building AI enabled Infrastructure.",
   "company": "F5",
@@ -20,11 +20,11 @@
   "followers": 41,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "f5-sales-demo/xcsh",
-      "prs": 2
+      "prs": 3
     },
     {
       "repo": "f5-sales-demo/docs-builder",
@@ -48,8 +48,8 @@
     }
   ],
   "prev_rank": 345,
-  "prev_score": 68997.0,
-  "rank_delta": 0,
+  "prev_score": 68999.0,
+  "rank_delta": 1,
   "score_delta": 2.0,
   "history": [
     {
@@ -151,6 +151,11 @@
       "d": "2026-12-18",
       "r": 345,
       "s": 68999.0
+    },
+    {
+      "d": "2026-12-19",
+      "r": 344,
+      "s": 69001.0
     }
   ]
 }

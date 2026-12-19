@@ -9,7 +9,7 @@
   "issue_comments": 230,
   "releases": 53,
   "active_days": 11,
-  "window_days": 381,
+  "window_days": 382,
   "activity": 35446,
   "rank_score": 35446,
   "rank": 662,
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "catachresis-colloquium/Standard-Operating-Psychopathy",
@@ -185,6 +185,11 @@
     },
     {
       "d": "2026-12-18",
+      "r": 662,
+      "s": 35446.0
+    },
+    {
+      "d": "2026-12-19",
       "r": 662,
       "s": 35446.0
     }

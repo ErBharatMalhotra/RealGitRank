@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "C#",
   "total_pushes": 21676,
-  "merged_prs": 384,
-  "closed_issues": 181,
+  "merged_prs": 389,
+  "closed_issues": 183,
   "pr_reviews": 5,
-  "issue_comments": 3364,
+  "issue_comments": 3376,
   "releases": 12,
-  "active_days": 16,
-  "window_days": 381,
-  "activity": 25622,
-  "rank_score": 25622,
+  "active_days": 17,
+  "window_days": 382,
+  "activity": 25641,
+  "rank_score": 25641,
   "rank": 972,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
@@ -20,15 +20,15 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing",
-      "prs": 19
+      "prs": 20
     },
     {
       "repo": "the-omega-institute/trureturing-books",
-      "prs": 18
+      "prs": 19
     },
     {
       "repo": "the-omega-institute/trureturing-experiments",
@@ -59,14 +59,14 @@
       "prs": 1
     },
     {
-      "repo": "chrono-harness/chrono-harness-pr",
+      "repo": "chrono-harness/chrono-harness-judge-workflow",
       "prs": 1
     }
   ],
-  "prev_rank": 974,
-  "prev_score": 25607.0,
-  "rank_delta": 2,
-  "score_delta": 15.0,
+  "prev_rank": 972,
+  "prev_score": 25622.0,
+  "rank_delta": 0,
+  "score_delta": 19.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -147,6 +147,11 @@
       "d": "2026-12-18",
       "r": 972,
       "s": 25622.0
+    },
+    {
+      "d": "2026-12-19",
+      "r": 972,
+      "s": 25641.0
     }
   ]
 }
