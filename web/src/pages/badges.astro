@@ -44,7 +44,7 @@
   <body>
     <a href="/">← Leaderboard</a>
     <h1>Real<span>Git</span>Rank badges</h1>
-    <p class="sub">Find your badge, copy the markdown, and show your 30-day engineering impact in your README. Coverage of every signal is published on the <a href="/methodology/">methodology page</a>.</p>
+    <p class="sub">Find your badge, copy the markdown, and show your public activity tier in your README. Coverage of every signal is published on the <a href="/methodology/">methodology page</a>.</p>
 
     <div class="panel">
       <label for="q">Find your GitHub username</label>
@@ -61,11 +61,11 @@
     <div class="card" id="how">
       <h2>Get your badge</h2>
       <ol>
-        <li>Get ranked: push real work to GitHub. RealGitRank scores merged PRs, test/file evidence (when observed), stars/forks and consistency over a rolling 30-day window — commit count alone doesn't move you.</li>
+        <li>Activity tiers use the daily public activity snapshot over the rolling 12-month window.</li>
         <li>Find your username above (or open <code>/badges/?u=your-username</code> directly) and copy the markdown snippet.</li>
         <li>Paste it in your README. The badge image refreshes with every daily snapshot.</li>
       </ol>
-      <p class="note">Every developer in the snapshot gets a badge: a ranked account shows its score and rank, an account with no public work in the window shows <code>LISTED</code> without claiming a rank, and a username that is not in the snapshot shows <code>NOT FOUND</code>. The badge link always points at your profile page.</p>
+      <p class="note">Ranked accounts show their activity tier and score. Accounts with no recorded activity receive a neutral badge after GitHub lookup. The badge links to your profile.</p>
       <p class="note">Not on the leaderboard yet? <a href="/">Check the leaderboard</a> to see where you stand.</p>
     </div>
 
@@ -139,7 +139,7 @@
         const profileUrl = `${CDN}/profile/?u=${encodeURIComponent(user.username)}`;
         const snippet = `[![RealGitRank](${badgeUrl})](${profileUrl})`;
         const meta = state === 'listed'
-          ? 'Listed · no public push or merged PR in this 30-day window, so no score is claimed'
+          ? 'Listed in an older snapshot without a score'
           : `Global rank #${user.rank} · Score ${user.rank_score}`;
         card.innerHTML = `
           <div class="card">
@@ -153,7 +153,7 @@
             <button class="copy" id="copy" type="button">Copy markdown</button>
             <p class="note">${state === 'listed'
               ? 'This badge shows LISTED: presence on the board without a rank claim.'
-              : 'This badge shows the score and global rank from today’s snapshot.'}</p>
+              : 'This badge shows the activity tier and score from the daily snapshot.'}</p>
           </div>`;
         const button = document.getElementById('copy');
         button.addEventListener('click', async () => {
@@ -178,7 +178,7 @@
       async function search(value) {
         const q = value.trim().toLowerCase();
         results.innerHTML = '';
-        if (q.length < 2) { hint.textContent = 'Type at least 2 characters.'; return; }
+        if (!q.length) { hint.textContent = 'Enter a GitHub username.'; return; }
         hint.textContent = 'Searching…';
         const users = await bucketUsers(q);
         const exact = users.find((u) => u.username.toLowerCase() === q);

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test": "node tests-profile.mjs && node tests-achievement.mjs && node ../badges-worker/test.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0"

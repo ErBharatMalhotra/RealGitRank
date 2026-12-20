@@ -4,7 +4,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 os.makedirs("web/public/badges", exist_ok=True)
 
-with open("data/leaderboard.json") as f:
+from activity_tiers import tier_name
+
+try:
+    with open("data/status.json", encoding="utf-8") as f:
+        tier_policy = json.load(f).get("activity_tiers")
+except (OSError, ValueError):
+    tier_policy = None
+
+with open("data/leaderboard.json", encoding="utf-8") as f:
     lb = json.load(f)
 
 
@@ -17,8 +25,8 @@ def badge_svg(username, score=None, rank=None, verified=False, unranked=False):
         left_color = "#475569"
         right_color = "#334155"
         title = "RealGitRank"
-        value = "Not Ranked"
-        sub = "Join to get scored"
+        value = "—"
+        sub = "Check your profile"
         accent = "#94a3b8"
     else:
         if verified:
@@ -34,6 +42,14 @@ def badge_svg(username, score=None, rank=None, verified=False, unranked=False):
         sub = f"@{username}"
         rank_text = f"#{rank}" if rank else "—"
 
+    tier = tier_name(score, tier_policy) if not unranked else None
+    palettes = {
+        "Bronze": ("#78350f", "#92400e"), "Silver": ("#334155", "#475569"),
+        "Gold": ("#854d0e", "#a16207"), "Platinum": ("#4338ca", "#4f46e5"),
+        "Diamond": ("#075985", "#0369a1"),
+    }
+    if tier in palettes:
+        left_color, right_color = palettes[tier]
     seal = ""
     if verified and not unranked:
         seal = f'<g transform="translate(188,12)"><circle r="8" fill="#fbbf24"/><text y="4" text-anchor="middle" font-size="11" font-weight="900" fill="#78350f">✓</text></g>'
@@ -41,8 +57,13 @@ def badge_svg(username, score=None, rank=None, verified=False, unranked=False):
     # Rank lives on the left caption line: the old overlay sat on top of the score box.
     # Score v3 is an absolute count of public activity events over 12 months.
     sub_label = "" if unranked else "12-mo activity"
-    if not unranked and rank:
+    if tier:
+        sub_label = tier
+    elif not unranked and rank:
         sub_label = f"{sub_label} · {rank_text}"
+    headline = tier or sub
+    if tier:
+        sub_label = sub
     rank_badge = ""
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
@@ -56,7 +77,7 @@ def badge_svg(username, score=None, rank=None, verified=False, unranked=False):
   <rect width="220" height="64" rx="10" fill="url(#bg)" filter="url(#shadow)"/>
   <!-- Left: brand + username -->
   <text x="14" y="18" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#ffffff" opacity="0.75" letter-spacing="1">REALGITRANK</text>
-  <text x="14" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">{esc(sub)}</text>
+  <text x="14" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">{esc(headline)}</text>
   <text x="14" y="56" font-family="Segoe UI,Arial,sans-serif" font-size="9" fill="#ffffff" opacity="0.7">{esc(sub_label)}</text>
   <!-- Right: score -->
   <rect x="150" y="8" width="58" height="48" rx="6" fill="#ffffff" opacity="0.12"/>

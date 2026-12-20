@@ -15,8 +15,8 @@ const ORIGIN = "https://realgitrank.bharatdn.com";
 const BUCKETS = "abcdefghijklmnopqrstuvwxyz0123456789";
 
 const MEMO_LIMIT = 6;
-const MEMO_TTL_MS = 6 * 60 * 60 * 1000;
-const BUCKET_CACHE_TTL = 60 * 60;
+const MEMO_TTL_MS = 5 * 60 * 1000;
+const BUCKET_CACHE_TTL = 5 * 60;
 const RESPONSE_CACHE_TTL = 60 * 60;
 
 const memo = new Map();
@@ -123,41 +123,55 @@ function fit(name, max = 17) {
  * Three honest states. A listed account has no rank claim of its own (no public
  * push or merged PR in the window), so it must not be shown as "score 0".
  */
-function badgeSvg(user) {
-  const state = !user ? "unknown" : user.listed ? "listed" : "ranked";
-  const palette = {
-    ranked: { from: "#1e3a8a", to: "#1e40af", accent: "#60a5fa" },
-    listed: { from: "#334155", to: "#475569", accent: "#94a3b8" },
-    unknown: { from: "#0f172a", to: "#1f2937", accent: "#64748b" },
-  }[state];
+let policyMemo = null;
+async function loadPolicy() {
+  if (policyMemo && Date.now() - policyMemo.at < 300000) return policyMemo.policy;
+  try {
+    const res = await fetch(ORIGIN + "/data/status.json", { cf: { cacheEverything: true, cacheTtl: 300 } });
+    if (!res.ok) return null;
+    const status = await res.json();
+    const policy = status.activity_tiers && { ...status.activity_tiers, snapshot_at: status.last_run_utc || null };
+    if (!policy || policy.version !== "activity-tiers-v1") return null;
+    policyMemo = { at: Date.now(), policy };
+    return policy;
+  } catch (_) { return null; }
+}
 
-  const score = state === "ranked" && Number.isFinite(user.score) ? String(Math.round(user.score)) : "—";
-  // The unit line already says LISTED; repeating it as the value made the badge
-  // look broken ("LISTED / LISTED").
-  const value = state === "ranked" ? score : "—";
-  const rankText = user && user.rank ? `#${user.rank}` : "ranked";
-  const caption =
-    state === "ranked" ? `12-mo activity · ${rankText}` : state === "listed" ? "no public work in window" : "open realgitrank to verify";
-  const unit = state === "ranked" ? "ACTIVITY" : state === "listed" ? "LISTED" : "NOT FOUND";
-  const handle = state === "unknown" ? "@your-username" : `@${fit(user.login)}`;
-  const valueSize = 22;
+function tierName(score, policy) {
+  if (!Number.isSafeInteger(score) || score < 0 || !policy ||
+      policy.version !== "activity-tiers-v1" || !Array.isArray(policy.minimums)) return null;
+  if (score === 0) return "No recorded activity";
+  if (Number.isSafeInteger(policy.diamond_cutoff) && score >= policy.diamond_cutoff) return "Diamond";
+  const levels = policy.minimums.filter(t => typeof t.name === "string" &&
+    Number.isSafeInteger(t.score) && t.score > 0).sort((a, b) => b.score - a.score);
+  return levels.find(t => score >= t.score)?.name || null;
+}
 
+function badgeSvg(user, policy, stateOverride = null) {
+  const state = stateOverride || (!user ? "unknown" : user.listed ? "listed" : "ranked");
+  const score = state === "ranked" && Number.isFinite(user.score) ? String(Math.round(user.score)) : "-";
+  const tier = state === "ranked" ? tierName(user.score, policy) : null;
+  const colors = {
+    Bronze: ["#78350f", "#92400e"], Silver: ["#334155", "#475569"],
+    Gold: ["#854d0e", "#a16207"], Platinum: ["#4338ca", "#4f46e5"],
+    Diamond: ["#075985", "#0369a1"]
+  };
+  const [from, to] = colors[tier] || ["#1e293b", "#334155"];
+  const handle = user ? "@" + fit(user.login, 16) : "@your-username";
+  const caption = tier || (state === "inactive" ? "No recorded activity" :
+    state === "ranked" ? "12-mo activity" : state === "listed" ? "Listed" : "Open RealGitRank to check");
+  const headline = tier || (state === "inactive" ? "No activity" : handle);
+  const footnote = tier ? handle : caption;
+  const unit = state === "ranked" ? "ACTIVITY" : state === "inactive" ? "NO EVENTS" : "NOT FOUND";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-label="RealGitRank badge">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${palette.from}"/>
-      <stop offset="100%" stop-color="${palette.to}"/>
-    </linearGradient>
-    <filter id="shadow"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity="0.3"/></filter>
-  </defs>
-  <rect width="220" height="64" rx="10" fill="url(#bg)" filter="url(#shadow)"/>
-  <text x="14" y="18" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#ffffff" opacity="0.75" letter-spacing="1">REALGITRANK</text>
-  <text x="14" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">${esc(handle)}</text>
-  <text x="14" y="56" font-family="Segoe UI,Arial,sans-serif" font-size="9" fill="#ffffff" opacity="0.7">${esc(caption)}</text>
-  <rect x="150" y="8" width="58" height="48" rx="6" fill="#ffffff" opacity="0.12"/>
-  <text x="179" y="34" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="${valueSize}" font-weight="900" fill="#ffffff">${esc(value)}</text>
-  <text x="179" y="48" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="8" font-weight="600" fill="#ffffff" opacity="0.8">${esc(unit)}</text>
-  <circle cx="204" cy="14" r="4" fill="${palette.accent}"/>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${from}"/><stop offset="100%" stop-color="${to}"/></linearGradient></defs>
+  <rect width="220" height="64" rx="10" fill="url(#bg)"/>
+  <text x="14" y="18" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#fff" opacity=".75" letter-spacing="1">REALGITRANK</text>
+  <text x="14" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#fff">${esc(headline)}</text>
+  <text x="14" y="56" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#fff" opacity=".85">${esc(footnote)}</text>
+  <rect x="150" y="8" width="58" height="48" rx="6" fill="#fff" opacity=".12"/>
+  <text x="179" y="34" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="900" fill="#fff">${esc(score)}</text>
+  <text x="179" y="48" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="8" fill="#fff">${unit}</text>
 </svg>`;
 }
 
@@ -203,6 +217,42 @@ export default {
   },
 };
 
+async function snapshotUser(raw) {
+  const key = bucketKey(raw);
+  let index = await loadBucket(key);
+  if (!index) {
+    try {
+      const res = await fetch(ORIGIN + "/data/search/index.json");
+      const manifest = res.ok ? await res.json() : null;
+      if (Array.isArray(manifest?.buckets) && !manifest.buckets.includes(key)) index = new Map();
+    } catch (_) { /* Snapshot unavailable. */ }
+  }
+  return { available: Boolean(index), user: index?.get(raw.toLowerCase()) || null };
+}
+
+function jsonResponse(data, status = 200) {
+  return Response.json(data, { status, headers: {
+    "access-control-allow-origin": "*",
+    "cache-control": status === 200 ? "public, max-age=60, s-maxage=300" : "no-store",
+    "x-content-type-options": "nosniff"
+  } });
+}
+
+async function tierResponse(raw) {
+  if (!/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$/.test(raw) || raw.includes("--"))
+    return jsonResponse({ error: "invalid_username" }, 400);
+  const [snapshot, policy] = await Promise.all([snapshotUser(raw), loadPolicy()]);
+  if (!snapshot.available || !policy) return jsonResponse({ error: "snapshot_unavailable" }, 503);
+  if (!snapshot.user || snapshot.user.listed || !(snapshot.user.score > 0))
+    return jsonResponse({ error: "not_recorded" }, 404);
+  const user = snapshot.user;
+  const tier = tierName(user.score, policy);
+  if (!tier) return jsonResponse({ error: "policy_unavailable" }, 503);
+  return jsonResponse({ username: user.login, tier, score: user.score, rank: user.rank,
+    snapshot_at: policy.snapshot_at, diamond_cutoff: policy.diamond_cutoff,
+    population: policy.population, version: policy.version });
+}
+
 async function handle(request) {
     const url = new URL(request.url);
     if (request.method !== "GET" && request.method !== "HEAD") {
@@ -211,6 +261,11 @@ async function handle(request) {
 
     const path = url.pathname.replace(/\/+$/, "");
     if (path === "" || path === "/") return landing();
+    const tierMatch = path.match(/^\/api\/tier\/([^/]+)$/);
+    if (tierMatch) {
+      try { return await tierResponse(decodeURIComponent(tierMatch[1])); }
+      catch (_) { return jsonResponse({ error: "invalid_request" }, 400); }
+    }
 
     // Deployment diagnostic: which step of a badge request works on this runtime.
     if (path === "/__diag") {
@@ -238,10 +293,29 @@ async function handle(request) {
     if (!raw || !/^[A-Za-z0-9-]{1,39}$/.test(raw)) {
       return new Response("Badge not found", { status: 400 });
     }
-    const index = await loadBucket(bucketKey(raw));
-    const user = index ? index.get(raw.toLowerCase()) : null;
+    const snapshot = await snapshotUser(raw);
+    const index = snapshot.available;
+    const user = snapshot.user;
     // No Cache API here: this runtime does not permit caches.default. The SVG is
     // cacheable at the edge through its own cache-control header, and the bucket
     // JSON is memoised in the isolate (plus edge-cached by its cf options).
-    return svgResponse(badgeSvg(user));
+    if (user) return svgResponse(badgeSvg(user, await loadPolicy()));
+    if (!index) return new Response("Badge data unavailable", { status: 503, headers: { "cache-control": "no-store" } });
+    if (/-bot$|^bot-|-ci$|^dependabot|^renovate|^github-actions|^mergify|^snyk-bot|^greenkeeper|-automation$|-mirror$|^copilot$/i.test(raw)) return svgResponse(badgeSvg(null, null));
+    try {
+      const res = await fetch("https://api.github.com/users/" + encodeURIComponent(raw), {
+        headers: { "Accept": "application/vnd.github+json", "User-Agent": "RealGitRank-Badges" }
+      });
+      if (res.status === 404) return svgResponse(badgeSvg(null, null));
+      if (!res.ok) throw new Error("GitHub unavailable");
+      const account = await res.json();
+      if (typeof account.login !== "string" || !/^[A-Za-z0-9-]{1,39}$/.test(account.login)) throw new Error("Invalid GitHub response");
+      if (account.login.toLowerCase() !== raw.toLowerCase()) {
+        return Response.redirect(new URL("/badges/" + account.login + ".svg", url).toString(), 302);
+      }
+      if (account.type !== "User") return svgResponse(badgeSvg(null, null));
+      return svgResponse(badgeSvg({ login: account.login, score: 0 }, await loadPolicy(), "inactive"));
+    } catch (_) {
+      return new Response("Badge data unavailable", { status: 503, headers: { "cache-control": "no-store" } });
+    }
 }

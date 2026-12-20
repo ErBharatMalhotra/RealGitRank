@@ -27,6 +27,7 @@ from profiles import PROFILE_LIMIT, prune_profiles_for_leaderboard
 from quality_gates import users_total_shrink
 from rolling import WINDOW_DAYS, prune_window, window_source_stats
 from scoring_engine import COMPONENTS, count_excluded, rank_users
+from activity_tiers import snapshot_tiers
 
 SCORE_VERSION = "v3-activity"
 # Detailed rows committed to git. Everyone else is still ranked and published
@@ -272,6 +273,9 @@ def main():
     }
     coverage = write_coverage(lb, coverage_meta, load_json("data/validation.json", None))
 
+    status["activity_tiers"] = snapshot_tiers("data/activity.parquet")
+    if status["activity_tiers"]["population"] != total_users:
+        raise RuntimeError("Tier population differs from ranked snapshot")
     with open("data/status.json", "w", encoding="utf-8") as f:
         json.dump({
             "last_run_utc": generated_at,

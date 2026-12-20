@@ -1,60 +1,111 @@
-# 🚀 RealGitRank (`realgitrank.bharatdn.com`)
-> A 30-day engineering-impact ranking for GitHub, built from real public events.
+# RealGitRank (`realgitrank.bharatdn.com`)
 
-**Methodology status (v2):** scores use a rolling 30-day window; each pillar is
-percentile-ranked only where it was observed, and missing pillars are excluded from
-the weighted score. Pillar coverage, bot-evidence coverage and weekly GitHub spot
-checks are published at `/methodology/` and in `data/coverage.json`. There is no
-mock-data fallback: if the real ingest fails, the run fails.
+> A free GitHub developer activity leaderboard built from real public events.
 
-[![RealGitRank](https://img.shields.io/badge/RealGitRank-Engineering%20Impact%20Index-blue?style=flat-square)](#)
-[![Bot-Immune](https://img.shields.io/badge/Bot%20Immunity-Entropy%20Filtered-emerald?style=flat-square)](#)
-[![Hosted on](https://img.shields.io/badge/Host-GitHub%20Pages%20(free)-black?style=flat-square)](#)
+**Methodology: score v3 (`v3-activity`).** A rank is one absolute count over a
+rolling 12-month window:
 
----
-
-## ⚡ Quick Start & Development
-
-### 1. Requirements
-- Python 3.12+ (Data Ingestion & Scoring Engine)
-- Node.js 20+ (Astro Frontend, static build)
-- Google Cloud Service Account (BigQuery Free Tier) — optional, fallback exists
-
-### 2. Directory Structure
-```
-D:\rank\
-├── SPEC.md              # Master Product Specification
-├── DATA_PIPELINE.md     # BigQuery & DuckDB Ingestion Blueprint
-├── RUNBOOK.md           # Ops runbook (free-for-decades)
-├── README.md            # Project Overview & Setup
-├── .env.example         # Env vars template
-├── requirements.txt     # Python deps (pinned)
-├── config/              # Pipeline & scoring weight YAML configs
-├── data/                # Static snapshots (Parquet/JSON/SQLite) — committed to git
-├── scripts/             # BigQuery queries & cron scripts
-├── src/                 # Python analytics & ranking algorithms
-└── web/                 # Astro static frontend (GitHub Pages)
+```text
+rank_score = total_pushes + merged_prs + closed_issues
+           + pr_reviews + issue_comments + releases
 ```
 
-### 3. Local dev
+The window contains 12 complete monthly shards plus the current partial month
+(13 shards). The score uses no percentiles, pillar weights, bot
+penalties or 0–1000 scale. Ties break by merged PRs descending, then login
+ascending. Accounts with no observed public activity are absent from the ranked board and can be looked up by username.
+
+Automation is excluded by a public login-name rule, not a hidden score
+adjustment. The published score, source coverage, automation-exclusion count
+and validation status are available at `/methodology/`, `/status/`,
+`data/coverage.json` and `data/status.json`. Empty validation reports are shown
+as **not yet validated**; the site never presents unchecked events as verified.
+
+There is no mock-data fallback: if real ingest fails, the run fails instead of
+publishing invented numbers.
+
+## Activity tiers
+
+Profiles and badges show Bronze (1–9), Silver (10–49), Gold (50–199) and
+Platinum (200+) from the activity score. Diamond requires at least 200 events
+and the daily top 1% cutoff among tracked positive-score accounts. All ties
+at the cutoff qualify. Tiers describe public activity and do not measure skill.
+The snapshot publishes the policy in `data/status.json` under `activity_tiers`.
+
+## Architecture
+
+```text
+gharchive.org hourly JSON.gz
+  -> daily rolling shards (30-day seed/detail store)
+  -> monthly activity shards (the 12-month score source)
+  -> numpy columnar merge + DuckDB streaming rank
+  -> detailed leaderboard + compact long tail
+  -> public chunks, gzip search/detail shards, static JSON API
+  -> Astro static build on GitHub Pages
+```
+
+BigQuery is an **optional add-on**, not a fallback chain. It supplies CI-push
+attribution and complete-month backfills when `GCP_PROJECT_ID` and `GCP_SA_KEY`
+are configured. Missing credentials skip those steps. GraphQL enrichment is
+also optional and supplies context such as country, language, avatar, bio,
+followers and GitHub's own contribution count; none of it is scored.
+
+## Requirements
+
+- Python 3.12+ for ingestion, scoring and publishing
+- Node.js 20+ for the Astro frontend and type checks
+- Optional Google Cloud service account for BigQuery
+- Optional GitHub token for GraphQL enrichment and merge validation
+
+## Repository layout
+
+```text
+RealGitRank/
+├── SPEC.md               # Shipped product and scoring contract
+├── DATA_PIPELINE.md      # Actual data flow and operating limits
+├── RUNBOOK.md            # Deploy, recovery and maintenance procedures
+├── .env.example          # Documented environment variables (no secrets)
+├── requirements.txt      # Pinned Python dependencies, including pytest
+├── config/pipeline.yaml  # Quality-gate thresholds and descriptive settings
+├── data/                 # JSON, gzip JSON and Parquet snapshots (no SQLite)
+├── scripts/bigquery/     # SQL used by the optional BigQuery add-on
+├── src/pipeline/         # Ingest, activity store, ranking and publishing
+├── tests/                # pytest suite run locally and in CI
+└── web/                  # Astro static frontend (GitHub Pages)
+```
+
+## Local development and verification
+
 ```bash
 pip install -r requirements.txt
-cd web && npm install && npm run dev
+python -m pytest tests/ -q
+python -m src.pipeline.quality_gates
+python -m src.pipeline.verify_public
+cd web
+npm ci
+npm test
+npm run build
 ```
 
----
+For an offline pipeline rebuild using existing rolling/monthly shards, set
+`RGR_OFFLINE=1`. Never commit local regenerated `data/` snapshots; the daily
+workflow owns those commits.
 
-## 🎯 Key Milestones
-1. **Ingest Engine:** BigQuery public dataset ingestion + Parquet output + fallback chain.
-2. **Analysis:** Entropy & Circadian rhythm bot-detection heuristics in DuckDB (vectorized).
-3. **Web UI:** Country & language leaderboard tables with instant search (static, GitHub Pages). Country/language filters only cover enriched profiles; current coverage is shown on the country page.
-4. **Badges:** Static SVG endpoint for developer README profiles (`/badges/[username].svg`). The badge marks "bot-checked" only when bot evidence was actually observed.
-5. **Deployment:** Production release to `realgitrank.bharatdn.com` (GitHub Pages, free forever).
+## Shipped features
 
----
+- Global absolute-activity leaderboard with username search
+- Country and language facets for enriched accounts, with published coverage
+- Static per-user JSON, public chunk pages and gzip search/detail shards
+- Daily history, rank/score movement and profile sparklines
+- Static SVG score/rank badges (no “verified human” or bot-classification seal)
+- Optional independent re-checking of counted merged PRs against GitHub
+- Automated tests, data-quality gates and public-payload consistency checks
 
-## 🆓 Free-for-Decades
-- Hosting: GitHub Pages (free, unlimited bandwidth, custom domain, free HTTPS)
-- Compute: GitHub Actions (public repo = unlimited minutes)
-- Data store: git repo itself (versioned, free CDN)
-- No Cloudflare, no paid infra, no paid monitoring. See RUNBOOK.md.
+## Operating cost
+
+- Hosting: GitHub Pages with a custom domain and HTTPS
+- Compute: GitHub Actions on a public repository
+- Data store: the git repository, plus a CI artifact for the gitignored long tail
+- No paid database, paid monitoring or required BigQuery spend
+
+The custom domain renewal is the only recurring paid item. See `RUNBOOK.md`.

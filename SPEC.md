@@ -1,100 +1,114 @@
-# 🌍 RealGitRank (`realgitrank.bharatdn.com`)
-**The World's Best Developer Reputation & Engineering Impact Engine**
-*Anti-Bot GitHub Leaderboard & Engineering Impact Index*
+# RealGitRank product specification
 
----
+**Live site:** `https://realgitrank.bharatdn.com`
+**Score version:** `v3-activity`
 
-## 🚀 Product Vision
-`realgitrank.bharatdn.com` is designed to supersede traditional contribution counters (like `committers.top`) by introducing **bot immunity**, **merged PR validation**, and **code quality scoring**.
+RealGitRank is an independent, unofficial ranking of public GitHub activity.
+It is not a measure of skill, worth, code quality or identity, and it is not
+affiliated with GitHub.
 
-> **"Commit count measures typing speed. RealGitRank measures engineering impact."**
+## Scoring contract
 
----
-
-## 🏗️ Technical Architecture
+```text
+rank_score = total_pushes + merged_prs + closed_issues
+           + pr_reviews + issue_comments + releases
 ```
-┌─────────────────────────────────────────┐
-│   GH Archive (Google BigQuery)          │  ← Free 1 TB/mo query tier (primary)
-│   Push, PR, Issue, Watch Events         │
-└────────────────────┬────────────────────┘
-                     │  Daily partition (2-4 GB) + fallback: gharchive.org .json.gz
-                     ▼
-┌─────────────────────────────────────────┐
-│   GitHub Actions (public repo)          │  ← Free compute, unlimited minutes
-│   DuckDB scoring + bot filter + gates   │
-└────────────────────┬────────────────────┘
-                     │  Commit snapshots (git = data store + CDN)
-                     ▼
-┌─────────────────────────────────────────┐
-│   GitHub Pages (static)                 │  ← Free, unlimited bandwidth, custom domain
-│   Leaderboards + profiles + badges      │
-└─────────────────────────────────────────┘
-```
-Hosting is **100% static on GitHub Pages** (free forever). No Cloudflare, no paid infra. Data lives in git (versioned, free backup, trivial rollback).
 
----
+| Component | Public event counted |
+|---|---|
+| `total_pushes` | `PushEvent`; one push is one event, not a commit count |
+| `merged_prs` | A pull-request merge reported by the event stream |
+| `closed_issues` | An issue closed by the account |
+| `pr_reviews` | A pull-request review submitted |
+| `issue_comments` | An issue or pull-request comment |
+| `releases` | A release published |
 
-## 📊 The Rank Scoring Formula (0–1000 Index)
+The score is an absolute integer event count. There are **no weighted pillars,
+percentile normalisation, quality proxies, star/fork multipliers, bot penalties,
+human-verification thresholds or 0–1000 cap**.
 
-$$\text{Rank Score} = \Big[ (S_{\text{PR}} \times 0.35) + (S_{\text{Quality}} \times 0.25) + (S_{\text{Impact}} \times 0.25) + (S_{\text{Consistency}} \times 0.15) \Big] \times (1 - \text{BotPenalty})$$
+Rank sorts by score descending, merged PRs descending, then login ascending.
+Accounts with zero observed activity are absent from the ranked board. Username lookup may show a verified account with no recorded activity and no numeric rank.
 
-| Pillar | Metric Tracked | Weight | Why It Can't Be Gamed |
-|---|---|---|---|
-| **$S_{\text{PR}}$ (Delivery)** | `PullRequestEvent` (merged = true) in internal and external repositories. | **35%** | Opening fake PRs doesn't work; only **merged code** counts. External PRs merged by *others* have higher multipliers. Self-merged PRs in owned repos are discounted. |
-| **$S_{\text{Quality}}$ (Code Health)** | Test presence (`tests/`, `spec/`), multi-file commits, languages used, CI config presence. | **25%** | Empty markdown updates and 1-line churn get zero weight. Proxied by `active_repos_touched` is NOT allowed — must measure test ratio, diff size, language diversity. |
-| **$S_{\text{Impact}}$ (Adoption)** | Organic `WatchEvent` (stars), `ForkEvent`, and downstream package dependents. | **25%** | Stars/forks only count events inside the window; dependents are not measured yet and are excluded. |
-| **$S_{\text{Consistency}}$ (Cadence)** | Active shipping weeks per year, std-dev of push hours (human circadian cycle). | **15%** | 24/7 round-the-clock bots get flagged; healthy human workflows score highest. |
+### Window
 
-All four pillars are computed in DuckDB (vectorized SQL), not pandas row-wise.
+The score covers the newest 12 complete monthly activity shards plus the
+current partial month: at most 13 shards. Monthly shards are idempotent.
+Daily appends skip dates already recorded, and a BigQuery-backfilled complete
+month is not mixed with daily appends.
 
-**Implementation status (v2):** scoring runs over a rolling 30-day window. Each
-pillar is percentile-ranked inside the cohort where it is observed and mapped to
-0–100; the composite renormalises weights over observed pillars and scales to
-0–1000. Language diversity and downstream dependents are not present in the
-events feed, so they are excluded rather than proxied. Live coverage and weekly
-GitHub validation are published on `/methodology/`.
+### Automation
 
----
+Accounts matching a public login rule are excluded at ingest/ranking. The rule
+covers common `[bot]`, `-bot`, CI, mirror and well-known automation accounts.
+There is no per-account bot score or private score adjustment. The number of
+excluded accounts is published in `data/status.json`.
 
-## 🛡️ The Bot & Farm Neutralization Engine
+Legacy per-account classification fields (`is_bot_classified`,
+`is_human_verified`, `bot_penalty`, `bot_evidence`) are never published.
 
-Every account is evaluated against a **Bot Heuristic Score ($H$)**:
-1. **Message Entropy Check:** Less than 10% unique commit messages (`"Auto commit #123"`, `"update"`, etc.) → **+0.50 Penalty**.
-2. **Circadian Rhythm Check:** Pushing uniformly across 24 hours without sleeping pattern → **+0.30 Penalty**.
-3. **Payload Delta Check:** Single-line repeated churn on 1 file (`avg_files_changed < 1.05`) → **+0.40 Penalty**.
+## Activity tiers
 
-Thresholds:
-- $\text{BotPenalty} < 0.05$ → **Verified Human Engineer** badge.
-- $\text{BotPenalty} \ge 0.70$ → placed in **Autonomous AI & Bots Leaderboard**, keeping the **Human Engineer Leaderboard** pristine.
+Bronze starts at 1 event, Silver at 10, Gold at 50 and Platinum at 200.
+Diamond requires at least 200 events and the daily top 1% score cutoff among
+tracked positive-score accounts. Include all accounts tied at that cutoff.
+The tier policy and population are published in `data/status.json` as
+`activity_tiers`. Tiers describe recorded activity and can change as the
+rolling window moves. They do not change the v3 score or measure skill.
 
-Future (P2): ML-based classifier on account age, follower graph, PR review interactions, commit timezones, code review quality. Heuristic fallback retained.
+## Source and attribution limits
 
----
+GH Archive is a partial mirror of public GitHub events. Activity absent from
+the feed cannot be counted. GitHub has trimmed `PushEvent` payloads, so the
+pipeline does not estimate commit counts or commit-message quality.
 
-## 🌟 Killer Features
+Optional BigQuery adds CI-push attribution for user-owned repositories and
+complete-month activity backfills. CI-attributed pushes remain separate from
+the six scored components.
 
-1. **"Verified Human Engineer" Badge:** Cryptographic & behavioral seal for developers with $<0.05$ bot penalty.
-2. **Multi-Dimensional Leaderboards:** Filter by Country, Tech Stack (Rust, TypeScript, Python, AI/ML), and Role.
-3. **Dynamic Live SVG README Badges (GitHub Pages):** `/badges/[username].svg` — pre-generated static SVGs, regenerated nightly, served from GitHub Pages (no serverless).
-4. **"Developer Wrapped":** Monthly/annual shareable engineering report card.
-5. **CLI Tool (`npx realgitrank --user <username>`):** Terminal-based rank checker.
+Optional GraphQL enrichment provides country, primary language, avatar, bio,
+company, repository/follower context and GitHub's own `contributions_1y`.
+These fields are context only and never affect rank. Missing enrichment is
+shown as unknown rather than zero.
 
----
+## Validation
 
-## 🛠️ Implementation Roadmap
+`src/pipeline/validate.py` can re-query a deterministic sample of recorded
+merge references against the GitHub Pull Request API. A confirmed event must
+exist, be merged within the relevant window, and have `merged_by.login` match
+the credited account. Unresolvable events are excluded from the match rate.
 
-- **Phase 1:** BigQuery Pipeline & Data Extraction + spec reconcile + SQL fix + Actions workflow + static site skeleton + runbook. ✅ (this PR)
-- **Phase 2:** DuckDB Scoring & Bot Detection Engine (vectorized).
-- **Phase 3:** Frontend & Leaderboard Interface (Astro static, GitHub Pages).
-- **Phase 4:** Badges Engine, SEO & Launch (edge SVG → static SVG, global sitemaps).
+Validation is optional and rate-limit aware. Until a report contains checked
+events, every public surface states **not yet validated**.
 
----
+## Public product surfaces
 
-## 🆓 Free-for-Decades Constraints
-- Infra cost must remain **$0**. Hosting = GitHub Pages, compute = GitHub Actions (public repo = unlimited minutes), data store = git repo.
-- No Cloudflare, no paid monitoring, no paid DBs.
-- Every component must degrade gracefully (fallback data source, stale-data banner, auto-issue on failure).
+- Global leaderboard and username search
+- Country/language facets for accounts with enrichment
+- Activity-component leaderboards using the same six counters
+- Static profile pages for the global top 1,000 and lookup for other accounts
+- Static SVG badges showing score and rank only
+- `/api/leaderboard.json` and `/api/user/<username>.json`
+- `/data/chunks`, `/data/search`, coverage, status and validation JSON
+- `llms.txt` for machine consumers
+- Methodology, status, movers and sitemap pages
 
----
+## Delivery and operational requirements
 
-*Created for deployment at `realgitrank.bharatdn.com`.*
+- Static Astro build deployed to GitHub Pages
+- Daily GitHub Actions ingest/score job and a fast site-rebuild path
+- pytest must pass before the pipeline or site deployment
+- Quality gates reject implausible row counts, null usernames, invalid scores,
+  distribution shifts and collapsed boards
+- `verify_public` must pass before deployment
+- A failed ingest fails the run; there is no mock-data or automatic fallback
+  chain to a different source
+- The last committed/deployed snapshot is not deliberately replaced by a failed
+  run, and a failed workflow opens a `pipeline-failure` issue
+
+## Constraints
+
+Infrastructure remains free apart from the domain name: GitHub Pages, GitHub
+Actions and git-hosted snapshots. BigQuery and GraphQL are optional. Secrets
+stay in GitHub Secrets/local `.env`; `.env`, service-account keys and private
+classification sidecars are never committed.

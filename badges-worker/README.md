@@ -1,47 +1,37 @@
 # RealGitRank badge Worker
 
-Per-user README badge for **every listed developer**, not just the global top
-1,000 that the static site can pre-build.
+The Worker renders README badges from the published search shards and
+`data/status.json`. It requires no database.
 
+```text
+GET /badges/<username>.svg
+GET /api/tier/<username>
+GET /
 ```
-GET /badges/<username>.svg   -> SVG badge
-GET /                        -> short usage page
-```
 
-## Why a Worker
+Ranked accounts show their activity tier and score. The daily
+`activity_tiers` policy supplies the Diamond cutoff. Accounts absent from
+the snapshot are checked against the GitHub public user API. A valid user
+with no recorded activity receives a neutral badge. Failed lookups return
+503 so an outage cannot be mistaken for zero activity.
 
-`realgitrank.bharatdn.com` is GitHub Pages: static files only, so
-`src/pipeline/badges.py` ships SVGs for the top 1,000 and everyone else 404s into
-`/badges/default.svg`, which says "Not Ranked · Join to get scored" even for a
-ranked account. Generating 1.1M files is not viable; rendering the badge on
-request costs ~nothing.
+The tier API returns the published username, tier, score, rank, snapshot date,
+Diamond cutoff, population and policy version for ranked accounts. It returns
+404 for accounts without a recorded tier and 503 when the snapshot or policy
+is unavailable. Consumers should hide the tier on either response.
 
-## Data source
-
-No new database. The Worker reads the published search buckets
-`https://realgitrank.bharatdn.com/data/search/<first-char>.json`
-(`[username, rank, score]`, one bucket per starting character) and keeps the
-parsed bucket in isolate memory (3 buckets, 6h) plus the Cloudflare response
-cache (1h). A cold request costs one bucket download; every later request for the
-same bucket is served from memory or cache.
-
-The search buckets themselves are a pipeline artifact, so a Worker restart is
-always consistent with the latest snapshot — there is nothing to re-sync.
-
-## States (nothing is judged)
-
-| State | When | Badge shows |
-| --- | --- | --- |
-| ranked | `score > 0` | score, `impact index · #rank` |
-| listed | row present, `score = 0` (no public push or merged PR in the window) | `LISTED`, no rank claim |
-| not found | username absent from the snapshot | `—`, `NOT FOUND` |
+The Worker caches search buckets and tier policy in memory for five minutes.
+Badge responses also have an HTTP cache lifetime. Changes can take time to
+appear after a snapshot is deployed.
 
 ## Local checks
 
 ```bash
-node badges-worker/test.mjs        # stubs fetch/cache, no deps, no network
+node badges-worker/test.mjs
 ```
 
-## Deploy
+## Deployment
 
-`badges-worker/sites.json` is the deployment manifest (static-assets free Worker).
+Deploy `src/index.js` using the manifest in `sites.json`. Publish a site
+snapshot containing `activity_tiers` before deploying the Worker to show
+tiers on badges. The Worker supports older snapshots without tier labels.

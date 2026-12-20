@@ -168,6 +168,7 @@ jobs:
           python -m src.pipeline.verify_public
           cd web
           npm ci
+          npm test
           npm run build
           cd ..
 
@@ -314,6 +315,7 @@ jobs:
           python -m src.pipeline.verify_public
           cd web
           npm ci
+          npm test
           npm run build
           cd ..
 

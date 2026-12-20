@@ -24,6 +24,8 @@
       .tier { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; padding: 2px 10px; border-radius: 999px; border: 1px solid currentColor; vertical-align: middle; }
       .t-elite { color: #f0abfc; } .t-diamond { color: #60a5fa; } .t-platinum { color: #a78bfa; }
       .t-gold { color: #fbbf24; } .t-silver { color: #cbd5e1; } .t-bronze { color: #d97706; }
+      .tier-name { display: inline-block; padding: 6px 14px; border: 1px solid var(--accent-2); border-radius: 999px; font-weight: 800; color: var(--accent-2); }
+      progress { width: 100%; height: 12px; accent-color: var(--accent-2); }
       .spark { display: block; width: 100%; height: 64px; margin: 8px 0 4px; }
       .sparkmeta { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 11px; }
       .delta-up { color: #34d399; } .delta-down { color: #f87171; }
@@ -65,7 +67,12 @@
   <body>
     <a href="/">← Leaderboard</a>
     <div id="content"><p class="muted">Loading profile...</p></div>
-    <script is:inline>
+    <script is:inline type="module">
+      import { activityTier } from "/activity-tiers.js";
+      import { downloadAchievement, shareAchievement, renderAchievementPreview } from "/achievement-card.js";
+      let currentAchievement = null;
+      let tierPolicy = null;
+      let snapshotDate = "";
       const params = new URLSearchParams(location.search);
       const u = params.get('u');
       const hintRank = parseInt(params.get('r') || '', 10);
@@ -276,8 +283,8 @@
         const markdown = `[![RealGitRank](${badgeUrl})](${profileUrl})`;
         const html = `<a href="${profileUrl}"><img src="${badgeUrl}" alt="RealGitRank badge" width="220" height="64"></a>`;
         const share = rank
-          ? `I'm ranked #${Number(rank).toLocaleString()} of 21,880,707 developers by public GitHub activity on RealGitRank`
-          : `I'm on RealGitRank, the leaderboard of 21,880,707 developers ranked by public GitHub activity`;
+          ? `I'm ranked #${Number(rank).toLocaleString()} by public GitHub activity on RealGitRank`
+          : `I'm on RealGitRank by public GitHub activity`;
         return `<div class="card"><h3>README badge &amp; share</h3>
           <pre>${esc(markdown)}</pre>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
@@ -303,6 +310,96 @@
         }
         setTimeout(() => { button.textContent = original; }, 1600);
       });
+
+      function tierBlock(score, username = u) {
+        const tier = activityTier(score, tierPolicy);
+        if (!tier) return '<p class="muted">Activity tier unavailable for this snapshot.</p>';
+        currentAchievement = score > 0 ? { username, tier: tier.name, score, snapshotDate } : null;
+        if (currentAchievement && typeof requestAnimationFrame === 'function') {
+          const achievement = currentAchievement;
+          requestAnimationFrame(() => {
+            const preview = document.getElementById('achievement-preview');
+            if (preview && currentAchievement === achievement) renderAchievementPreview(preview, achievement);
+          });
+        }
+        const actions = currentAchievement ? '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">' +
+          '<button class="copybtn" data-achievement="download">Download PNG</button>' +
+          '<button class="copybtn" data-achievement="share">Share achievement</button>' +
+          '<a class="copybtn" href="https://githolo.bharatdn.com/' + encodeURIComponent(username) + '">Open GitHolo card</a></div>' +
+          '<p class="muted" id="achievement-feedback" role="status"></p>' : '';
+        const next = tier.next;
+        const progress = next ? '<p class="muted">' + esc(score.toLocaleString()) + ' / ' +
+          esc(next.score.toLocaleString()) + ' events to ' + esc(next.name) + '</p>' +
+          '<progress aria-label="Progress to next tier" max="' + next.score + '" value="' + score + '"></progress>' : '';
+        return '<div class="card"><h3>Activity tier</h3><div class="tier-name">' + esc(tier.name) +
+          '</div>' + progress + (currentAchievement ? '<div id="achievement-preview" style="margin-top:14px"></div>' : '') +
+          actions + '<p class="muted">Public activity over the snapshot window' +
+          (snapshotDate ? ' · ' + esc(snapshotDate) : '') +
+          '. Diamond covers the top ~1% of tracked active accounts, including cutoff ties.</p></div>';
+      }
+
+      document.addEventListener('click', async event => {
+        const button = event.target.closest('[data-achievement]');
+        if (!button || !currentAchievement) return;
+        const feedback = document.getElementById('achievement-feedback');
+        button.disabled = true;
+        try {
+          if (button.dataset.achievement === 'download') {
+            await downloadAchievement(currentAchievement);
+            if (feedback) feedback.textContent = 'PNG downloaded';
+          } else {
+            const result = await shareAchievement(currentAchievement);
+            if (feedback) feedback.textContent = result;
+          }
+        } catch (error) {
+          if (feedback && error.name !== 'AbortError') feedback.textContent = error.message || 'Sharing unavailable';
+        } finally { button.disabled = false; }
+      });
+
+      function showUnavailable() {
+        el.innerHTML = '<h1>Profile unavailable</h1><p>We could not verify this lookup right now. Please try again later.</p>';
+      }
+
+      async function confirmSnapshotAbsence(username) {
+        const manifest = await fetchJSON('/data/search/index.json');
+        if (!manifest || !Array.isArray(manifest.buckets)) return 'unavailable';
+        const key = searchBucket(username);
+        if (!manifest.buckets.includes(key)) return 'absent';
+        try {
+          const response = await fetch('/data/search/' + key + '.json.gz');
+          if (!response.ok || typeof DecompressionStream === 'undefined') return 'unavailable';
+          const rows = await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+          if (!Array.isArray(rows)) return 'unavailable';
+          return rows.some(row => String(row[0]).toLowerCase() === username.toLowerCase()) ? 'present' : 'absent';
+        } catch (_) { return 'unavailable'; }
+      }
+
+      async function showUnlisted(username) {
+        if (!/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/i.test(username) || username.includes('--')) {
+          el.innerHTML = '<h1>User not found</h1>'; return;
+        }
+        if (/(\[bot\]|-bot$|^bot-|-ci$|^dependabot|^renovate|^github-actions|^mergify|^snyk-bot|^greenkeeper|-automation$|-mirror$|^copilot$)/i.test(username)) {
+          el.innerHTML = '<h1>Automation account</h1><p>Automation accounts are excluded.</p>'; return;
+        }
+        const absent = await confirmSnapshotAbsence(username);
+        if (absent !== 'absent') { showUnavailable(); return; }
+        try {
+          const response = await fetch('https://api.github.com/users/' + encodeURIComponent(username));
+          if (response.status === 404) { el.innerHTML = '<h1>User not found</h1>'; return; }
+          if (!response.ok) { showUnavailable(); return; }
+          const user = await response.json();
+          if (typeof user.login !== 'string') { showUnavailable(); return; }
+          if (user.login.toLowerCase() !== username.toLowerCase()) {
+            location.replace('/profile/?u=' + encodeURIComponent(user.login)); return;
+          }
+          if (user.type !== 'User') { el.innerHTML = '<h1>Account excluded</h1><p>Only personal user accounts are eligible.</p>'; return; }
+          el.innerHTML = '<h1>' + esc(user.login) + '</h1>' + tierBlock(0) +
+            '<div class="card"><p>No public activity recorded in this snapshot. Private work and events outside the source coverage may be missing.</p>' +
+            '<p>Activity score: 0</p><a href="https://github.com/' + encodeURIComponent(user.login) + '">GitHub profile</a></div>' +
+            '<img class="badge" src="' + badgeFor(user.login) + '" width="200" height="60" alt="Activity badge" />' +
+            shareBlock(user.login, null);
+        } catch (_) { showUnavailable(); }
+      }
 
       function metricsBlock(d) {
         const facts = `<div class="grid">
@@ -335,6 +432,7 @@
         el.innerHTML = `<h1>${esc(d.username)}</h1>
           ${moveText(d)}
           <img class="badge" src="${badgeFor(d.username)}" width="200" height="60" alt="badge" onerror="this.src='/badges/default.svg'" />
+          ${tierBlock(Number(d.rank_score), d.username || u)}
           ${metricsBlock(d)}
           ${hasComponents ? componentsBlock(d) : tailNote()}
           ${portfolioBlock(d)}
@@ -349,6 +447,7 @@
         el.innerHTML = `<h1>${esc(username)}</h1>
           ${moveText(d)}
           <img class="badge" src="${badgeFor(username)}" width="200" height="60" alt="badge" onerror="this.src='/badges/default.svg'" />
+          ${tierBlock(Number(d.rank_score), d.username || u)}
           ${metricsBlock(d)}
           ${componentsBlock(d)}
           ${portfolioBlock(d)}
@@ -358,6 +457,9 @@
       }
 
       (async () => {
+        const status = await fetchJSON('/data/status.json');
+        tierPolicy = status && status.activity_tiers;
+        snapshotDate = status && status.last_run_utc ? status.last_run_utc.slice(0, 10) : '';
         if (!u) { el.innerHTML = '<p>No username provided. <a href="/">Go home</a></p>'; return; }
         // Fresh per-user profile JSON (top 1,000 only), then the 3-character
         // detail shards (top 250,000), then the chunk pages (older snapshots).
@@ -367,7 +469,7 @@
         if (detail) { renderFromChunk(detail); return; }
         const chunkUser = await findInChunks(u);
         if (chunkUser) { renderFromChunk(chunkUser); return; }
-        notRanked(u);
+        await showUnlisted(u);
       })();
     </script>
   </body>

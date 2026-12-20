@@ -21,6 +21,11 @@ import tempfile
 
 import duckdb
 
+try:
+    from .automation_rules import EXCLUDED_LOGIN_REGEX
+except ImportError:  # direct script/module-on-sys.path execution
+    from automation_rules import EXCLUDED_LOGIN_REGEX
+
 COMPONENTS = (
     "total_pushes",
     "merged_prs",
@@ -38,13 +43,8 @@ _BATCH = 20_000
 _SCORE_SQL = " + ".join(f"COALESCE({name}, 0)" for name in COMPONENTS)
 
 # Automation is not ranked at all: a CI account or a mirror with thousands of
-# pushes a day would sit above real engineers, and one obviously wrong name in
-# the top 100 costs more trust than a thousand honest tail rows earn. The rule is
-# a public login pattern, not a hidden weight, so the score stays a plain count.
-EXCLUDED_LOGIN_REGEX = (
-    r"(\[bot\]$|-bot$|^bot-|-ci$|^dependabot|^renovate|^github-actions"
-    r"|^mergify|^snyk-bot|^greenkeeper|-automation$|-mirror$)"
-)
+# pushes a day would sit above real engineers. The shared public login pattern
+# is defined in automation_rules.py, not implemented as a hidden score weight.
 _EXCLUDE_SQL = "NOT regexp_matches(lower(username), ?)"
 
 

@@ -116,6 +116,7 @@ const activityTotal = activityComponents.reduce((sum, [, value]) => sum + (Numbe
     <a href="/">← Back to leaderboard</a>
     <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px">
       {data.avatar_url && <img src={data.avatar_url} alt={username} width="64" height="64" style="border-radius:50%;border:2px solid var(--accent)" />}
+      <div id="activity-tier" data-score={data.rank_score}></div>
       <h1 style="margin:0">{username}</h1>
     </div>
 
@@ -200,5 +201,53 @@ const activityTotal = activityComponents.reduce((sum, [, value]) => sum + (Numbe
       <h3>README Badge</h3>
       <pre style="background:#0f172a;padding:10px;border-radius:6px;overflow:auto;font-size:12px">[![RealGitRank](https://realgitrank.bharatdn.com/badges/{username}.svg)](https://realgitrank.bharatdn.com/profile/{username})</pre>
     </div>
+  <script is:inline type="module">
+      import { activityTier } from "/activity-tiers.js";
+      import { downloadAchievement, shareAchievement, renderAchievementPreview } from "/achievement-card.js";
+      const target = document.getElementById("activity-tier");
+      if (target) {
+        fetch("/data/status.json").then(r => r.ok ? r.json() : null).then(status => {
+          const tier = activityTier(Number(target.dataset.score), status?.activity_tiers);
+          if (!tier) return;
+          target.textContent = "Activity tier: " + tier.name;
+          const score = Number(target.dataset.score);
+          const username = document.querySelector("h1").textContent;
+          if (score > 0) {
+            const achievement = { username, tier: tier.name, score, snapshotDate: status.last_run_utc?.slice(0, 10) || "" };
+            const preview = document.createElement("div");
+            preview.style.marginTop = "12px";
+            renderAchievementPreview(preview, achievement);
+            const actions = document.createElement("div");
+            const feedback = document.createElement("span");
+            feedback.setAttribute("role", "status");
+            for (const [label, action] of [["Download PNG", downloadAchievement], ["Share achievement", shareAchievement]]) {
+              const button = document.createElement("button");
+              button.textContent = label;
+              button.addEventListener("click", async () => {
+                button.disabled = true;
+                try { feedback.textContent = (await action(achievement)) || "PNG downloaded"; }
+                catch (error) { if (error.name !== "AbortError") feedback.textContent = error.message; }
+                finally { button.disabled = false; }
+              });
+              actions.append(button, " ");
+            }
+            const link = document.createElement("a");
+            link.href = "https://githolo.bharatdn.com/" + encodeURIComponent(username);
+            link.textContent = "Open GitHolo card";
+            actions.append(link, " ", feedback);
+            target.after(preview, actions);
+          }
+          if (tier.next) {
+            const progress = document.createElement("progress");
+            progress.max = tier.next.score;
+            progress.value = Number(target.dataset.score);
+            progress.setAttribute("aria-label", "Progress to " + tier.next.name);
+            const label = document.createElement("p");
+            label.textContent = target.dataset.score + " / " + tier.next.score + " events to " + tier.next.name;
+            target.append(label, progress);
+          }
+        }).catch(() => {});
+      }
+    </script>
   </body>
 </html>
