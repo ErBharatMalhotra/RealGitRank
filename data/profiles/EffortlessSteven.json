@@ -5,13 +5,13 @@
   "total_pushes": 32742,
   "merged_prs": 3655,
   "closed_issues": 760,
-  "pr_reviews": 2188,
-  "issue_comments": 6356,
+  "pr_reviews": 2193,
+  "issue_comments": 6360,
   "releases": 7,
-  "active_days": 13,
-  "window_days": 382,
-  "activity": 45708,
-  "rank_score": 45708,
+  "active_days": 14,
+  "window_days": 383,
+  "activity": 45717,
+  "rank_score": 45717,
   "rank": 534,
   "avatar_url": "https://avatars.githubusercontent.com/u/15812269?u=f3553150e1b2ed3089482b343e013bb2b9114bde&v=4",
   "bio": "PR Glass Cockpit \u2022 Agentic SDLC + PR telemetry \u2022 Finance exec (PE/regulated turnarounds)",
@@ -20,7 +20,7 @@
   "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "counted_merges": [
     {
       "repo": "EffortlessMetrics/ripr-swarm",
@@ -44,9 +44,9 @@
     }
   ],
   "prev_rank": 534,
-  "prev_score": 45704.0,
+  "prev_score": 45708.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -157,6 +157,11 @@
       "d": "2026-12-19",
       "r": 534,
       "s": 45708.0
+    },
+    {
+      "d": "2026-12-20",
+      "r": 534,
+      "s": 45717.0
     }
   ]
 }

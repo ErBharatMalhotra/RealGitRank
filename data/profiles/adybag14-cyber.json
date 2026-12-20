@@ -9,7 +9,7 @@
   "issue_comments": 2325,
   "releases": 24,
   "active_days": 4,
-  "window_days": 382,
+  "window_days": 383,
   "activity": 39252,
   "rank_score": 39252,
   "rank": 599,
@@ -20,16 +20,16 @@
   "followers": 33,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "counted_merges": [
     {
       "repo": "adybag14-cyber/Abliteration",
       "prs": 1
     }
   ],
-  "prev_rank": 598,
+  "prev_rank": 599,
   "prev_score": 39252.0,
-  "rank_delta": -1,
+  "rank_delta": 0,
   "score_delta": 0.0,
   "history": [
     {
@@ -134,6 +134,11 @@
     },
     {
       "d": "2026-12-19",
+      "r": 599,
+      "s": 39252.0
+    },
+    {
+      "d": "2026-12-20",
       "r": 599,
       "s": 39252.0
     }
