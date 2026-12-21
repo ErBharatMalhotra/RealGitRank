@@ -9,7 +9,7 @@
   "issue_comments": 1,
   "releases": 1,
   "active_days": 13,
-  "window_days": 383,
+  "window_days": 384,
   "activity": 77844,
   "rank_score": 77844,
   "rank": 307,
@@ -20,7 +20,7 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "SeanFDZ/agent-gate",
@@ -144,6 +144,11 @@
     },
     {
       "d": "2026-12-20",
+      "r": 307,
+      "s": 77844.0
+    },
+    {
+      "d": "2026-12-21",
       "r": 307,
       "s": 77844.0
     }

@@ -6,12 +6,12 @@
   "merged_prs": 6,
   "closed_issues": 155,
   "pr_reviews": 0,
-  "issue_comments": 3188,
+  "issue_comments": 3187,
   "releases": 5,
-  "active_days": 9,
-  "window_days": 383,
-  "activity": 32296,
-  "rank_score": 32296,
+  "active_days": 8,
+  "window_days": 384,
+  "activity": 32295,
+  "rank_score": 32295,
   "rank": 742,
   "avatar_url": "https://avatars.githubusercontent.com/u/4170616?u=fa4dbdb2edc4b04fe36f7496e816532cacfaa30d&v=4",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 33,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "prev_rank": 742,
-  "prev_score": 32297.0,
+  "prev_score": 32296.0,
   "rank_delta": 0,
   "score_delta": -1.0,
   "history": [
@@ -135,6 +135,11 @@
       "d": "2026-12-20",
       "r": 742,
       "s": 32296.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 742,
+      "s": 32295.0
     }
   ]
 }

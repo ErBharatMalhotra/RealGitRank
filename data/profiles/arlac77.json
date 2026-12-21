@@ -3,15 +3,15 @@
   "country": "Germany",
   "primary_language": "JavaScript",
   "total_pushes": 26946,
-  "merged_prs": 2892,
+  "merged_prs": 2893,
   "closed_issues": 2,
   "pr_reviews": 0,
   "issue_comments": 417,
   "releases": 24,
-  "active_days": 4,
-  "window_days": 383,
-  "activity": 30281,
-  "rank_score": 30281,
+  "active_days": 5,
+  "window_days": 384,
+  "activity": 30282,
+  "rank_score": 30282,
   "rank": 802,
   "avatar_url": "https://avatars.githubusercontent.com/u/158862?u=856b5cb98e1668e1136fa00817f226c3b64214c5&v=4",
   "bio": "Software Delivery Consultant",
@@ -20,10 +20,14 @@
   "followers": 27,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "Kronos-Integration/service-admin",
+      "prs": 1
+    },
+    {
+      "repo": "Kronos-Integration/service-bullmq",
       "prs": 1
     },
     {
@@ -58,7 +62,7 @@
   "prev_rank": 802,
   "prev_score": 30281.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -169,6 +173,11 @@
       "d": "2026-12-20",
       "r": 802,
       "s": 30281.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 802,
+      "s": 30282.0
     }
   ]
 }

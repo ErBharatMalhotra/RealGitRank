@@ -6,12 +6,12 @@
   "merged_prs": 12,
   "closed_issues": 552,
   "pr_reviews": 1,
-  "issue_comments": 1202,
+  "issue_comments": 1203,
   "releases": 103,
-  "active_days": 11,
-  "window_days": 383,
-  "activity": 90594,
-  "rank_score": 90594,
+  "active_days": 12,
+  "window_days": 384,
+  "activity": 90595,
+  "rank_score": 90595,
   "rank": 247,
   "avatar_url": "https://avatars.githubusercontent.com/u/35050222?u=c715075cd36c39b7605d0b21dabf70b679ea71f1&v=4",
   "bio": "Building in NY",
@@ -20,7 +20,7 @@
   "followers": 3590,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/beads_rust",
@@ -34,7 +34,7 @@
   "prev_rank": 247,
   "prev_score": 90594.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -165,6 +165,11 @@
       "d": "2026-12-20",
       "r": 247,
       "s": 90594.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 247,
+      "s": 90595.0
     }
   ]
 }

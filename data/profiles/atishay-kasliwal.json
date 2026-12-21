@@ -9,7 +9,7 @@
   "issue_comments": 3,
   "releases": 0,
   "active_days": 3,
-  "window_days": 383,
+  "window_days": 384,
   "activity": 27013,
   "rank_score": 27013,
   "rank": 915,
@@ -20,7 +20,7 @@
   "followers": 25,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "atishay-kasliwal/atriveo-app",
@@ -32,9 +32,9 @@
     }
   ],
   "prev_rank": 915,
-  "prev_score": 27012.0,
+  "prev_score": 27013.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -123,6 +123,11 @@
     },
     {
       "d": "2026-12-20",
+      "r": 915,
+      "s": 27013.0
+    },
+    {
+      "d": "2026-12-21",
       "r": 915,
       "s": 27013.0
     }

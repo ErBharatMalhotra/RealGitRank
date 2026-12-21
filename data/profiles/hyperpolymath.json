@@ -5,13 +5,13 @@
   "total_pushes": 32802,
   "merged_prs": 1757,
   "closed_issues": 97,
-  "pr_reviews": 513,
+  "pr_reviews": 507,
   "issue_comments": 230,
   "releases": 53,
-  "active_days": 12,
-  "window_days": 383,
-  "activity": 35452,
-  "rank_score": 35452,
+  "active_days": 11,
+  "window_days": 384,
+  "activity": 35446,
+  "rank_score": 35446,
   "rank": 662,
   "avatar_url": "https://avatars.githubusercontent.com/u/6759885?u=271d5cd7dfc157c1805658db5c85e29b0bad29ff&v=4",
   "bio": "NUJ NEC | Open University | Formal Verification, Language Design, Dependable.& Distributed Safety-Critical Systems | Available for collaborations.",
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "catachresis-colloquium/Standard-Operating-Psychopathy",
@@ -64,9 +64,9 @@
     }
   ],
   "prev_rank": 662,
-  "prev_score": 35446.0,
+  "prev_score": 35452.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": -6.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -197,6 +197,11 @@
       "d": "2026-12-20",
       "r": 662,
       "s": 35452.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 662,
+      "s": 35446.0
     }
   ]
 }

@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "Python",
   "total_pushes": 76650,
-  "merged_prs": 222,
-  "closed_issues": 14,
+  "merged_prs": 225,
+  "closed_issues": 15,
   "pr_reviews": 14,
   "issue_comments": 255,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 383,
-  "activity": 77155,
-  "rank_score": 77155,
+  "active_days": 17,
+  "window_days": 384,
+  "activity": 77159,
+  "rank_score": 77159,
   "rank": 309,
   "avatar_url": "https://avatars.githubusercontent.com/u/38769710?v=4",
   "bio": "",
@@ -20,17 +20,25 @@
   "followers": 8,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "eltonaguiar/findtorontoevents_antigravity.ca",
       "prs": 9
+    },
+    {
+      "repo": "eltonaguiar/TradingCompetitionFrameworks",
+      "prs": 2
+    },
+    {
+      "repo": "eltonaguiar/antigravity_review_Nov192026",
+      "prs": 1
     }
   ],
   "prev_rank": 309,
-  "prev_score": 77153.0,
+  "prev_score": 77155.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -146,6 +154,11 @@
       "d": "2026-12-20",
       "r": 309,
       "s": 77155.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 309,
+      "s": 77159.0
     }
   ]
 }

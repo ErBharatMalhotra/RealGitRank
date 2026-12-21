@@ -4,14 +4,14 @@
   "primary_language": "C",
   "total_pushes": 84735,
   "merged_prs": 163,
-  "closed_issues": 54,
+  "closed_issues": 56,
   "pr_reviews": 16,
   "issue_comments": 188,
   "releases": 57,
-  "active_days": 9,
-  "window_days": 383,
-  "activity": 85213,
-  "rank_score": 85213,
+  "active_days": 10,
+  "window_days": 384,
+  "activity": 85215,
+  "rank_score": 85215,
   "rank": 263,
   "avatar_url": "https://avatars.githubusercontent.com/u/5066252?u=46b3f82624645dbb1bb377deaeddbc068c460112&v=4",
   "bio": "I wrote some code once",
@@ -20,7 +20,7 @@
   "followers": 304,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "counted_merges": [
     {
       "repo": "jordanhubbard/daemonarchy",
@@ -48,9 +48,9 @@
     }
   ],
   "prev_rank": 263,
-  "prev_score": 85209.0,
+  "prev_score": 85213.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -161,6 +161,11 @@
       "d": "2026-12-20",
       "r": 263,
       "s": 85213.0
+    },
+    {
+      "d": "2026-12-21",
+      "r": 263,
+      "s": 85215.0
     }
   ]
 }
