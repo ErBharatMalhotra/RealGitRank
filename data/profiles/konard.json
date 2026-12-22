@@ -3,13 +3,13 @@
   "country": "",
   "primary_language": "JavaScript",
   "total_pushes": 20345,
-  "merged_prs": 2071,
+  "merged_prs": 2072,
   "closed_issues": 655,
   "pr_reviews": 2,
-  "issue_comments": 10776,
+  "issue_comments": 10775,
   "releases": 1,
   "active_days": 7,
-  "window_days": 384,
+  "window_days": 385,
   "activity": 33850,
   "rank_score": 33850,
   "rank": 709,
@@ -20,7 +20,7 @@
   "followers": 377,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "counted_merges": [
     {
       "repo": "link-foundation/universal-translator",
@@ -39,14 +39,18 @@
       "prs": 1
     },
     {
+      "repo": "link-foundation/command-stream",
+      "prs": 1
+    },
+    {
       "repo": "linksplatform/Memory",
       "prs": 1
     }
   ],
   "prev_rank": 709,
-  "prev_score": 33848.0,
+  "prev_score": 33850.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +164,11 @@
     },
     {
       "d": "2026-12-21",
+      "r": 709,
+      "s": 33850.0
+    },
+    {
+      "d": "2026-12-22",
       "r": 709,
       "s": 33850.0
     }

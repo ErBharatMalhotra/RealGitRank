@@ -2,16 +2,16 @@
   "username": "vndel",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 654110,
+  "total_pushes": 654146,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 384,
-  "activity": 654110,
-  "rank_score": 654110,
+  "active_days": 17,
+  "window_days": 385,
+  "activity": 654146,
+  "rank_score": 654146,
   "rank": 8,
   "avatar_url": "https://avatars.githubusercontent.com/u/71823834?u=c3ee0f9cc9e73d97bb78f78bb97be7bbd3025ed8&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "prev_rank": 8,
   "prev_score": 654110.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 36.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -145,6 +145,11 @@
       "d": "2026-12-21",
       "r": 8,
       "s": 654110.0
+    },
+    {
+      "d": "2026-12-22",
+      "r": 8,
+      "s": 654146.0
     }
   ]
 }

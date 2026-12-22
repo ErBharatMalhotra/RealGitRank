@@ -9,7 +9,7 @@
   "issue_comments": 196,
   "releases": 0,
   "active_days": 5,
-  "window_days": 384,
+  "window_days": 385,
   "activity": 126003,
   "rank_score": 126003,
   "rank": 171,
@@ -20,7 +20,7 @@
   "followers": 736,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "counted_merges": [
     {
       "repo": "api-evangelist/kin-score",
@@ -28,9 +28,9 @@
     }
   ],
   "prev_rank": 171,
-  "prev_score": 126002.0,
+  "prev_score": 126003.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 0.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -149,6 +149,11 @@
     },
     {
       "d": "2026-12-21",
+      "r": 171,
+      "s": 126003.0
+    },
+    {
+      "d": "2026-12-22",
       "r": 171,
       "s": 126003.0
     }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T08:40:27.876814+00:00",
+  "generated_at": "2026-12-22T08:45:07.289301+00:00",
   "score_version": "v3-activity",
-  "window_days": 384,
+  "window_days": 385,
   "window_months": 13,
   "window_start": "2025-12-01",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "users": 50000,
   "users_detailed": 50000,
-  "users_total": 20856260,
-  "users_ranked": 20856260,
+  "users_total": 20859679,
+  "users_ranked": 20859679,
   "source": {
     "days_measured": 27,
     "days_in_window": 27,
-    "hourly_files": 599,
-    "events": 3095483,
-    "bot_events": 906054,
-    "bot_share_pct": 29.3,
-    "events_per_day": 114648.0,
-    "ci_pushes": 345859,
+    "hourly_files": 623,
+    "events": 3220317,
+    "bot_events": 949540,
+    "bot_share_pct": 29.5,
+    "events_per_day": 119271.0,
+    "ci_pushes": 297724,
     "missing_hours": 1
   },
   "signals": {
@@ -28,32 +28,32 @@
     },
     "merged_prs": {
       "label": "Merged pull requests",
-      "observed": 17212,
+      "observed": 17215,
       "pct": 34.4
     },
     "closed_issues": {
       "label": "Closed issues",
-      "observed": 12084,
+      "observed": 12083,
       "pct": 24.2
     },
     "pr_reviews": {
       "label": "Pull request reviews",
-      "observed": 10729,
+      "observed": 10733,
       "pct": 21.5
     },
     "issue_comments": {
       "label": "Issue comments",
-      "observed": 15637,
+      "observed": 15640,
       "pct": 31.3
     },
     "releases": {
       "label": "Releases",
-      "observed": 8456,
+      "observed": 8457,
       "pct": 16.9
     }
   },
   "country": {
-    "known": 1668,
+    "known": 1671,
     "pct": 3.3
   },
   "language": {
