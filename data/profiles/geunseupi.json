@@ -2,16 +2,16 @@
   "username": "geunseupi",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 29990,
+  "total_pushes": 29991,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 5,
-  "window_days": 385,
-  "activity": 29990,
-  "rank_score": 29990,
+  "active_days": 6,
+  "window_days": 386,
+  "activity": 29991,
+  "rank_score": 29991,
   "rank": 811,
   "avatar_url": "https://avatars.githubusercontent.com/u/239632116?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-21",
+  "window_end": "2026-12-22",
   "prev_rank": 811,
   "prev_score": 29990.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -145,6 +145,11 @@
       "d": "2026-12-22",
       "r": 811,
       "s": 29990.0
+    },
+    {
+      "d": "2026-12-23",
+      "r": 811,
+      "s": 29991.0
     }
   ]
 }

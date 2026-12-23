@@ -2,16 +2,16 @@
   "username": "eltmon",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 24243,
-  "merged_prs": 80,
+  "total_pushes": 24246,
+  "merged_prs": 81,
   "closed_issues": 244,
   "pr_reviews": 14,
   "issue_comments": 1035,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 385,
-  "activity": 25616,
-  "rank_score": 25616,
+  "active_days": 10,
+  "window_days": 386,
+  "activity": 25620,
+  "rank_score": 25620,
   "rank": 974,
   "avatar_url": "https://avatars.githubusercontent.com/u/678719?u=14223ca34c09ce6dbe4a20914c5ded3b54045ab1&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-21",
+  "window_end": "2026-12-22",
   "counted_merges": [
     {
       "repo": "eltmon/overdeck",
-      "prs": 5
+      "prs": 6
     },
     {
       "repo": "mindyournow/hermes-mind-your-now",
@@ -34,7 +34,7 @@
   "prev_rank": 974,
   "prev_score": 25616.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -135,6 +135,11 @@
       "d": "2026-12-22",
       "r": 974,
       "s": 25616.0
+    },
+    {
+      "d": "2026-12-23",
+      "r": 974,
+      "s": 25620.0
     }
   ]
 }
