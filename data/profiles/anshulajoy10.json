@@ -2,16 +2,16 @@
   "username": "anshulajoy10",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 39636,
+  "total_pushes": 39638,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 386,
-  "activity": 39636,
-  "rank_score": 39636,
+  "active_days": 7,
+  "window_days": 387,
+  "activity": 39638,
+  "rank_score": 39638,
   "rank": 593,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-22",
+  "window_end": "2026-12-23",
   "prev_rank": 593,
   "prev_score": 39636.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -150,6 +150,11 @@
       "d": "2026-12-23",
       "r": 593,
       "s": 39636.0
+    },
+    {
+      "d": "2026-12-24",
+      "r": 593,
+      "s": 39638.0
     }
   ]
 }

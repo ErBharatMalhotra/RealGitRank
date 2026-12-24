@@ -3,15 +3,15 @@
   "country": "United States",
   "primary_language": "Rust",
   "total_pushes": 71307,
-  "merged_prs": 2031,
-  "closed_issues": 3321,
+  "merged_prs": 2034,
+  "closed_issues": 3322,
   "pr_reviews": 108,
   "issue_comments": 8727,
   "releases": 150,
-  "active_days": 13,
-  "window_days": 386,
-  "activity": 85644,
-  "rank_score": 85644,
+  "active_days": 14,
+  "window_days": 387,
+  "activity": 85648,
+  "rank_score": 85648,
   "rank": 261,
   "avatar_url": "https://avatars.githubusercontent.com/u/58493?u=95a4fccef3d341039661c427695691a664e333ba&v=4",
   "bio": "Came back from retirement to mess with AI. Clawdfather @OpenClaw\r\n\r\nPreviously: Founder of @PSPDFKit.",
@@ -20,7 +20,7 @@
   "followers": 53705,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-22",
+  "window_end": "2026-12-23",
   "counted_merges": [
     {
       "repo": "openclaw/openclaw",
@@ -32,6 +32,10 @@
     },
     {
       "repo": "steipete/CodexBar",
+      "prs": 2
+    },
+    {
+      "repo": "steipete/summarize",
       "prs": 2
     },
     {
@@ -51,22 +55,18 @@
       "prs": 1
     },
     {
+      "repo": "openclaw/fs-safe",
+      "prs": 1
+    },
+    {
       "repo": "openclaw/gitcrawl",
-      "prs": 1
-    },
-    {
-      "repo": "openclaw/imsg",
-      "prs": 1
-    },
-    {
-      "repo": "openclaw/lobster",
       "prs": 1
     }
   ],
   "prev_rank": 261,
-  "prev_score": 85635.0,
+  "prev_score": 85644.0,
   "rank_delta": 0,
-  "score_delta": 9.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-23",
@@ -212,6 +212,11 @@
       "d": "2026-12-23",
       "r": 261,
       "s": 85644.0
+    },
+    {
+      "d": "2026-12-24",
+      "r": 261,
+      "s": 85648.0
     }
   ]
 }
