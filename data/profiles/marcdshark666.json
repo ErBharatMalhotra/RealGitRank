@@ -2,16 +2,16 @@
   "username": "marcdshark666",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 35666,
+  "total_pushes": 35667,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 0,
-  "window_days": 387,
-  "activity": 35666,
-  "rank_score": 35666,
+  "active_days": 1,
+  "window_days": 388,
+  "activity": 35667,
+  "rank_score": 35667,
   "rank": 659,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "prev_rank": 659,
   "prev_score": 35666.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -160,6 +160,11 @@
       "d": "2026-12-24",
       "r": 659,
       "s": 35666.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 659,
+      "s": 35667.0
     }
   ]
 }

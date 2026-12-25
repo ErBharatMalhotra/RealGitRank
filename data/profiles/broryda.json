@@ -2,16 +2,16 @@
   "username": "broryda",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 176666,
+  "total_pushes": 176669,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 387,
-  "activity": 176666,
-  "rank_score": 176666,
+  "active_days": 19,
+  "window_days": 388,
+  "activity": 176669,
+  "rank_score": 176669,
   "rank": 101,
   "avatar_url": "https://avatars.githubusercontent.com/u/171117176?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "prev_rank": 101,
   "prev_score": 176666.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -160,6 +160,11 @@
       "d": "2026-12-24",
       "r": 101,
       "s": 176666.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 101,
+      "s": 176669.0
     }
   ]
 }

@@ -4,14 +4,14 @@
   "primary_language": "C#",
   "total_pushes": 21679,
   "merged_prs": 402,
-  "closed_issues": 188,
+  "closed_issues": 189,
   "pr_reviews": 5,
-  "issue_comments": 3446,
+  "issue_comments": 3467,
   "releases": 12,
-  "active_days": 22,
-  "window_days": 387,
-  "activity": 25732,
-  "rank_score": 25732,
+  "active_days": 23,
+  "window_days": 388,
+  "activity": 25754,
+  "rank_score": 25754,
   "rank": 969,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing",
@@ -64,9 +64,9 @@
     }
   ],
   "prev_rank": 969,
-  "prev_score": 25716.0,
+  "prev_score": 25732.0,
   "rank_delta": 0,
-  "score_delta": 16.0,
+  "score_delta": 22.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -177,6 +177,11 @@
       "d": "2026-12-24",
       "r": 969,
       "s": 25732.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 969,
+      "s": 25754.0
     }
   ]
 }

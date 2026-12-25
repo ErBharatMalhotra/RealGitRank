@@ -3,15 +3,15 @@
   "country": "United Kingdom",
   "primary_language": "Rust",
   "total_pushes": 32803,
-  "merged_prs": 1758,
+  "merged_prs": 1761,
   "closed_issues": 97,
   "pr_reviews": 507,
-  "issue_comments": 231,
+  "issue_comments": 232,
   "releases": 53,
-  "active_days": 13,
-  "window_days": 387,
-  "activity": 35449,
-  "rank_score": 35449,
+  "active_days": 14,
+  "window_days": 388,
+  "activity": 35453,
+  "rank_score": 35453,
   "rank": 662,
   "avatar_url": "https://avatars.githubusercontent.com/u/6759885?u=271d5cd7dfc157c1805658db5c85e29b0bad29ff&v=4",
   "bio": "NUJ NEC | Open University | Formal Verification, Language Design, Dependable.& Distributed Safety-Critical Systems | Available for collaborations.",
@@ -20,7 +20,7 @@
   "followers": 360,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "counted_merges": [
     {
       "repo": "catachresis-colloquium/Standard-Operating-Psychopathy",
@@ -32,6 +32,10 @@
     },
     {
       "repo": "catachresis-colloquium/Universal-Modding-Studio",
+      "prs": 1
+    },
+    {
+      "repo": "hyperpolymath/MacroPower.jl",
       "prs": 1
     },
     {
@@ -55,24 +59,15 @@
       "prs": 1
     },
     {
-      "repo": "hyperpolymath/julia-ecosystem",
-      "prs": 1
-    },
-    {
-      "repo": "hyperpolymath/lithoglyph",
+      "repo": "hyperpolymath/ijson-jcs",
       "prs": 1
     }
   ],
   "prev_rank": 662,
-  "prev_score": 35447.0,
+  "prev_score": 35449.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 4.0,
   "history": [
-    {
-      "d": "2026-11-23",
-      "r": 150,
-      "s": 870.8
-    },
     {
       "d": "2026-11-24",
       "r": 108,
@@ -217,6 +212,11 @@
       "d": "2026-12-24",
       "r": 662,
       "s": 35449.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 662,
+      "s": 35453.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "octogram-server",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 25325,
+  "total_pushes": 25329,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 387,
-  "activity": 25325,
-  "rank_score": 25325,
+  "active_days": 7,
+  "window_days": 388,
+  "activity": 25329,
+  "rank_score": 25329,
   "rank": 985,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "prev_rank": 985,
-  "prev_score": 25323.0,
+  "prev_score": 25325.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -135,6 +135,11 @@
       "d": "2026-12-24",
       "r": 985,
       "s": 25325.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 985,
+      "s": 25329.0
     }
   ]
 }

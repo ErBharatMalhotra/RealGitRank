@@ -9,7 +9,7 @@
   "issue_comments": 30640,
   "releases": 2,
   "active_days": 18,
-  "window_days": 387,
+  "window_days": 388,
   "activity": 66193,
   "rank_score": 66193,
   "rank": 361,
@@ -20,7 +20,7 @@
   "followers": 244,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "counted_merges": [
     {
       "repo": "merge-demo/mergequeue-bazel",
@@ -196,6 +196,11 @@
     },
     {
       "d": "2026-12-24",
+      "r": 361,
+      "s": 66193.0
+    },
+    {
+      "d": "2026-12-25",
       "r": 361,
       "s": 66193.0
     }

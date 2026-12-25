@@ -4,14 +4,14 @@
   "primary_language": "Python",
   "total_pushes": 31534,
   "merged_prs": 4892,
-  "closed_issues": 1785,
+  "closed_issues": 1786,
   "pr_reviews": 26,
-  "issue_comments": 5565,
+  "issue_comments": 5570,
   "releases": 19,
-  "active_days": 3,
-  "window_days": 387,
-  "activity": 43821,
-  "rank_score": 43821,
+  "active_days": 4,
+  "window_days": 388,
+  "activity": 43827,
+  "rank_score": 43827,
   "rank": 551,
   "avatar_url": "https://avatars.githubusercontent.com/u/2687775?v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "counted_merges": [
     {
       "repo": "2AMLogic/formal-lec",
@@ -35,10 +35,10 @@
       "prs": 1
     }
   ],
-  "prev_rank": 552,
-  "prev_score": 43814.0,
-  "rank_delta": 1,
-  "score_delta": 7.0,
+  "prev_rank": 551,
+  "prev_score": 43821.0,
+  "rank_delta": 0,
+  "score_delta": 6.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -174,6 +174,11 @@
       "d": "2026-12-24",
       "r": 551,
       "s": 43821.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 551,
+      "s": 43827.0
     }
   ]
 }

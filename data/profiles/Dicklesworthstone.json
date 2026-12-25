@@ -2,16 +2,16 @@
   "username": "Dicklesworthstone",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 88733,
+  "total_pushes": 88735,
   "merged_prs": 12,
   "closed_issues": 552,
   "pr_reviews": 1,
-  "issue_comments": 1203,
+  "issue_comments": 1204,
   "releases": 103,
-  "active_days": 14,
-  "window_days": 387,
-  "activity": 90604,
-  "rank_score": 90604,
+  "active_days": 15,
+  "window_days": 388,
+  "activity": 90607,
+  "rank_score": 90607,
   "rank": 247,
   "avatar_url": "https://avatars.githubusercontent.com/u/35050222?u=c715075cd36c39b7605d0b21dabf70b679ea71f1&v=4",
   "bio": "Building in NY",
@@ -20,7 +20,7 @@
   "followers": 3590,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "counted_merges": [
     {
       "repo": "Dicklesworthstone/beads_rust",
@@ -32,15 +32,10 @@
     }
   ],
   "prev_rank": 247,
-  "prev_score": 90603.0,
+  "prev_score": 90604.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 3.0,
   "history": [
-    {
-      "d": "2026-11-23",
-      "r": 496,
-      "s": 866.5
-    },
     {
       "d": "2026-11-24",
       "r": 409,
@@ -185,6 +180,11 @@
       "d": "2026-12-24",
       "r": 247,
       "s": 90604.0
+    },
+    {
+      "d": "2026-12-25",
+      "r": 247,
+      "s": 90607.0
     }
   ]
 }
