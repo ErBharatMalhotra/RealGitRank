@@ -2,16 +2,16 @@
   "username": "DaoThree",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 242312,
+  "total_pushes": 242316,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 388,
-  "activity": 242312,
-  "rank_score": 242312,
+  "active_days": 19,
+  "window_days": 389,
+  "activity": 242316,
+  "rank_score": 242316,
   "rank": 64,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 64,
-  "prev_score": 242307.0,
+  "prev_score": 242312.0,
   "rank_delta": 0,
-  "score_delta": 5.0,
+  "score_delta": 4.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 64,
       "s": 242312.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 64,
+      "s": 242316.0
     }
   ]
 }

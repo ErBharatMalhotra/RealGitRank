@@ -2,16 +2,16 @@
   "username": "Farshid222",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 56131,
+  "total_pushes": 56139,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 19,
-  "window_days": 388,
-  "activity": 56131,
-  "rank_score": 56131,
+  "active_days": 20,
+  "window_days": 389,
+  "activity": 56139,
+  "rank_score": 56139,
   "rank": 436,
   "avatar_url": "https://avatars.githubusercontent.com/u/68829020?u=a676725f815f56125911b37db612d899c176010d&v=4",
   "bio": "\r\n    \r\n",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 436,
-  "prev_score": 56127.0,
+  "prev_score": 56131.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 8.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 436,
       "s": 56131.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 436,
+      "s": 56139.0
     }
   ]
 }

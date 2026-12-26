@@ -2,16 +2,16 @@
   "username": "emilyalbini",
   "country": "Netherlands",
   "primary_language": "Rust",
-  "total_pushes": 381308,
+  "total_pushes": 381378,
   "merged_prs": 4,
   "closed_issues": 0,
   "pr_reviews": 16,
   "issue_comments": 3,
   "releases": 0,
-  "active_days": 20,
-  "window_days": 388,
-  "activity": 381331,
-  "rank_score": 381331,
+  "active_days": 21,
+  "window_days": 389,
+  "activity": 381401,
+  "rank_score": 381401,
   "rank": 29,
   "avatar_url": "https://avatars.githubusercontent.com/u/2299951?u=7276cb7f1a357bc01aeb4bd7c4ab5b49f714874b&v=4",
   "bio": "@rust-lang infra, release, security response \u2022 previously, @rust-lang core, crates.io, docs.rs",
@@ -20,11 +20,11 @@
   "followers": 643,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 29,
-  "prev_score": 381276.0,
+  "prev_score": 381331.0,
   "rank_delta": 0,
-  "score_delta": 55.0,
+  "score_delta": 70.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 29,
       "s": 381331.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 29,
+      "s": 381401.0
     }
   ]
 }

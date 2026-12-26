@@ -7,11 +7,11 @@
   "closed_issues": 5,
   "pr_reviews": 12,
   "issue_comments": 13,
-  "releases": 30659,
-  "active_days": 8,
-  "window_days": 388,
-  "activity": 67964,
-  "rank_score": 67964,
+  "releases": 30660,
+  "active_days": 9,
+  "window_days": 389,
+  "activity": 67965,
+  "rank_score": 67965,
   "rank": 354,
   "avatar_url": "https://avatars.githubusercontent.com/u/4441470?u=2e1d182652f90223da3442a33408d8cf2d48dba2&v=4",
   "bio": "I write a lot of software, and one day, software is going to write me.\r\n\r\nChief Technology Officer at Nexus Enterprise Solutions.",
@@ -20,11 +20,11 @@
   "followers": 92,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 354,
-  "prev_score": 67981.0,
+  "prev_score": 67964.0,
   "rank_delta": 0,
-  "score_delta": -17.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 354,
       "s": 67964.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 354,
+      "s": 67965.0
     }
   ]
 }

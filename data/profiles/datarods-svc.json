@@ -2,16 +2,16 @@
   "username": "datarods-svc",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 89159,
+  "total_pushes": 89164,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 388,
-  "activity": 89159,
-  "rank_score": 89159,
+  "active_days": 14,
+  "window_days": 389,
+  "activity": 89164,
+  "rank_score": 89164,
   "rank": 255,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 255,
-  "prev_score": 89156.0,
+  "prev_score": 89159.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 255,
       "s": 89159.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 255,
+      "s": 89164.0
     }
   ]
 }

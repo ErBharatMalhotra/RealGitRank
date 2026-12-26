@@ -2,16 +2,16 @@
   "username": "joniasus",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 33475,
+  "total_pushes": 33476,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 388,
-  "activity": 33475,
-  "rank_score": 33475,
+  "active_days": 10,
+  "window_days": 389,
+  "activity": 33476,
+  "rank_score": 33476,
   "rank": 715,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
-  "prev_rank": 716,
-  "prev_score": 33470.0,
-  "rank_delta": 1,
-  "score_delta": 5.0,
+  "window_end": "2026-12-25",
+  "prev_rank": 715,
+  "prev_score": 33475.0,
+  "rank_delta": 0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 715,
       "s": 33475.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 715,
+      "s": 33476.0
     }
   ]
 }

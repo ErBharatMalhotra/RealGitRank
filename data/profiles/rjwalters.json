@@ -6,12 +6,12 @@
   "merged_prs": 4892,
   "closed_issues": 1786,
   "pr_reviews": 26,
-  "issue_comments": 5570,
+  "issue_comments": 5567,
   "releases": 19,
   "active_days": 4,
-  "window_days": 388,
-  "activity": 43827,
-  "rank_score": 43827,
+  "window_days": 389,
+  "activity": 43824,
+  "rank_score": 43824,
   "rank": 551,
   "avatar_url": "https://avatars.githubusercontent.com/u/2687775?v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 30,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "counted_merges": [
     {
       "repo": "2AMLogic/formal-lec",
@@ -36,9 +36,9 @@
     }
   ],
   "prev_rank": 551,
-  "prev_score": 43821.0,
+  "prev_score": 43827.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": -3.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -179,6 +179,11 @@
       "d": "2026-12-25",
       "r": 551,
       "s": 43827.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 551,
+      "s": 43824.0
     }
   ]
 }

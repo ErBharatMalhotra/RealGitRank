@@ -9,7 +9,7 @@
   "issue_comments": 27070,
   "releases": 0,
   "active_days": 1,
-  "window_days": 388,
+  "window_days": 389,
   "activity": 56195,
   "rank_score": 56195,
   "rank": 435,
@@ -20,7 +20,7 @@
   "followers": 16,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "counted_merges": [
     {
       "repo": "quant-vibe/alpaca",
@@ -164,6 +164,11 @@
     },
     {
       "d": "2026-12-25",
+      "r": 435,
+      "s": 56195.0
+    },
+    {
+      "d": "2026-12-26",
       "r": 435,
       "s": 56195.0
     }

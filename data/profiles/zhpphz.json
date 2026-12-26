@@ -2,16 +2,16 @@
   "username": "zhpphz",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 38960,
+  "total_pushes": 38967,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 2,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 388,
-  "activity": 38962,
-  "rank_score": 38962,
+  "active_days": 7,
+  "window_days": 389,
+  "activity": 38969,
+  "rank_score": 38969,
   "rank": 603,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 5,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 603,
   "prev_score": 38962.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 7.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 603,
       "s": 38962.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 603,
+      "s": 38969.0
     }
   ]
 }

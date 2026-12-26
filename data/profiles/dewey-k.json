@@ -2,16 +2,16 @@
   "username": "dewey-k",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 28314,
+  "total_pushes": 28319,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 17,
-  "window_days": 388,
-  "activity": 28314,
-  "rank_score": 28314,
+  "active_days": 18,
+  "window_days": 389,
+  "activity": 28319,
+  "rank_score": 28319,
   "rank": 860,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 860,
-  "prev_score": 28308.0,
+  "prev_score": 28314.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 860,
       "s": 28314.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 860,
+      "s": 28319.0
     }
   ]
 }

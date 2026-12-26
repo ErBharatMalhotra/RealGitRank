@@ -2,16 +2,16 @@
   "username": "pablojorgeandres",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 255636,
+  "total_pushes": 255641,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 388,
-  "activity": 255636,
-  "rank_score": 255636,
+  "active_days": 15,
+  "window_days": 389,
+  "activity": 255641,
+  "rank_score": 255641,
   "rank": 59,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 14,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 59,
-  "prev_score": 255633.0,
+  "prev_score": 255636.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 59,
       "s": 255636.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 59,
+      "s": 255641.0
     }
   ]
 }

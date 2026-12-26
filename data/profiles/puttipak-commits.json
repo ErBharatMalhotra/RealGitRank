@@ -2,16 +2,16 @@
   "username": "puttipak-commits",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 184781,
+  "total_pushes": 184786,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 388,
-  "activity": 184781,
-  "rank_score": 184781,
+  "active_days": 19,
+  "window_days": 389,
+  "activity": 184786,
+  "rank_score": 184786,
   "rank": 93,
   "avatar_url": "https://avatars.githubusercontent.com/u/262312270?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 93,
-  "prev_score": 184772.0,
+  "prev_score": 184781.0,
   "rank_delta": 0,
-  "score_delta": 9.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 93,
       "s": 184781.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 93,
+      "s": 184786.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "astarawork",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 25163,
+  "total_pushes": 25165,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 12,
-  "window_days": 388,
-  "activity": 25163,
-  "rank_score": 25163,
+  "active_days": 13,
+  "window_days": 389,
+  "activity": 25165,
+  "rank_score": 25165,
   "rank": 991,
   "avatar_url": "",
   "bio": "",
@@ -20,9 +20,9 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 991,
-  "prev_score": 25161.0,
+  "prev_score": 25163.0,
   "rank_delta": 0,
   "score_delta": 2.0,
   "history": [
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 991,
       "s": 25163.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 991,
+      "s": 25165.0
     }
   ]
 }

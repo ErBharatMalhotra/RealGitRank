@@ -2,16 +2,16 @@
   "username": "APKs-dl",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 212915,
+  "total_pushes": 212924,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 388,
-  "activity": 212915,
-  "rank_score": 212915,
+  "active_days": 19,
+  "window_days": 389,
+  "activity": 212924,
+  "rank_score": 212924,
   "rank": 74,
   "avatar_url": "https://avatars.githubusercontent.com/u/170929135?u=aa42525a1f670b716ff053497caa31f61abb72e3&v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 4,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 74,
-  "prev_score": 212907.0,
+  "prev_score": 212915.0,
   "rank_delta": 0,
-  "score_delta": 8.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 74,
       "s": 212915.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 74,
+      "s": 212924.0
     }
   ]
 }

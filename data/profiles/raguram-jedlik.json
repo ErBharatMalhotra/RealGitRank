@@ -2,17 +2,17 @@
   "username": "raguram-jedlik",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 38407,
+  "total_pushes": 38430,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 20,
-  "window_days": 388,
-  "activity": 38407,
-  "rank_score": 38407,
-  "rank": 616,
+  "active_days": 21,
+  "window_days": 389,
+  "activity": 38430,
+  "rank_score": 38430,
+  "rank": 615,
   "avatar_url": "https://avatars.githubusercontent.com/u/249223944?v=4",
   "bio": "",
   "company": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 616,
-  "prev_score": 38390.0,
-  "rank_delta": 0,
-  "score_delta": 17.0,
+  "prev_score": 38407.0,
+  "rank_delta": 1,
+  "score_delta": 23.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -165,6 +165,11 @@
       "d": "2026-12-25",
       "r": 616,
       "s": 38407.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 615,
+      "s": 38430.0
     }
   ]
 }

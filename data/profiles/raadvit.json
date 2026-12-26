@@ -2,16 +2,16 @@
   "username": "raadvit",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 43090,
+  "total_pushes": 43093,
   "merged_prs": 1,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 15,
-  "window_days": 388,
-  "activity": 43091,
-  "rank_score": 43091,
+  "active_days": 16,
+  "window_days": 389,
+  "activity": 43094,
+  "rank_score": 43094,
   "rank": 556,
   "avatar_url": "https://avatars.githubusercontent.com/u/36789647?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-24",
+  "window_end": "2026-12-25",
   "prev_rank": 556,
-  "prev_score": 43090.0,
+  "prev_score": 43091.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 3.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -160,6 +160,11 @@
       "d": "2026-12-25",
       "r": 556,
       "s": 43091.0
+    },
+    {
+      "d": "2026-12-26",
+      "r": 556,
+      "s": 43094.0
     }
   ]
 }
