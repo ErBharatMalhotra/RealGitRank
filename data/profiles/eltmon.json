@@ -9,7 +9,7 @@
   "issue_comments": 1038,
   "releases": 0,
   "active_days": 11,
-  "window_days": 389,
+  "window_days": 390,
   "activity": 25626,
   "rank_score": 25626,
   "rank": 973,
@@ -20,7 +20,7 @@
   "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-25",
+  "window_end": "2026-12-26",
   "counted_merges": [
     {
       "repo": "eltmon/overdeck",
@@ -153,6 +153,11 @@
     },
     {
       "d": "2026-12-26",
+      "r": 973,
+      "s": 25626.0
+    },
+    {
+      "d": "2026-12-27",
       "r": 973,
       "s": 25626.0
     }

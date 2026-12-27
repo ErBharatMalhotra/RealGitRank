@@ -2,16 +2,16 @@
   "username": "portaventuratips-gif",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 149164,
+  "total_pushes": 149175,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 21,
-  "window_days": 389,
-  "activity": 149164,
-  "rank_score": 149164,
+  "active_days": 22,
+  "window_days": 390,
+  "activity": 149175,
+  "rank_score": 149175,
   "rank": 129,
   "avatar_url": "https://avatars.githubusercontent.com/u/248143249?v=4",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-25",
+  "window_end": "2026-12-26",
   "prev_rank": 129,
-  "prev_score": 149140.0,
+  "prev_score": 149164.0,
   "rank_delta": 0,
-  "score_delta": 24.0,
+  "score_delta": 11.0,
   "history": [
     {
       "d": "2026-11-26",
@@ -170,6 +170,11 @@
       "d": "2026-12-26",
       "r": 129,
       "s": 149164.0
+    },
+    {
+      "d": "2026-12-27",
+      "r": 129,
+      "s": 149175.0
     }
   ]
 }
