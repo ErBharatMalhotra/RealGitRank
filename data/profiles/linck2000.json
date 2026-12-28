@@ -2,16 +2,16 @@
   "username": "linck2000",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 40944,
+  "total_pushes": 40945,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 390,
-  "activity": 40944,
-  "rank_score": 40944,
+  "active_days": 5,
+  "window_days": 391,
+  "activity": 40945,
+  "rank_score": 40945,
   "rank": 574,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 574,
   "prev_score": 40944.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -170,6 +170,11 @@
       "d": "2026-12-27",
       "r": 574,
       "s": 40944.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 574,
+      "s": 40945.0
     }
   ]
 }

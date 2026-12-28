@@ -2,16 +2,16 @@
   "username": "stormsia",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 25840,
+  "total_pushes": 25841,
   "merged_prs": 1,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 390,
-  "activity": 25841,
-  "rank_score": 25841,
+  "active_days": 19,
+  "window_days": 391,
+  "activity": 25842,
+  "rank_score": 25842,
   "rank": 962,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,11 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 962,
-  "prev_score": 25838.0,
+  "prev_score": 25841.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 1.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -150,6 +150,11 @@
       "d": "2026-12-27",
       "r": 962,
       "s": 25841.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 962,
+      "s": 25842.0
     }
   ]
 }

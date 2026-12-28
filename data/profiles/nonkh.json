@@ -2,16 +2,16 @@
   "username": "nonkh",
   "country": "",
   "primary_language": "Hack",
-  "total_pushes": 375914,
+  "total_pushes": 375917,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 22,
-  "window_days": 390,
-  "activity": 375914,
-  "rank_score": 375914,
+  "active_days": 23,
+  "window_days": 391,
+  "activity": 375917,
+  "rank_score": 375917,
   "rank": 30,
   "avatar_url": "https://avatars.githubusercontent.com/u/134222695?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 5,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 30,
-  "prev_score": 375908.0,
+  "prev_score": 375914.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 3.0,
   "history": [
-    {
-      "d": "2026-11-26",
-      "r": 68,
-      "s": 822.0
-    },
     {
       "d": "2026-11-28",
       "r": 32,
@@ -175,6 +170,11 @@
       "d": "2026-12-27",
       "r": 30,
       "s": 375914.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 30,
+      "s": 375917.0
     }
   ]
 }

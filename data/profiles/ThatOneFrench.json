@@ -2,16 +2,16 @@
   "username": "ThatOneFrench",
   "country": "",
   "primary_language": "Kotlin",
-  "total_pushes": 224441,
+  "total_pushes": 224472,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 390,
-  "activity": 224441,
-  "rank_score": 224441,
+  "active_days": 2,
+  "window_days": 391,
+  "activity": 224472,
+  "rank_score": 224472,
   "rank": 71,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 4,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 71,
   "prev_score": 224441.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 31.0,
   "history": [
-    {
-      "d": "2026-11-26",
-      "r": 66,
-      "s": 847.0
-    },
     {
       "d": "2026-11-28",
       "r": 63,
@@ -175,6 +170,11 @@
       "d": "2026-12-27",
       "r": 71,
       "s": 224441.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 71,
+      "s": 224472.0
     }
   ]
 }

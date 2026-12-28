@@ -2,16 +2,16 @@
   "username": "cjchandler",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 114884,
+  "total_pushes": 114885,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 20,
-  "window_days": 390,
-  "activity": 114884,
-  "rank_score": 114884,
+  "active_days": 21,
+  "window_days": 391,
+  "activity": 114885,
+  "rank_score": 114885,
   "rank": 186,
   "avatar_url": "https://avatars.githubusercontent.com/u/9559725?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 10,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 186,
-  "prev_score": 114877.0,
+  "prev_score": 114884.0,
   "rank_delta": 0,
-  "score_delta": 7.0,
+  "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-26",
-      "r": 114,
-      "s": 609.0
-    },
     {
       "d": "2026-11-28",
       "r": 179,
@@ -175,6 +170,11 @@
       "d": "2026-12-27",
       "r": 186,
       "s": 114884.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 186,
+      "s": 114885.0
     }
   ]
 }

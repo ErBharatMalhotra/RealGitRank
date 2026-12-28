@@ -2,16 +2,16 @@
   "username": "ArniGit",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 41405,
+  "total_pushes": 41406,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 390,
-  "activity": 41405,
-  "rank_score": 41405,
+  "active_days": 19,
+  "window_days": 391,
+  "activity": 41406,
+  "rank_score": 41406,
   "rank": 570,
   "avatar_url": "https://avatars.githubusercontent.com/u/276258971?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 570,
-  "prev_score": 41404.0,
+  "prev_score": 41405.0,
   "rank_delta": 0,
   "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-26",
-      "r": 391,
-      "s": 253.0
-    },
     {
       "d": "2026-11-28",
       "r": 642,
@@ -175,6 +170,11 @@
       "d": "2026-12-27",
       "r": 570,
       "s": 41405.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 570,
+      "s": 41406.0
     }
   ]
 }

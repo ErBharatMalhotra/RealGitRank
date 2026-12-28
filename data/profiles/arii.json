@@ -9,7 +9,7 @@
   "issue_comments": 13145,
   "releases": 6,
   "active_days": 3,
-  "window_days": 390,
+  "window_days": 391,
   "activity": 32894,
   "rank_score": 32894,
   "rank": 730,
@@ -20,7 +20,7 @@
   "followers": 97,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "counted_merges": [
     {
       "repo": "arii/boomtick",
@@ -174,6 +174,11 @@
     },
     {
       "d": "2026-12-27",
+      "r": 730,
+      "s": 32894.0
+    },
+    {
+      "d": "2026-12-28",
       "r": 730,
       "s": 32894.0
     }

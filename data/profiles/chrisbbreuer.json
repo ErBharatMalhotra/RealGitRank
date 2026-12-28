@@ -2,16 +2,16 @@
   "username": "chrisbbreuer",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 38007,
-  "merged_prs": 43,
+  "total_pushes": 38010,
+  "merged_prs": 44,
   "closed_issues": 92,
   "pr_reviews": 0,
-  "issue_comments": 16083,
+  "issue_comments": 16084,
   "releases": 4,
-  "active_days": 10,
-  "window_days": 390,
-  "activity": 54229,
-  "rank_score": 54229,
+  "active_days": 11,
+  "window_days": 391,
+  "activity": 54234,
+  "rank_score": 54234,
   "rank": 456,
   "avatar_url": "",
   "bio": "",
@@ -20,11 +20,17 @@
   "followers": 110,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
+  "counted_merges": [
+    {
+      "repo": "stacksjs/stacks",
+      "prs": 1
+    }
+  ],
   "prev_rank": 456,
-  "prev_score": 54221.0,
+  "prev_score": 54229.0,
   "rank_delta": 0,
-  "score_delta": 8.0,
+  "score_delta": 5.0,
   "history": [
     {
       "d": "2026-11-28",
@@ -170,6 +176,11 @@
       "d": "2026-12-27",
       "r": 456,
       "s": 54229.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 456,
+      "s": 54234.0
     }
   ]
 }

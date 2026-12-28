@@ -2,16 +2,16 @@
   "username": "mishapos",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 301011,
+  "total_pushes": 301013,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 1,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 390,
-  "activity": 301012,
-  "rank_score": 301012,
+  "active_days": 14,
+  "window_days": 391,
+  "activity": 301014,
+  "rank_score": 301014,
   "rank": 44,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 9,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-26",
+  "window_end": "2026-12-27",
   "prev_rank": 44,
-  "prev_score": 301011.0,
+  "prev_score": 301012.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-11-26",
-      "r": 172,
-      "s": 451.0
-    },
     {
       "d": "2026-11-28",
       "r": 55,
@@ -175,6 +170,11 @@
       "d": "2026-12-27",
       "r": 44,
       "s": 301012.0
+    },
+    {
+      "d": "2026-12-28",
+      "r": 44,
+      "s": 301014.0
     }
   ]
 }
