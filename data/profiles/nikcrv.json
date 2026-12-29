@@ -2,16 +2,16 @@
   "username": "nikcrv",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 28734,
+  "total_pushes": 28735,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 391,
-  "activity": 28734,
-  "rank_score": 28734,
+  "active_days": 9,
+  "window_days": 392,
+  "activity": 28735,
+  "rank_score": 28735,
   "rank": 845,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 845,
   "prev_score": 28734.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 602,
-      "s": 44630.0
-    },
     {
       "d": "2026-11-29",
       "r": 590,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 845,
       "s": 28734.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 845,
+      "s": 28735.0
     }
   ]
 }

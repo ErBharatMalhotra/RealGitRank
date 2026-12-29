@@ -2,16 +2,16 @@
   "username": "josoyjjk-ui",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 30398,
+  "total_pushes": 30403,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 391,
-  "activity": 30398,
-  "rank_score": 30398,
+  "active_days": 17,
+  "window_days": 392,
+  "activity": 30403,
+  "rank_score": 30403,
   "rank": 799,
   "avatar_url": "https://avatars.githubusercontent.com/u/256496628?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 799,
   "prev_score": 30398.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 5.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 912,
-      "s": 30335.0
-    },
     {
       "d": "2026-11-29",
       "r": 892,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 799,
       "s": 30398.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 799,
+      "s": 30403.0
     }
   ]
 }

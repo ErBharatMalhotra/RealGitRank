@@ -2,17 +2,6 @@
   {
     "rows": 50000,
     "null_usernames": 0,
-    "score_min": 1020.0,
-    "score_max": 2037174.0,
-    "score_mean": 4677.172,
-    "score_std": 25207.159,
-    "bot_rate": 0.0,
-    "score_version": "v3-activity",
-    "date": "2026-11-28"
-  },
-  {
-    "rows": 50000,
-    "null_usernames": 0,
     "score_min": 1016.0,
     "score_max": 2037174.0,
     "score_mean": 4614.227,
@@ -328,5 +317,16 @@
     "bot_rate": 0.0,
     "score_version": "v3-activity",
     "date": "2026-12-28"
+  },
+  {
+    "rows": 50000,
+    "null_usernames": 0,
+    "score_min": 959.0,
+    "score_max": 1671124.0,
+    "score_mean": 4267.307,
+    "score_std": 22487.831,
+    "bot_rate": 0.0,
+    "score_version": "v3-activity",
+    "date": "2026-12-29"
   }
 ]

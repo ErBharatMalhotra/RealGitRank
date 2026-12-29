@@ -4,14 +4,14 @@
   "primary_language": "TypeScript",
   "total_pushes": 64241,
   "merged_prs": 1779,
-  "closed_issues": 1899,
+  "closed_issues": 1901,
   "pr_reviews": 5,
-  "issue_comments": 917,
+  "issue_comments": 916,
   "releases": 178,
   "active_days": 15,
-  "window_days": 391,
-  "activity": 69019,
-  "rank_score": 69019,
+  "window_days": 392,
+  "activity": 69020,
+  "rank_score": 69020,
   "rank": 344,
   "avatar_url": "https://avatars.githubusercontent.com/u/28634424?v=4",
   "bio": "Multi-Cloud Sales Engineer focusing on building AI enabled Infrastructure.",
@@ -20,7 +20,7 @@
   "followers": 41,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "counted_merges": [
     {
       "repo": "f5-sales-demo/xcsh",
@@ -64,15 +64,10 @@
     }
   ],
   "prev_rank": 344,
-  "prev_score": 69018.0,
+  "prev_score": 69019.0,
   "rank_delta": 0,
   "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 388,
-      "s": 69488.0
-    },
     {
       "d": "2026-11-29",
       "r": 381,
@@ -217,6 +212,11 @@
       "d": "2026-12-28",
       "r": 344,
       "s": 69019.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 344,
+      "s": 69020.0
     }
   ]
 }

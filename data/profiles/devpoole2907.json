@@ -2,16 +2,16 @@
   "username": "devpoole2907",
   "country": "",
   "primary_language": "Swift",
-  "total_pushes": 58857,
+  "total_pushes": 58859,
   "merged_prs": 10,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 3,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 391,
-  "activity": 58870,
-  "rank_score": 58870,
+  "active_days": 10,
+  "window_days": 392,
+  "activity": 58872,
+  "rank_score": 58872,
   "rank": 414,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 414,
   "prev_score": 58870.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 385,
-      "s": 69988.0
-    },
     {
       "d": "2026-11-29",
       "r": 378,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 414,
       "s": 58870.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 414,
+      "s": 58872.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "MaybeNotWrong",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 55571,
+  "total_pushes": 55572,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 391,
-  "activity": 55571,
-  "rank_score": 55571,
+  "active_days": 15,
+  "window_days": 392,
+  "activity": 55572,
+  "rank_score": 55572,
   "rank": 440,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 440,
   "prev_score": 55571.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 453,
-      "s": 61385.0
-    },
     {
       "d": "2026-11-29",
       "r": 446,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 440,
       "s": 55571.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 440,
+      "s": 55572.0
     }
   ]
 }

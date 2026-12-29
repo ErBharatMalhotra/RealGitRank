@@ -9,7 +9,7 @@
   "issue_comments": 1,
   "releases": 2,
   "active_days": 9,
-  "window_days": 391,
+  "window_days": 392,
   "activity": 28306,
   "rank_score": 28306,
   "rank": 861,
@@ -23,17 +23,12 @@
   "repos_total": 12,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 861,
   "prev_score": 28306.0,
   "rank_delta": 0,
   "score_delta": 0.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 832,
-      "s": 32504.0
-    },
     {
       "d": "2026-11-29",
       "r": 814,
@@ -176,6 +171,11 @@
     },
     {
       "d": "2026-12-28",
+      "r": 861,
+      "s": 28306.0
+    },
+    {
+      "d": "2026-12-29",
       "r": 861,
       "s": 28306.0
     }

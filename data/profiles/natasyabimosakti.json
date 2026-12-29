@@ -2,16 +2,16 @@
   "username": "natasyabimosakti",
   "country": "",
   "primary_language": "CSS",
-  "total_pushes": 206930,
+  "total_pushes": 206932,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 22,
-  "window_days": 391,
-  "activity": 206930,
-  "rank_score": 206930,
+  "active_days": 23,
+  "window_days": 392,
+  "activity": 206932,
+  "rank_score": 206932,
   "rank": 79,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 79,
-  "prev_score": 206926.0,
+  "prev_score": 206930.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 90,
-      "s": 206772.0
-    },
     {
       "d": "2026-11-29",
       "r": 89,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 79,
       "s": 206930.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 79,
+      "s": 206932.0
     }
   ]
 }

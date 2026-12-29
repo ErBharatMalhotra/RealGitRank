@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "C#",
   "total_pushes": 21682,
-  "merged_prs": 405,
+  "merged_prs": 407,
   "closed_issues": 197,
   "pr_reviews": 5,
-  "issue_comments": 3486,
+  "issue_comments": 3493,
   "releases": 12,
-  "active_days": 25,
-  "window_days": 391,
-  "activity": 25787,
-  "rank_score": 25787,
+  "active_days": 26,
+  "window_days": 392,
+  "activity": 25796,
+  "rank_score": 25796,
   "rank": 967,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 68,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "counted_merges": [
     {
       "repo": "the-omega-institute/trureturing",
@@ -40,7 +40,7 @@
     },
     {
       "repo": "the-omega-institute/omegammX",
-      "prs": 4
+      "prs": 5
     },
     {
       "repo": "ChronoAIProject/chrono-app-template",
@@ -55,18 +55,18 @@
       "prs": 2
     },
     {
-      "repo": "the-omega-institute/trureturing-harness-lean",
+      "repo": "the-omega-institute/omegalang",
       "prs": 2
     },
     {
-      "repo": "the-omega-institute/trureturing-harness-scribe",
+      "repo": "the-omega-institute/trureturing-harness-lean",
       "prs": 2
     }
   ],
   "prev_rank": 967,
-  "prev_score": 25771.0,
+  "prev_score": 25787.0,
   "rank_delta": 0,
-  "score_delta": 16.0,
+  "score_delta": 9.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -197,6 +197,11 @@
       "d": "2026-12-28",
       "r": 967,
       "s": 25787.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 967,
+      "s": 25796.0
     }
   ]
 }

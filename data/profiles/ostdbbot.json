@@ -3,15 +3,15 @@
   "country": "",
   "primary_language": "Unknown",
   "total_pushes": 26355,
-  "merged_prs": 49,
+  "merged_prs": 51,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 81,
   "releases": 0,
-  "active_days": 15,
-  "window_days": 391,
-  "activity": 26485,
-  "rank_score": 26485,
+  "active_days": 16,
+  "window_days": 392,
+  "activity": 26487,
+  "rank_score": 26487,
   "rank": 934,
   "avatar_url": "https://avatars.githubusercontent.com/u/320950988?u=046df7ca2010f796449434ca4468ca748044d201&v=4",
   "bio": "",
@@ -20,17 +20,17 @@
   "followers": 3,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "counted_merges": [
     {
       "repo": "OSTDB/soundtracks",
-      "prs": 7
+      "prs": 9
     }
   ],
   "prev_rank": 934,
-  "prev_score": 26484.0,
+  "prev_score": 26485.0,
   "rank_delta": 0,
-  "score_delta": 1.0,
+  "score_delta": 2.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -161,6 +161,11 @@
       "d": "2026-12-28",
       "r": 934,
       "s": 26485.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 934,
+      "s": 26487.0
     }
   ]
 }

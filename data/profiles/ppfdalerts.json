@@ -2,16 +2,16 @@
   "username": "ppfdalerts",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 107535,
+  "total_pushes": 107537,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 391,
-  "activity": 107535,
-  "rank_score": 107535,
+  "active_days": 17,
+  "window_days": 392,
+  "activity": 107537,
+  "rank_score": 107537,
   "rank": 202,
   "avatar_url": "https://avatars.githubusercontent.com/u/241382317?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 4,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 202,
   "prev_score": 107535.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 232,
-      "s": 107781.0
-    },
     {
       "d": "2026-11-29",
       "r": 227,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 202,
       "s": 107535.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 202,
+      "s": 107537.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "karmyshunde-sudo",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 68646,
+  "total_pushes": 68651,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 9,
-  "window_days": 391,
-  "activity": 68646,
-  "rank_score": 68646,
+  "active_days": 10,
+  "window_days": 392,
+  "activity": 68651,
+  "rank_score": 68651,
   "rank": 349,
   "avatar_url": "https://avatars.githubusercontent.com/u/225016779?u=242c3f6bd786b5163a2a2fe8749bbbaa4bb94069&v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 6,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 349,
   "prev_score": 68646.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 5.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 398,
-      "s": 68630.0
-    },
     {
       "d": "2026-11-29",
       "r": 391,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 349,
       "s": 68646.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 349,
+      "s": 68651.0
     }
   ]
 }

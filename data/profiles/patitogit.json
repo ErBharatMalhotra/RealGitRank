@@ -2,16 +2,16 @@
   "username": "patitogit",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 28612,
+  "total_pushes": 28613,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 15,
-  "window_days": 391,
-  "activity": 28612,
-  "rank_score": 28612,
+  "active_days": 16,
+  "window_days": 392,
+  "activity": 28613,
+  "rank_score": 28613,
   "rank": 851,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 4,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "prev_rank": 851,
-  "prev_score": 28610.0,
+  "prev_score": 28612.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 999,
-      "s": 28916.0
-    },
     {
       "d": "2026-11-29",
       "r": 979,
@@ -175,6 +170,11 @@
       "d": "2026-12-28",
       "r": 851,
       "s": 28612.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 851,
+      "s": 28613.0
     }
   ]
 }

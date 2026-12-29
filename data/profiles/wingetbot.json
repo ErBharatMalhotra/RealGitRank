@@ -6,12 +6,12 @@
   "merged_prs": 627,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 39284,
+  "issue_comments": 39283,
   "releases": 0,
   "active_days": 12,
-  "window_days": 391,
-  "activity": 51771,
-  "rank_score": 51771,
+  "window_days": 392,
+  "activity": 51770,
+  "rank_score": 51770,
   "rank": 469,
   "avatar_url": "https://avatars.githubusercontent.com/u/63816999?u=cc3b2bedce4d945a17501b89b573afcccde78aa7&v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 103,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "counted_merges": [
     {
       "repo": "microsoft/winget-pkgs",
@@ -28,15 +28,10 @@
     }
   ],
   "prev_rank": 469,
-  "prev_score": 51766.0,
+  "prev_score": 51771.0,
   "rank_delta": 0,
-  "score_delta": 5.0,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-11-28",
-      "r": 405,
-      "s": 67624.0
-    },
     {
       "d": "2026-11-29",
       "r": 398,
@@ -181,6 +176,11 @@
       "d": "2026-12-28",
       "r": 469,
       "s": 51771.0
+    },
+    {
+      "d": "2026-12-29",
+      "r": 469,
+      "s": 51770.0
     }
   ]
 }
