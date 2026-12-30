@@ -9,7 +9,7 @@
   "issue_comments": 8,
   "releases": 0,
   "active_days": 3,
-  "window_days": 392,
+  "window_days": 393,
   "activity": 26591,
   "rank_score": 26591,
   "rank": 931,
@@ -20,7 +20,7 @@
   "followers": 7,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-28",
+  "window_end": "2026-12-29",
   "counted_merges": [
     {
       "repo": "50thycal/3d_print_lab",
@@ -164,6 +164,11 @@
     },
     {
       "d": "2026-12-29",
+      "r": 931,
+      "s": 26591.0
+    },
+    {
+      "d": "2026-12-30",
       "r": 931,
       "s": 26591.0
     }

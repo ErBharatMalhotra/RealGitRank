@@ -2,16 +2,16 @@
   "username": "Jopilot83",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 192110,
+  "total_pushes": 192116,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 22,
-  "window_days": 392,
-  "activity": 192110,
-  "rank_score": 192110,
+  "active_days": 23,
+  "window_days": 393,
+  "activity": 192116,
+  "rank_score": 192116,
   "rank": 87,
   "avatar_url": "https://avatars.githubusercontent.com/u/246770584?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-28",
+  "window_end": "2026-12-29",
   "prev_rank": 87,
-  "prev_score": 192107.0,
+  "prev_score": 192110.0,
   "rank_delta": 0,
-  "score_delta": 3.0,
+  "score_delta": 6.0,
   "history": [
-    {
-      "d": "2026-11-29",
-      "r": 96,
-      "s": 193098.0
-    },
     {
       "d": "2026-11-30",
       "r": 96,
@@ -175,6 +170,11 @@
       "d": "2026-12-29",
       "r": 87,
       "s": 192110.0
+    },
+    {
+      "d": "2026-12-30",
+      "r": 87,
+      "s": 192116.0
     }
   ]
 }
