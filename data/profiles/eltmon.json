@@ -2,16 +2,16 @@
   "username": "eltmon",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 24249,
+  "total_pushes": 24250,
   "merged_prs": 84,
-  "closed_issues": 248,
-  "pr_reviews": 14,
-  "issue_comments": 1043,
+  "closed_issues": 250,
+  "pr_reviews": 15,
+  "issue_comments": 1045,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 393,
-  "activity": 25638,
-  "rank_score": 25638,
+  "active_days": 14,
+  "window_days": 394,
+  "activity": 25644,
+  "rank_score": 25644,
   "rank": 973,
   "avatar_url": "https://avatars.githubusercontent.com/u/678719?u=14223ca34c09ce6dbe4a20914c5ded3b54045ab1&v=4",
   "bio": "",
@@ -20,7 +20,7 @@
   "followers": 15,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-30",
   "counted_merges": [
     {
       "repo": "eltmon/overdeck",
@@ -32,9 +32,9 @@
     }
   ],
   "prev_rank": 973,
-  "prev_score": 25631.0,
+  "prev_score": 25638.0,
   "rank_delta": 0,
-  "score_delta": 7.0,
+  "score_delta": 6.0,
   "history": [
     {
       "d": "2026-12-03",
@@ -175,6 +175,11 @@
       "d": "2026-12-30",
       "r": 973,
       "s": 25638.0
+    },
+    {
+      "d": "2026-12-31",
+      "r": 973,
+      "s": 25644.0
     }
   ]
 }

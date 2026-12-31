@@ -2,16 +2,16 @@
   "username": "gaston1799",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 1254383,
+  "total_pushes": 1254389,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 3,
-  "active_days": 9,
-  "window_days": 393,
-  "activity": 1254386,
-  "rank_score": 1254386,
+  "active_days": 10,
+  "window_days": 394,
+  "activity": 1254392,
+  "rank_score": 1254392,
   "rank": 3,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 11,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-30",
   "prev_rank": 3,
-  "prev_score": 1254382.0,
+  "prev_score": 1254386.0,
   "rank_delta": 0,
-  "score_delta": 4.0,
+  "score_delta": 6.0,
   "history": [
-    {
-      "d": "2026-11-30",
-      "r": 3,
-      "s": 1298479.0
-    },
     {
       "d": "2026-12-01",
       "r": 3,
@@ -175,6 +170,11 @@
       "d": "2026-12-30",
       "r": 3,
       "s": 1254386.0
+    },
+    {
+      "d": "2026-12-31",
+      "r": 3,
+      "s": 1254392.0
     }
   ]
 }

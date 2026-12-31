@@ -2,16 +2,16 @@
   "username": "Andrejewild",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 177916,
+  "total_pushes": 177918,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 393,
-  "activity": 177916,
-  "rank_score": 177916,
+  "active_days": 15,
+  "window_days": 394,
+  "activity": 177918,
+  "rank_score": 177918,
   "rank": 99,
   "avatar_url": "https://avatars.githubusercontent.com/u/97738504?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 0,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-30",
   "prev_rank": 99,
-  "prev_score": 177914.0,
+  "prev_score": 177916.0,
   "rank_delta": 0,
   "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-11-30",
-      "r": 120,
-      "s": 177878.0
-    },
     {
       "d": "2026-12-01",
       "r": 120,
@@ -175,6 +170,11 @@
       "d": "2026-12-30",
       "r": 99,
       "s": 177916.0
+    },
+    {
+      "d": "2026-12-31",
+      "r": 99,
+      "s": 177918.0
     }
   ]
 }

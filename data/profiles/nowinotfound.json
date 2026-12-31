@@ -9,7 +9,7 @@
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 393,
+  "window_days": 394,
   "activity": 48899,
   "rank_score": 48899,
   "rank": 492,
@@ -19,17 +19,12 @@
   "location": "",
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-29",
-  "prev_rank": 491,
+  "window_end": "2026-12-30",
+  "prev_rank": 492,
   "prev_score": 48899.0,
-  "rank_delta": -1,
+  "rank_delta": 0,
   "score_delta": 0.0,
   "history": [
-    {
-      "d": "2026-11-30",
-      "r": 377,
-      "s": 70254.0
-    },
     {
       "d": "2026-12-01",
       "r": 377,
@@ -172,6 +167,11 @@
     },
     {
       "d": "2026-12-30",
+      "r": 492,
+      "s": 48899.0
+    },
+    {
+      "d": "2026-12-31",
       "r": 492,
       "s": 48899.0
     }
