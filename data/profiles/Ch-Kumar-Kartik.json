@@ -2,16 +2,16 @@
   "username": "Ch-Kumar-Kartik",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 95274,
+  "total_pushes": 95275,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 21,
-  "window_days": 394,
-  "activity": 95274,
-  "rank_score": 95274,
+  "active_days": 22,
+  "window_days": 395,
+  "activity": 95275,
+  "rank_score": 95275,
   "rank": 233,
   "avatar_url": "",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 42,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "prev_rank": 233,
   "prev_score": 95274.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": 1.0,
   "history": [
-    {
-      "d": "2026-12-01",
-      "r": 263,
-      "s": 95213.0
-    },
     {
       "d": "2026-12-03",
       "r": 234,
@@ -175,6 +170,11 @@
       "d": "2026-12-31",
       "r": 233,
       "s": 95274.0
+    },
+    {
+      "d": "2027-01-01",
+      "r": 233,
+      "s": 95275.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "archlinux-github",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 65374,
+  "total_pushes": 65384,
   "merged_prs": 6,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 25,
-  "window_days": 394,
-  "activity": 65380,
-  "rank_score": 65380,
+  "active_days": 26,
+  "window_days": 395,
+  "activity": 65390,
+  "rank_score": 65390,
   "rank": 366,
   "avatar_url": "https://avatars.githubusercontent.com/u/65091038?u=054fa3bf75af3555135683faf5d9c1f9f2afdf09&v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 32,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "prev_rank": 366,
-  "prev_score": 65374.0,
+  "prev_score": 65380.0,
   "rank_delta": 0,
-  "score_delta": 6.0,
+  "score_delta": 10.0,
   "history": [
-    {
-      "d": "2026-12-01",
-      "r": 357,
-      "s": 72314.0
-    },
     {
       "d": "2026-12-03",
       "r": 366,
@@ -175,6 +170,11 @@
       "d": "2026-12-31",
       "r": 366,
       "s": 65380.0
+    },
+    {
+      "d": "2027-01-01",
+      "r": 366,
+      "s": 65390.0
     }
   ]
 }

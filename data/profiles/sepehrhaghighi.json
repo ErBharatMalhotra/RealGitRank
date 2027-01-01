@@ -2,16 +2,16 @@
   "username": "sepehrhaghighi",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 113163,
+  "total_pushes": 113166,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 22,
-  "window_days": 394,
-  "activity": 113163,
-  "rank_score": 113163,
+  "active_days": 23,
+  "window_days": 395,
+  "activity": 113166,
+  "rank_score": 113166,
   "rank": 191,
   "avatar_url": "https://avatars.githubusercontent.com/u/42601182?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 2,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "prev_rank": 191,
-  "prev_score": 113161.0,
+  "prev_score": 113163.0,
   "rank_delta": 0,
-  "score_delta": 2.0,
+  "score_delta": 3.0,
   "history": [
-    {
-      "d": "2026-12-01",
-      "r": 210,
-      "s": 113020.0
-    },
     {
       "d": "2026-12-03",
       "r": 190,
@@ -175,6 +170,11 @@
       "d": "2026-12-31",
       "r": 191,
       "s": 113163.0
+    },
+    {
+      "d": "2027-01-01",
+      "r": 191,
+      "s": 113166.0
     }
   ]
 }

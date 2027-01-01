@@ -2,16 +2,16 @@
   "username": "nocastle1-afk",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 265920,
+  "total_pushes": 265926,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 25,
-  "window_days": 394,
-  "activity": 265920,
-  "rank_score": 265920,
+  "active_days": 26,
+  "window_days": 395,
+  "activity": 265926,
+  "rank_score": 265926,
   "rank": 54,
   "avatar_url": "https://avatars.githubusercontent.com/u/225675223?v=4",
   "bio": "",
@@ -20,17 +20,12 @@
   "followers": 1,
   "score_version": "v3-activity",
   "window_start": "2025-12-01",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "prev_rank": 54,
-  "prev_score": 265910.0,
+  "prev_score": 265920.0,
   "rank_delta": 0,
-  "score_delta": 10.0,
+  "score_delta": 6.0,
   "history": [
-    {
-      "d": "2026-12-01",
-      "r": 47,
-      "s": 317023.0
-    },
     {
       "d": "2026-12-03",
       "r": 54,
@@ -175,6 +170,11 @@
       "d": "2026-12-31",
       "r": 54,
       "s": 265920.0
+    },
+    {
+      "d": "2027-01-01",
+      "r": 54,
+      "s": 265926.0
     }
   ]
 }
