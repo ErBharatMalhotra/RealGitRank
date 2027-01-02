@@ -2,73 +2,30 @@
   "username": "EliSchleifer",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 4485,
-  "merged_prs": 31064,
+  "total_pushes": 4466,
+  "merged_prs": 25450,
   "closed_issues": 0,
-  "pr_reviews": 6,
-  "issue_comments": 30640,
+  "pr_reviews": 5,
+  "issue_comments": 26212,
   "releases": 2,
-  "active_days": 21,
-  "window_days": 395,
-  "activity": 66197,
-  "rank_score": 66197,
-  "rank": 361,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 56135,
+  "rank_score": 56135,
+  "rank": 386,
   "avatar_url": "https://avatars.githubusercontent.com/u/1265982?v=4",
   "bio": "",
   "company": "trunk.io",
   "location": "",
   "followers": 244,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "counted_merges": [
-    {
-      "repo": "merge-demo/mergequeue-bazel",
-      "prs": 41
-    },
-    {
-      "repo": "merge-demo/mergequeue-turborepo",
-      "prs": 31
-    },
-    {
-      "repo": "merge-demo/mergequeue-st",
-      "prs": 25
-    },
-    {
-      "repo": "merge-demo/mergequeue",
-      "prs": 13
-    },
-    {
-      "repo": "trunk-io/flake-farm-staging",
-      "prs": 11
-    },
-    {
-      "repo": "merge-demo/mergequeue-github",
-      "prs": 8
-    },
-    {
-      "repo": "merge-demo/mergequeue-buck",
-      "prs": 4
-    },
-    {
-      "repo": "merge-demo/mergequeue-nx",
-      "prs": 4
-    },
-    {
-      "repo": "trunk-io/docs2",
-      "prs": 1
-    }
-  ],
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 361,
-  "prev_score": 66196.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 66197.0,
+  "rank_delta": -25,
+  "score_delta": -10062.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 361,
-      "s": 65917.0
-    },
     {
       "d": "2026-12-04",
       "r": 361,
@@ -213,6 +170,11 @@
       "d": "2027-01-01",
       "r": 361,
       "s": 66197.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 386,
+      "s": 56135.0
     }
   ]
 }

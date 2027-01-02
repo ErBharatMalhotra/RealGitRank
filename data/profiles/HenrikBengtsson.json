@@ -2,35 +2,30 @@
   "username": "HenrikBengtsson",
   "country": "",
   "primary_language": "R",
-  "total_pushes": 102408,
-  "merged_prs": 5,
-  "closed_issues": 18,
-  "pr_reviews": 6,
-  "issue_comments": 76,
+  "total_pushes": 86927,
+  "merged_prs": 4,
+  "closed_issues": 13,
+  "pr_reviews": 3,
+  "issue_comments": 56,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 395,
-  "activity": 102513,
-  "rank_score": 102513,
-  "rank": 213,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 87003,
+  "rank_score": 87003,
+  "rank": 229,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 895,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 213,
   "prev_score": 102513.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -16,
+  "score_delta": -15510.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 213,
-      "s": 102478.0
-    },
     {
       "d": "2026-12-04",
       "r": 213,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 213,
       "s": 102513.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 229,
+      "s": 87003.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "monrapps",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 27101,
+  "total_pushes": 25712,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 27101,
-  "rank_score": 27101,
-  "rank": 912,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 25712,
+  "rank_score": 25712,
+  "rank": 860,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 23,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 912,
   "prev_score": 27101.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 52,
+  "score_delta": -1389.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 911,
-      "s": 27100.0
-    },
     {
       "d": "2026-12-04",
       "r": 911,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 912,
       "s": 27101.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 860,
+      "s": 25712.0
     }
   ]
 }

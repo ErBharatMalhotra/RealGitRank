@@ -2,35 +2,30 @@
   "username": "atesliasiaykiri-cyber",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 110553,
+  "total_pushes": 91805,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 110553,
-  "rank_score": 110553,
-  "rank": 198,
+  "window_days": 366,
+  "activity": 91805,
+  "rank_score": 91805,
+  "rank": 216,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 198,
   "prev_score": 110553.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -18,
+  "score_delta": -18748.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 198,
-      "s": 110553.0
-    },
     {
       "d": "2026-12-04",
       "r": 198,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 198,
       "s": 110553.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 216,
+      "s": 91805.0
     }
   ]
 }

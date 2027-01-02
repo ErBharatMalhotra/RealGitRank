@@ -1,0 +1,31 @@
+{
+  "username": "mattlorimer",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 22531,
+  "merged_prs": 0,
+  "closed_issues": 3,
+  "pr_reviews": 1,
+  "issue_comments": 2,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 22537,
+  "rank_score": 22537,
+  "rank": 987,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 35,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 987,
+      "s": 22537.0
+    }
+  ]
+}

@@ -2,35 +2,30 @@
   "username": "nicoc2025",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 27443,
+  "total_pushes": 27442,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 27443,
-  "rank_score": 27443,
-  "rank": 891,
+  "window_days": 366,
+  "activity": 27442,
+  "rank_score": 27442,
+  "rank": 788,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 891,
   "prev_score": 27443.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 103,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 891,
-      "s": 27443.0
-    },
     {
       "d": "2026-12-04",
       "r": 891,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 891,
       "s": 27443.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 788,
+      "s": 27442.0
     }
   ]
 }

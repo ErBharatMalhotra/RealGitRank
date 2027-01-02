@@ -2,35 +2,30 @@
   "username": "nyf-smartlab",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 74044,
+  "total_pushes": 74042,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 74044,
-  "rank_score": 74044,
-  "rank": 319,
+  "window_days": 366,
+  "activity": 74042,
+  "rank_score": 74042,
+  "rank": 269,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 319,
   "prev_score": 74044.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 50,
+  "score_delta": -2.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 319,
-      "s": 74044.0
-    },
     {
       "d": "2026-12-04",
       "r": 319,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 319,
       "s": 74044.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 269,
+      "s": 74042.0
     }
   ]
 }

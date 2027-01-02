@@ -2,35 +2,30 @@
   "username": "Berry-Dingle",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 26472,
+  "total_pushes": 26474,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 3,
   "releases": 1,
-  "active_days": 19,
-  "window_days": 395,
-  "activity": 26476,
-  "rank_score": 26476,
-  "rank": 935,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 26478,
+  "rank_score": 26478,
+  "rank": 826,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "prev_rank": 936,
-  "prev_score": 26473.0,
-  "rank_delta": 1,
-  "score_delta": 3.0,
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "prev_rank": 935,
+  "prev_score": 26476.0,
+  "rank_delta": 109,
+  "score_delta": 2.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 935,
-      "s": 26444.0
-    },
     {
       "d": "2026-12-04",
       "r": 935,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 935,
       "s": 26476.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 826,
+      "s": 26478.0
     }
   ]
 }

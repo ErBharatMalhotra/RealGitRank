@@ -2,35 +2,30 @@
   "username": "Raraaimupp",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 37830,
+  "total_pushes": 36645,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 395,
-  "activity": 37830,
-  "rank_score": 37830,
-  "rank": 625,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 36645,
+  "rank_score": 36645,
+  "rank": 574,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 625,
   "prev_score": 37830.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 51,
+  "score_delta": -1185.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 625,
-      "s": 37828.0
-    },
     {
       "d": "2026-12-04",
       "r": 625,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 625,
       "s": 37830.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 574,
+      "s": 36645.0
     }
   ]
 }

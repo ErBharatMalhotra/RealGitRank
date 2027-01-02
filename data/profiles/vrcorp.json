@@ -2,35 +2,30 @@
   "username": "vrcorp",
   "country": "",
   "primary_language": "Kotlin",
-  "total_pushes": 396342,
+  "total_pushes": 307715,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 396342,
-  "rank_score": 396342,
-  "rank": 26,
+  "window_days": 366,
+  "activity": 307715,
+  "rank_score": 307715,
+  "rank": 38,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 26,
   "prev_score": 396342.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -12,
+  "score_delta": -88627.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 26,
-      "s": 396342.0
-    },
     {
       "d": "2026-12-04",
       "r": 26,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 26,
       "s": 396342.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 38,
+      "s": 307715.0
     }
   ]
 }

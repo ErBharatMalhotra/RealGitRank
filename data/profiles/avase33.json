@@ -2,35 +2,30 @@
   "username": "avase33",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 38672,
+  "total_pushes": 38671,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 38672,
-  "rank_score": 38672,
-  "rank": 611,
+  "window_days": 366,
+  "activity": 38671,
+  "rank_score": 38671,
+  "rank": 546,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 611,
   "prev_score": 38672.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 65,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 609,
-      "s": 38672.0
-    },
     {
       "d": "2026-12-04",
       "r": 609,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 611,
       "s": 38672.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 546,
+      "s": 38671.0
     }
   ]
 }

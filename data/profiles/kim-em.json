@@ -1,0 +1,31 @@
+{
+  "username": "kim-em",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 14207,
+  "merged_prs": 1479,
+  "closed_issues": 966,
+  "pr_reviews": 1129,
+  "issue_comments": 4010,
+  "releases": 1236,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 23027,
+  "rank_score": 23027,
+  "rank": 972,
+  "avatar_url": "https://avatars.githubusercontent.com/u/477956?u=b0eae48895c773e3f90d1583d0d1cc9d52787b11&v=4",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 678,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 972,
+      "s": 23027.0
+    }
+  ]
+}

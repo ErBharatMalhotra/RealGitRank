@@ -2,35 +2,30 @@
   "username": "mkarmark",
   "country": "",
   "primary_language": "TypeSpec",
-  "total_pushes": 373658,
+  "total_pushes": 317349,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 26,
-  "window_days": 395,
-  "activity": 373658,
-  "rank_score": 373658,
-  "rank": 32,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 317349,
+  "rank_score": 317349,
+  "rank": 35,
   "avatar_url": "https://avatars.githubusercontent.com/u/16675675?u=c59c64d9c3134789945d9d04419f59103936f5e6&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 18,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 32,
-  "prev_score": 373653.0,
-  "rank_delta": 0,
-  "score_delta": 5.0,
+  "prev_score": 373658.0,
+  "rank_delta": -3,
+  "score_delta": -56309.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 32,
-      "s": 373477.0
-    },
     {
       "d": "2026-12-04",
       "r": 32,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 32,
       "s": 373658.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 35,
+      "s": 317349.0
     }
   ]
 }

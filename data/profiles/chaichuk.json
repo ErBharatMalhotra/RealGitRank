@@ -1,0 +1,31 @@
+{
+  "username": "chaichuk",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 23734,
+  "merged_prs": 6,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 19,
+  "releases": 3,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 23762,
+  "rank_score": 23762,
+  "rank": 943,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 4,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 943,
+      "s": 23762.0
+    }
+  ]
+}

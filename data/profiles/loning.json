@@ -2,77 +2,36 @@
   "username": "loning",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 21685,
-  "merged_prs": 414,
-  "closed_issues": 199,
+  "total_pushes": 21592,
+  "merged_prs": 419,
+  "closed_issues": 204,
   "pr_reviews": 5,
-  "issue_comments": 3519,
+  "issue_comments": 3563,
   "releases": 12,
-  "active_days": 29,
-  "window_days": 395,
-  "activity": 25834,
-  "rank_score": 25834,
-  "rank": 964,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 25795,
+  "rank_score": 25795,
+  "rank": 857,
   "avatar_url": "https://avatars.githubusercontent.com/u/1593871?u=a16811dc69d105cf318de7e774baaeba07d9977b&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 68,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "counted_merges": [
     {
-      "repo": "the-omega-institute/trureturing",
-      "prs": 22
-    },
-    {
       "repo": "the-omega-institute/trureturing-books",
-      "prs": 22
-    },
-    {
-      "repo": "the-omega-institute/trureturing-experiments",
-      "prs": 17
-    },
-    {
-      "repo": "the-omega-institute/lean4human",
-      "prs": 7
-    },
-    {
-      "repo": "the-omega-institute/omegammX",
-      "prs": 6
-    },
-    {
-      "repo": "ChronoAIProject/chrono-app-template",
-      "prs": 2
-    },
-    {
-      "repo": "ChronoAIProject/chrono-metaverse",
-      "prs": 2
-    },
-    {
-      "repo": "chrono-harness/chrono-harness-judge-workflow",
-      "prs": 2
-    },
-    {
-      "repo": "the-omega-institute/lean4human-agent-skills",
-      "prs": 2
-    },
-    {
-      "repo": "the-omega-institute/omegalang",
       "prs": 2
     }
   ],
   "prev_rank": 964,
-  "prev_score": 25821.0,
-  "rank_delta": 0,
-  "score_delta": 13.0,
+  "prev_score": 25834.0,
+  "rank_delta": 107,
+  "score_delta": -39.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 987,
-      "s": 25221.0
-    },
     {
       "d": "2026-12-04",
       "r": 986,
@@ -217,6 +176,11 @@
       "d": "2027-01-01",
       "r": 964,
       "s": 25834.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 857,
+      "s": 25795.0
     }
   ]
 }

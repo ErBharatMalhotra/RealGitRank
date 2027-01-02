@@ -2,35 +2,30 @@
   "username": "TheCatPerson",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 31269,
+  "total_pushes": 26429,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 395,
-  "activity": 31269,
-  "rank_score": 31269,
-  "rank": 771,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 26429,
+  "rank_score": 26429,
+  "rank": 827,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 771,
-  "prev_score": 31268.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 31269.0,
+  "rank_delta": -56,
+  "score_delta": -4840.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 771,
-      "s": 31251.0
-    },
     {
       "d": "2026-12-04",
       "r": 771,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 771,
       "s": 31269.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 827,
+      "s": 26429.0
     }
   ]
 }

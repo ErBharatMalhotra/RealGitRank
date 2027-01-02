@@ -2,35 +2,30 @@
   "username": "Elunard",
   "country": "",
   "primary_language": "DIGITAL Command Language",
-  "total_pushes": 131558,
+  "total_pushes": 102064,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 131558,
-  "rank_score": 131558,
-  "rank": 160,
+  "window_days": 366,
+  "activity": 102064,
+  "rank_score": 102064,
+  "rank": 192,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 160,
   "prev_score": 131558.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -32,
+  "score_delta": -29494.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 160,
-      "s": 131558.0
-    },
     {
       "d": "2026-12-04",
       "r": 160,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 160,
       "s": 131558.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 192,
+      "s": 102064.0
     }
   ]
 }

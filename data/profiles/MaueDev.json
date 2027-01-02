@@ -2,35 +2,30 @@
   "username": "MaueDev",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 57877,
+  "total_pushes": 57242,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 57877,
-  "rank_score": 57877,
-  "rank": 423,
+  "window_days": 366,
+  "activity": 57242,
+  "rank_score": 57242,
+  "rank": 378,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 56,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 423,
   "prev_score": 57877.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 45,
+  "score_delta": -635.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 423,
-      "s": 57877.0
-    },
     {
       "d": "2026-12-04",
       "r": 423,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 423,
       "s": 57877.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 378,
+      "s": 57242.0
     }
   ]
 }

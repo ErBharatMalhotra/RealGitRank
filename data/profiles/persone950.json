@@ -2,35 +2,30 @@
   "username": "persone950",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 32303,
+  "total_pushes": 32239,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 32303,
-  "rank_score": 32303,
-  "rank": 742,
+  "window_days": 366,
+  "activity": 32239,
+  "rank_score": 32239,
+  "rank": 669,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "prev_rank": 741,
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "prev_rank": 742,
   "prev_score": 32303.0,
-  "rank_delta": -1,
-  "score_delta": 0.0,
+  "rank_delta": 73,
+  "score_delta": -64.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 741,
-      "s": 32303.0
-    },
     {
       "d": "2026-12-04",
       "r": 741,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 742,
       "s": 32303.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 669,
+      "s": 32239.0
     }
   ]
 }

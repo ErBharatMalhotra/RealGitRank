@@ -2,35 +2,30 @@
   "username": "krishnagupta7880",
   "country": "",
   "primary_language": "CSS",
-  "total_pushes": 241778,
+  "total_pushes": 182448,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 241778,
-  "rank_score": 241778,
-  "rank": 65,
+  "window_days": 366,
+  "activity": 182448,
+  "rank_score": 182448,
+  "rank": 83,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 65,
   "prev_score": 241778.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -18,
+  "score_delta": -59330.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 65,
-      "s": 241778.0
-    },
     {
       "d": "2026-12-04",
       "r": 65,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 65,
       "s": 241778.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 83,
+      "s": 182448.0
     }
   ]
 }

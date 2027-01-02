@@ -2,41 +2,36 @@
   "username": "wingetbot",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 11860,
-  "merged_prs": 629,
+  "total_pushes": 9952,
+  "merged_prs": 462,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 39293,
+  "issue_comments": 28539,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 395,
-  "activity": 51782,
-  "rank_score": 51782,
-  "rank": 469,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 38953,
+  "rank_score": 38953,
+  "rank": 541,
   "avatar_url": "https://avatars.githubusercontent.com/u/63816999?u=cc3b2bedce4d945a17501b89b573afcccde78aa7&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 103,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "counted_merges": [
     {
       "repo": "microsoft/winget-pkgs",
-      "prs": 7
+      "prs": 1
     }
   ],
   "prev_rank": 469,
   "prev_score": 51782.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -72,
+  "score_delta": -12829.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 472,
-      "s": 51685.0
-    },
     {
       "d": "2026-12-04",
       "r": 472,
@@ -181,6 +176,11 @@
       "d": "2027-01-01",
       "r": 469,
       "s": 51782.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 541,
+      "s": 38953.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "defipatriot",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 56676,
+  "total_pushes": 56615,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 27,
-  "window_days": 395,
-  "activity": 56676,
-  "rank_score": 56676,
-  "rank": 431,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 56615,
+  "rank_score": 56615,
+  "rank": 380,
   "avatar_url": "https://avatars.githubusercontent.com/u/224206901?u=db7b3fdeb52f882811e8111ad6a4b03ab8857c01&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 13,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 431,
-  "prev_score": 56661.0,
-  "rank_delta": 0,
-  "score_delta": 15.0,
+  "prev_score": 56676.0,
+  "rank_delta": 51,
+  "score_delta": -61.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 432,
-      "s": 56374.0
-    },
     {
       "d": "2026-12-04",
       "r": 432,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 431,
       "s": 56676.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 380,
+      "s": 56615.0
     }
   ]
 }

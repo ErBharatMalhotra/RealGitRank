@@ -1,64 +1,63 @@
 {
-  "generated_at": "2027-01-01T09:36:04.931176+00:00",
+  "generated_at": "2027-01-02T09:01:56.633740+00:00",
   "score_version": "v3-activity",
-  "window_days": 395,
+  "window_days": 366,
   "window_months": 13,
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "users": 50000,
   "users_detailed": 50000,
-  "users_total": 20912080,
-  "users_ranked": 20912080,
+  "users_total": 19776391,
+  "users_ranked": 19776391,
   "source": {
     "days_measured": 30,
     "days_in_window": 30,
-    "hourly_files": 719,
-    "events": 3752908,
-    "bot_events": 1100582,
-    "bot_share_pct": 29.3,
-    "events_per_day": 125097.0,
-    "ci_pushes": 211868,
-    "missing_hours": 1
+    "hourly_files": 720,
+    "events": 3856589,
+    "bot_events": 1145165,
+    "bot_share_pct": 29.7,
+    "events_per_day": 128553.0,
+    "ci_pushes": 232591
   },
   "signals": {
     "total_pushes": {
       "label": "Pushes",
-      "observed": 49956,
+      "observed": 49963,
       "pct": 99.9
     },
     "merged_prs": {
       "label": "Merged pull requests",
-      "observed": 17279,
-      "pct": 34.6
+      "observed": 16167,
+      "pct": 32.3
     },
     "closed_issues": {
       "label": "Closed issues",
-      "observed": 12135,
-      "pct": 24.3
+      "observed": 11208,
+      "pct": 22.4
     },
     "pr_reviews": {
       "label": "Pull request reviews",
-      "observed": 10761,
-      "pct": 21.5
+      "observed": 9910,
+      "pct": 19.8
     },
     "issue_comments": {
       "label": "Issue comments",
-      "observed": 15678,
-      "pct": 31.4
+      "observed": 14616,
+      "pct": 29.2
     },
     "releases": {
       "label": "Releases",
-      "observed": 8483,
-      "pct": 17.0
+      "observed": 7779,
+      "pct": 15.6
     }
   },
   "country": {
-    "known": 1719,
-    "pct": 3.4
+    "known": 1584,
+    "pct": 3.2
   },
   "language": {
-    "known": 1626,
-    "pct": 3.3
+    "known": 1619,
+    "pct": 3.2
   },
   "validation": {
     "method": "event-level: GitHub PR API merged_at + merged_by",

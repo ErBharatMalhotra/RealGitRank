@@ -2,35 +2,30 @@
   "username": "sentientwaffle",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 549418,
-  "merged_prs": 11,
+  "total_pushes": 448003,
+  "merged_prs": 9,
   "closed_issues": 0,
   "pr_reviews": 31,
   "issue_comments": 5,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 549465,
-  "rank_score": 549465,
-  "rank": 14,
+  "window_days": 366,
+  "activity": 448048,
+  "rank_score": 448048,
+  "rank": 18,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 171,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 14,
   "prev_score": 549465.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -4,
+  "score_delta": -101417.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 14,
-      "s": 549465.0
-    },
     {
       "d": "2026-12-04",
       "r": 14,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 14,
       "s": 549465.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 18,
+      "s": 448048.0
     }
   ]
 }

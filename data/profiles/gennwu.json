@@ -2,35 +2,30 @@
   "username": "gennwu",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 34090,
+  "total_pushes": 26581,
   "merged_prs": 2,
   "closed_issues": 1,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 34093,
-  "rank_score": 34093,
-  "rank": 701,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 26584,
+  "rank_score": 26584,
+  "rank": 821,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 701,
   "prev_score": 34093.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -120,
+  "score_delta": -7509.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 701,
-      "s": 34092.0
-    },
     {
       "d": "2026-12-04",
       "r": 701,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 701,
       "s": 34093.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 821,
+      "s": 26584.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "9851392751",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 28935,
+  "total_pushes": 24430,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 28935,
-  "rank_score": 28935,
-  "rank": 842,
+  "window_days": 366,
+  "activity": 24430,
+  "rank_score": 24430,
+  "rank": 909,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 842,
   "prev_score": 28935.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -67,
+  "score_delta": -4505.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 842,
-      "s": 28935.0
-    },
     {
       "d": "2026-12-04",
       "r": 842,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 842,
       "s": 28935.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 909,
+      "s": 24430.0
     }
   ]
 }

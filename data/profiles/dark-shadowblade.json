@@ -2,35 +2,30 @@
   "username": "dark-shadowblade",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 29201,
+  "total_pushes": 29187,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 29201,
-  "rank_score": 29201,
-  "rank": 836,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 29187,
+  "rank_score": 29187,
+  "rank": 742,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 836,
   "prev_score": 29201.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 94,
+  "score_delta": -14.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 836,
-      "s": 29200.0
-    },
     {
       "d": "2026-12-04",
       "r": 836,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 836,
       "s": 29201.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 742,
+      "s": 29187.0
     }
   ]
 }

@@ -2,16 +2,16 @@
   "username": "rizkianandageo",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 46046,
+  "total_pushes": 40396,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 46046,
-  "rank_score": 46046,
+  "window_days": 366,
+  "activity": 40396,
+  "rank_score": 40396,
   "rank": 527,
   "avatar_url": "",
   "bio": "",
@@ -19,18 +19,13 @@
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 527,
   "prev_score": 46046.0,
   "rank_delta": 0,
-  "score_delta": 0.0,
+  "score_delta": -5650.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 527,
-      "s": 46046.0
-    },
     {
       "d": "2026-12-04",
       "r": 527,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 527,
       "s": 46046.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 527,
+      "s": 40396.0
     }
   ]
 }

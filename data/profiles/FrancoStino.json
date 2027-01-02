@@ -2,35 +2,30 @@
   "username": "FrancoStino",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 18334,
-  "merged_prs": 4792,
-  "closed_issues": 2959,
-  "pr_reviews": 4778,
-  "issue_comments": 4916,
-  "releases": 59,
+  "total_pushes": 12275,
+  "merged_prs": 3927,
+  "closed_issues": 2142,
+  "pr_reviews": 2891,
+  "issue_comments": 4044,
+  "releases": 60,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 35838,
-  "rank_score": 35838,
-  "rank": 652,
+  "window_days": 366,
+  "activity": 25339,
+  "rank_score": 25339,
+  "rank": 876,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 17,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 652,
-  "prev_score": 35839.0,
-  "rank_delta": 0,
-  "score_delta": -1.0,
+  "prev_score": 35838.0,
+  "rank_delta": -224,
+  "score_delta": -10499.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 652,
-      "s": 35838.0
-    },
     {
       "d": "2026-12-04",
       "r": 652,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 652,
       "s": 35838.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 876,
+      "s": 25339.0
     }
   ]
 }

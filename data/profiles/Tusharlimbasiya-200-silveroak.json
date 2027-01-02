@@ -2,35 +2,30 @@
   "username": "Tusharlimbasiya-200-silveroak",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 120139,
+  "total_pushes": 120177,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 4,
-  "window_days": 395,
-  "activity": 120139,
-  "rank_score": 120139,
-  "rank": 180,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 120177,
+  "rank_score": 120177,
+  "rank": 159,
   "avatar_url": "https://avatars.githubusercontent.com/u/108277604?u=0e3e49155c878dc2091886a2ec6950b798e3a2fd&v=4",
   "bio": "Python Develoeper",
   "company": "",
   "location": "",
   "followers": 5,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 180,
   "prev_score": 120139.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 21,
+  "score_delta": 38.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 180,
-      "s": 120033.0
-    },
     {
       "d": "2026-12-04",
       "r": 180,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 180,
       "s": 120139.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 159,
+      "s": 120177.0
     }
   ]
 }

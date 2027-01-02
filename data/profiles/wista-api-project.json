@@ -1,0 +1,31 @@
+{
+  "username": "wista-api-project",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 24363,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 24363,
+  "rank_score": 24363,
+  "rank": 915,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 2,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 915,
+      "s": 24363.0
+    }
+  ]
+}

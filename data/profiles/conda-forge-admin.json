@@ -2,49 +2,30 @@
   "username": "conda-forge-admin",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 33448,
-  "merged_prs": 571,
-  "closed_issues": 122,
+  "total_pushes": 30522,
+  "merged_prs": 474,
+  "closed_issues": 91,
   "pr_reviews": 0,
-  "issue_comments": 21154,
+  "issue_comments": 16553,
   "releases": 0,
-  "active_days": 15,
-  "window_days": 395,
-  "activity": 55295,
-  "rank_score": 55295,
-  "rank": 442,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 47640,
+  "rank_score": 47640,
+  "rank": 456,
   "avatar_url": "https://avatars.githubusercontent.com/u/16698198?u=156fb2547ff82d3c8efb713566634defbf79de01&v=4",
   "bio": "Please ping @conda-forge/core to contact.",
   "company": "",
   "location": "",
   "followers": 56,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "counted_merges": [
-    {
-      "repo": "conda-forge/apache-beam-feedstock",
-      "prs": 1
-    },
-    {
-      "repo": "conda-forge/go-compiler-feedstock",
-      "prs": 1
-    },
-    {
-      "repo": "conda-forge/graphql-core-feedstock",
-      "prs": 1
-    }
-  ],
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 442,
-  "prev_score": 55287.0,
-  "rank_delta": 0,
-  "score_delta": 8.0,
+  "prev_score": 55295.0,
+  "rank_delta": -14,
+  "score_delta": -7655.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 444,
-      "s": 55141.0
-    },
     {
       "d": "2026-12-04",
       "r": 444,
@@ -189,6 +170,11 @@
       "d": "2027-01-01",
       "r": 442,
       "s": 55295.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 456,
+      "s": 47640.0
     }
   ]
 }

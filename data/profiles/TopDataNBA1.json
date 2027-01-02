@@ -2,35 +2,30 @@
   "username": "TopDataNBA1",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 115787,
+  "total_pushes": 78028,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 7,
-  "window_days": 395,
-  "activity": 115787,
-  "rank_score": 115787,
-  "rank": 184,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 78028,
+  "rank_score": 78028,
+  "rank": 257,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "prev_rank": 183,
-  "prev_score": 115781.0,
-  "rank_delta": -1,
-  "score_delta": 6.0,
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "prev_rank": 184,
+  "prev_score": 115787.0,
+  "rank_delta": -73,
+  "score_delta": -37759.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 183,
-      "s": 115759.0
-    },
     {
       "d": "2026-12-04",
       "r": 183,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 184,
       "s": 115787.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 257,
+      "s": 78028.0
     }
   ]
 }

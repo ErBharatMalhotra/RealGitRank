@@ -2,35 +2,30 @@
   "username": "thongdieptinhyeu",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 39369,
+  "total_pushes": 26192,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 12,
-  "window_days": 395,
-  "activity": 39369,
-  "rank_score": 39369,
-  "rank": 595,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 26192,
+  "rank_score": 26192,
+  "rank": 838,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 595,
   "prev_score": 39369.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -243,
+  "score_delta": -13177.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 594,
-      "s": 39355.0
-    },
     {
       "d": "2026-12-04",
       "r": 594,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 595,
       "s": 39369.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 838,
+      "s": 26192.0
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "username": "azalgtmdev",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 22422,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 22422,
+  "rank_score": 22422,
+  "rank": 991,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 0,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 991,
+      "s": 22422.0
+    }
+  ]
+}

@@ -2,35 +2,30 @@
   "username": "neco222",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 446836,
-  "merged_prs": 10,
+  "total_pushes": 362144,
+  "merged_prs": 4,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 8,
-  "releases": 1,
+  "issue_comments": 3,
+  "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 446855,
-  "rank_score": 446855,
-  "rank": 21,
+  "window_days": 366,
+  "activity": 362151,
+  "rank_score": 362151,
+  "rank": 28,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 21,
   "prev_score": 446855.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -7,
+  "score_delta": -84704.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 21,
-      "s": 446855.0
-    },
     {
       "d": "2026-12-04",
       "r": 21,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 21,
       "s": 446855.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 28,
+      "s": 362151.0
     }
   ]
 }

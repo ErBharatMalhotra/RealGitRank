@@ -2,35 +2,30 @@
   "username": "noa-damanjodi",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 61230,
+  "total_pushes": 61237,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 395,
-  "activity": 61230,
-  "rank_score": 61230,
-  "rank": 398,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 61237,
+  "rank_score": 61237,
+  "rank": 356,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 398,
-  "prev_score": 61228.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 61230.0,
+  "rank_delta": 42,
+  "score_delta": 7.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 398,
-      "s": 61189.0
-    },
     {
       "d": "2026-12-04",
       "r": 398,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 398,
       "s": 61230.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 356,
+      "s": 61237.0
     }
   ]
 }

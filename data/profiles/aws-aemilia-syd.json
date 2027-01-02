@@ -2,35 +2,30 @@
   "username": "aws-aemilia-syd",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 80537,
+  "total_pushes": 67813,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 395,
-  "activity": 80537,
-  "rank_score": 80537,
-  "rank": 296,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 67813,
+  "rank_score": 67813,
+  "rank": 314,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 296,
-  "prev_score": 80535.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 80537.0,
+  "rank_delta": -18,
+  "score_delta": -12724.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 296,
-      "s": 80499.0
-    },
     {
       "d": "2026-12-04",
       "r": 296,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 296,
       "s": 80537.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 314,
+      "s": 67813.0
     }
   ]
 }

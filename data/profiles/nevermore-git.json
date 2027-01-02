@@ -1,0 +1,31 @@
+{
+  "username": "nevermore-git",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 24075,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 24075,
+  "rank_score": 24075,
+  "rank": 927,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 1,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 927,
+      "s": 24075.0
+    }
+  ]
+}

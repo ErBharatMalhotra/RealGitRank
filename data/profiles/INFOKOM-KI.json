@@ -8,11 +8,11 @@
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 3,
-  "window_days": 395,
+  "active_days": 0,
+  "window_days": 366,
   "activity": 97477,
   "rank_score": 97477,
-  "rank": 226,
+  "rank": 202,
   "avatar_url": "https://avatars.githubusercontent.com/u/68586743?u=3c50a85bfc077d53830a3f029cbaa4765eb2811e&v=4",
   "bio": "Government",
   "company": "",
@@ -22,18 +22,13 @@
   "stars_total": 0,
   "repos_total": 13,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 226,
   "prev_score": 97477.0,
-  "rank_delta": 0,
+  "rank_delta": 24,
   "score_delta": 0.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 226,
-      "s": 97474.0
-    },
     {
       "d": "2026-12-04",
       "r": 226,
@@ -177,6 +172,11 @@
     {
       "d": "2027-01-01",
       "r": 226,
+      "s": 97477.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 202,
       "s": 97477.0
     }
   ]

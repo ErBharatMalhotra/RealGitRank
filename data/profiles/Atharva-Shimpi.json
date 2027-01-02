@@ -2,35 +2,30 @@
   "username": "Atharva-Shimpi",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 137633,
+  "total_pushes": 137632,
   "merged_prs": 2,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 137635,
-  "rank_score": 137635,
-  "rank": 146,
+  "window_days": 366,
+  "activity": 137634,
+  "rank_score": 137634,
+  "rank": 119,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 146,
   "prev_score": 137635.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 27,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 146,
-      "s": 137635.0
-    },
     {
       "d": "2026-12-04",
       "r": 146,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 146,
       "s": 137635.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 119,
+      "s": 137634.0
     }
   ]
 }

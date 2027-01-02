@@ -2,34 +2,29 @@
   "username": "freeukapp",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 298616,
+  "total_pushes": 223643,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 298616,
-  "rank_score": 298616,
-  "rank": 47,
+  "window_days": 366,
+  "activity": 223643,
+  "rank_score": 223643,
+  "rank": 61,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 47,
   "prev_score": 298616.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -14,
+  "score_delta": -74973.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 47,
-      "s": 298616.0
-    },
     {
       "d": "2026-12-04",
       "r": 47,
@@ -174,6 +169,11 @@
       "d": "2027-01-01",
       "r": 47,
       "s": 298616.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 61,
+      "s": 223643.0
     }
   ]
 }

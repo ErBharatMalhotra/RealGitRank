@@ -2,35 +2,30 @@
   "username": "aws-aemilia-nrt",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 82258,
+  "total_pushes": 69210,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 24,
-  "window_days": 395,
-  "activity": 82258,
-  "rank_score": 82258,
-  "rank": 276,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 69210,
+  "rank_score": 69210,
+  "rank": 294,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 4,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 276,
-  "prev_score": 82256.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 82258.0,
+  "rank_delta": -18,
+  "score_delta": -13048.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 276,
-      "s": 82202.0
-    },
     {
       "d": "2026-12-04",
       "r": 276,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 276,
       "s": 82258.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 294,
+      "s": 69210.0
     }
   ]
 }

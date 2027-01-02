@@ -1,0 +1,30 @@
+{
+  "username": "elbcrowdad",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 23905,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 23905,
+  "rank_score": 23905,
+  "rank": 937,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 937,
+      "s": 23905.0
+    }
+  ]
+}

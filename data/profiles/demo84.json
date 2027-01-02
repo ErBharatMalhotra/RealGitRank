@@ -2,35 +2,30 @@
   "username": "demo84",
   "country": "",
   "primary_language": "Swift",
-  "total_pushes": 111080,
+  "total_pushes": 94033,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 23,
-  "window_days": 395,
-  "activity": 111080,
-  "rank_score": 111080,
-  "rank": 196,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 94033,
+  "rank_score": 94033,
+  "rank": 211,
   "avatar_url": "https://avatars.githubusercontent.com/u/32573511?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 196,
-  "prev_score": 111079.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 111080.0,
+  "rank_delta": -15,
+  "score_delta": -17047.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 196,
-      "s": 111010.0
-    },
     {
       "d": "2026-12-04",
       "r": 196,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 196,
       "s": 111080.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 211,
+      "s": 94033.0
     }
   ]
 }

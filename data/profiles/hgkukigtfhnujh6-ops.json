@@ -2,35 +2,30 @@
   "username": "hgkukigtfhnujh6-ops",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 141324,
+  "total_pushes": 138218,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 141324,
-  "rank_score": 141324,
-  "rank": 144,
+  "window_days": 366,
+  "activity": 138218,
+  "rank_score": 138218,
+  "rank": 117,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 144,
   "prev_score": 141324.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 27,
+  "score_delta": -3106.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 144,
-      "s": 141324.0
-    },
     {
       "d": "2026-12-04",
       "r": 144,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 144,
       "s": 141324.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 117,
+      "s": 138218.0
     }
   ]
 }

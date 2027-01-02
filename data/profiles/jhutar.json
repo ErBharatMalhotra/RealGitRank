@@ -2,35 +2,30 @@
   "username": "jhutar",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 91096,
-  "merged_prs": 9,
+  "total_pushes": 78736,
+  "merged_prs": 8,
   "closed_issues": 1,
-  "pr_reviews": 16,
-  "issue_comments": 23,
+  "pr_reviews": 17,
+  "issue_comments": 19,
   "releases": 0,
-  "active_days": 24,
-  "window_days": 395,
-  "activity": 91145,
-  "rank_score": 91145,
-  "rank": 245,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 78781,
+  "rank_score": 78781,
+  "rank": 256,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 16,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 245,
-  "prev_score": 91143.0,
-  "rank_delta": 0,
-  "score_delta": 2.0,
+  "prev_score": 91145.0,
+  "rank_delta": -11,
+  "score_delta": -12364.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 245,
-      "s": 90984.0
-    },
     {
       "d": "2026-12-04",
       "r": 245,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 245,
       "s": 91145.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 256,
+      "s": 78781.0
     }
   ]
 }

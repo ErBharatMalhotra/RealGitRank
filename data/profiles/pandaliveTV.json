@@ -2,35 +2,30 @@
   "username": "pandaliveTV",
   "country": "",
   "primary_language": "Dart",
-  "total_pushes": 31038,
+  "total_pushes": 24011,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 31038,
-  "rank_score": 31038,
-  "rank": 778,
+  "window_days": 366,
+  "activity": 24011,
+  "rank_score": 24011,
+  "rank": 930,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 778,
   "prev_score": 31038.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -152,
+  "score_delta": -7027.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 778,
-      "s": 31038.0
-    },
     {
       "d": "2026-12-04",
       "r": 778,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 778,
       "s": 31038.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 930,
+      "s": 24011.0
     }
   ]
 }

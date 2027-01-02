@@ -2,35 +2,30 @@
   "username": "Loobster",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 72057,
+  "total_pushes": 61872,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 11,
-  "window_days": 395,
-  "activity": 72057,
-  "rank_score": 72057,
-  "rank": 328,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 61872,
+  "rank_score": 61872,
+  "rank": 350,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 328,
-  "prev_score": 72056.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 72057.0,
+  "rank_delta": -22,
+  "score_delta": -10185.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 328,
-      "s": 72040.0
-    },
     {
       "d": "2026-12-04",
       "r": 328,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 328,
       "s": 72057.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 350,
+      "s": 61872.0
     }
   ]
 }

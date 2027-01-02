@@ -2,35 +2,30 @@
   "username": "blackflammaster-cloud",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 76706,
+  "total_pushes": 76745,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 27,
-  "window_days": 395,
-  "activity": 76706,
-  "rank_score": 76706,
-  "rank": 310,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 76745,
+  "rank_score": 76745,
+  "rank": 261,
   "avatar_url": "https://avatars.githubusercontent.com/u/267574314?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 310,
-  "prev_score": 76694.0,
-  "rank_delta": 0,
-  "score_delta": 12.0,
+  "prev_score": 76706.0,
+  "rank_delta": 49,
+  "score_delta": 39.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 310,
-      "s": 76444.0
-    },
     {
       "d": "2026-12-04",
       "r": 310,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 310,
       "s": 76706.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 261,
+      "s": 76745.0
     }
   ]
 }

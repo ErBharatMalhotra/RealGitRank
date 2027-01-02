@@ -2,35 +2,30 @@
   "username": "kdesysadmin",
   "country": "",
   "primary_language": "C++",
-  "total_pushes": 47847,
+  "total_pushes": 41539,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 395,
-  "activity": 47847,
-  "rank_score": 47847,
-  "rank": 502,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 41539,
+  "rank_score": 41539,
+  "rank": 518,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 6,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 502,
   "prev_score": 47847.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -16,
+  "score_delta": -6308.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 502,
-      "s": 47821.0
-    },
     {
       "d": "2026-12-04",
       "r": 502,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 502,
       "s": 47847.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 518,
+      "s": 41539.0
     }
   ]
 }

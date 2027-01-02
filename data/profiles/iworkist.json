@@ -2,35 +2,30 @@
   "username": "iworkist",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 28465,
+  "total_pushes": 24104,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 11,
-  "window_days": 395,
-  "activity": 28465,
-  "rank_score": 28465,
-  "rank": 858,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 24104,
+  "rank_score": 24104,
+  "rank": 926,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 38,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 858,
   "prev_score": 28465.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -68,
+  "score_delta": -4361.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 858,
-      "s": 28451.0
-    },
     {
       "d": "2026-12-04",
       "r": 858,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 858,
       "s": 28465.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 926,
+      "s": 24104.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "klasma",
   "country": "",
   "primary_language": "MATLAB",
-  "total_pushes": 36505,
+  "total_pushes": 30285,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 395,
-  "activity": 36505,
-  "rank_score": 36505,
-  "rank": 640,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 30285,
+  "rank_score": 30285,
+  "rank": 716,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 9,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 640,
-  "prev_score": 36504.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 36505.0,
+  "rank_delta": -76,
+  "score_delta": -6220.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 640,
-      "s": 36489.0
-    },
     {
       "d": "2026-12-04",
       "r": 640,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 640,
       "s": 36505.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 716,
+      "s": 30285.0
     }
   ]
 }

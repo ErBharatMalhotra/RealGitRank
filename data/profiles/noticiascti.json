@@ -2,35 +2,30 @@
   "username": "noticiascti",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 48909,
+  "total_pushes": 43205,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 18,
-  "window_days": 395,
-  "activity": 48909,
-  "rank_score": 48909,
-  "rank": 490,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 43205,
+  "rank_score": 43205,
+  "rank": 502,
   "avatar_url": "https://avatars.githubusercontent.com/u/233809245?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 490,
-  "prev_score": 48906.0,
-  "rank_delta": 0,
-  "score_delta": 3.0,
+  "prev_score": 48909.0,
+  "rank_delta": -12,
+  "score_delta": -5704.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 491,
-      "s": 48874.0
-    },
     {
       "d": "2026-12-04",
       "r": 491,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 490,
       "s": 48909.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 502,
+      "s": 43205.0
     }
   ]
 }

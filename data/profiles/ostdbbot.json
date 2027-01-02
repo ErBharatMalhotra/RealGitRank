@@ -2,41 +2,36 @@
   "username": "ostdbbot",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 26364,
-  "merged_prs": 54,
+  "total_pushes": 26378,
+  "merged_prs": 55,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 81,
+  "issue_comments": 95,
   "releases": 0,
-  "active_days": 19,
-  "window_days": 395,
-  "activity": 26499,
-  "rank_score": 26499,
-  "rank": 934,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 26528,
+  "rank_score": 26528,
+  "rank": 824,
   "avatar_url": "https://avatars.githubusercontent.com/u/320950988?u=046df7ca2010f796449434ca4468ca748044d201&v=4",
   "bio": "",
   "company": "@ostdb",
   "location": "Czech Republic",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "counted_merges": [
     {
       "repo": "OSTDB/soundtracks",
-      "prs": 12
+      "prs": 1
     }
   ],
   "prev_rank": 934,
-  "prev_score": 26498.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 26499.0,
+  "rank_delta": 110,
+  "score_delta": 29.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 936,
-      "s": 26405.0
-    },
     {
       "d": "2026-12-04",
       "r": 936,
@@ -181,6 +176,11 @@
       "d": "2027-01-01",
       "r": 934,
       "s": 26499.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 824,
+      "s": 26528.0
     }
   ]
 }

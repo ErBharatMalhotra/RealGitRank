@@ -2,35 +2,30 @@
   "username": "CalvinSkunnies",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 33036,
+  "total_pushes": 25166,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 1,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 33037,
-  "rank_score": 33037,
-  "rank": 724,
+  "window_days": 366,
+  "activity": 25167,
+  "rank_score": 25167,
+  "rank": 884,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 724,
   "prev_score": 33037.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -160,
+  "score_delta": -7870.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 724,
-      "s": 33037.0
-    },
     {
       "d": "2026-12-04",
       "r": 724,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 724,
       "s": 33037.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 884,
+      "s": 25167.0
     }
   ]
 }

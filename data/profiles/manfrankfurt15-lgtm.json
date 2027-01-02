@@ -2,35 +2,30 @@
   "username": "manfrankfurt15-lgtm",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 30103,
+  "total_pushes": 30139,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 25,
-  "window_days": 395,
-  "activity": 30103,
-  "rank_score": 30103,
-  "rank": 810,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 30139,
+  "rank_score": 30139,
+  "rank": 719,
   "avatar_url": "https://avatars.githubusercontent.com/u/294602988?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 810,
   "prev_score": 30103.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 91,
+  "score_delta": 36.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 825,
-      "s": 29552.0
-    },
     {
       "d": "2026-12-04",
       "r": 825,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 810,
       "s": 30103.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 719,
+      "s": 30139.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "sFarinaJr",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 123459,
+  "total_pushes": 123468,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 23,
-  "window_days": 395,
-  "activity": 123459,
-  "rank_score": 123459,
-  "rank": 175,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 123468,
+  "rank_score": 123468,
+  "rank": 151,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 175,
-  "prev_score": 123456.0,
-  "rank_delta": 0,
-  "score_delta": 3.0,
+  "prev_score": 123459.0,
+  "rank_delta": 24,
+  "score_delta": 9.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 175,
-      "s": 123377.0
-    },
     {
       "d": "2026-12-04",
       "r": 175,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 175,
       "s": 123459.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 151,
+      "s": 123468.0
     }
   ]
 }

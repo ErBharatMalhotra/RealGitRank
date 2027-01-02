@@ -2,35 +2,30 @@
   "username": "booneema",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 30664,
+  "total_pushes": 25773,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 30664,
-  "rank_score": 30664,
-  "rank": 792,
+  "window_days": 366,
+  "activity": 25773,
+  "rank_score": 25773,
+  "rank": 859,
   "avatar_url": "https://avatars.githubusercontent.com/u/184805410?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 792,
   "prev_score": 30664.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -67,
+  "score_delta": -4891.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 790,
-      "s": 30664.0
-    },
     {
       "d": "2026-12-04",
       "r": 790,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 792,
       "s": 30664.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 859,
+      "s": 25773.0
     }
   ]
 }

@@ -2,34 +2,29 @@
   "username": "AvenCores",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 41010,
+  "total_pushes": 26730,
   "merged_prs": 0,
-  "closed_issues": 11,
+  "closed_issues": 9,
   "pr_reviews": 0,
-  "issue_comments": 18,
-  "releases": 9,
+  "issue_comments": 17,
+  "releases": 8,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 41048,
-  "rank_score": 41048,
-  "rank": 573,
+  "window_days": 366,
+  "activity": 26764,
+  "rank_score": 26764,
+  "rank": 815,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 573,
   "prev_score": 41048.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -242,
+  "score_delta": -14284.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 573,
-      "s": 41048.0
-    },
     {
       "d": "2026-12-04",
       "r": 573,
@@ -174,6 +169,11 @@
       "d": "2027-01-01",
       "r": 573,
       "s": 41048.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 815,
+      "s": 26764.0
     }
   ]
 }

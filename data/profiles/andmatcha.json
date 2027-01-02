@@ -2,35 +2,30 @@
   "username": "andmatcha",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 46709,
+  "total_pushes": 46382,
   "merged_prs": 11,
   "closed_issues": 6,
-  "pr_reviews": 0,
+  "pr_reviews": 1,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 46726,
-  "rank_score": 46726,
-  "rank": 521,
+  "window_days": 366,
+  "activity": 46400,
+  "rank_score": 46400,
+  "rank": 473,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 4,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 521,
   "prev_score": 46726.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 48,
+  "score_delta": -326.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 521,
-      "s": 46726.0
-    },
     {
       "d": "2026-12-04",
       "r": 521,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 521,
       "s": 46726.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 473,
+      "s": 46400.0
     }
   ]
 }

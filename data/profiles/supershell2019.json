@@ -2,35 +2,30 @@
   "username": "supershell2019",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 55705,
+  "total_pushes": 47196,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 21,
-  "window_days": 395,
-  "activity": 55705,
-  "rank_score": 55705,
-  "rank": 439,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 47196,
+  "rank_score": 47196,
+  "rank": 463,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 439,
-  "prev_score": 55704.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 55705.0,
+  "rank_delta": -24,
+  "score_delta": -8509.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 439,
-      "s": 55665.0
-    },
     {
       "d": "2026-12-04",
       "r": 439,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 439,
       "s": 55705.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 463,
+      "s": 47196.0
     }
   ]
 }

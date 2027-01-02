@@ -2,35 +2,30 @@
   "username": "Tempest-Solutions-Company",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 51775,
+  "total_pushes": 37162,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 17,
-  "window_days": 395,
-  "activity": 51775,
-  "rank_score": 51775,
-  "rank": 470,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 37162,
+  "rank_score": 37162,
+  "rank": 563,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 8,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 470,
   "prev_score": 51775.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -93,
+  "score_delta": -14613.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 470,
-      "s": 51736.0
-    },
     {
       "d": "2026-12-04",
       "r": 470,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 470,
       "s": 51775.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 563,
+      "s": 37162.0
     }
   ]
 }

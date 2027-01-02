@@ -2,35 +2,30 @@
   "username": "alonimail",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 155714,
+  "total_pushes": 131355,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 26,
-  "window_days": 395,
-  "activity": 155714,
-  "rank_score": 155714,
-  "rank": 119,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 131355,
+  "rank_score": 131355,
+  "rank": 132,
   "avatar_url": "https://avatars.githubusercontent.com/u/214296029?u=7fb144e6a82530d6197d4cba71c4a46701c6fb74&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 119,
-  "prev_score": 155710.0,
-  "rank_delta": 0,
-  "score_delta": 4.0,
+  "prev_score": 155714.0,
+  "rank_delta": -13,
+  "score_delta": -24359.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 119,
-      "s": 155626.0
-    },
     {
       "d": "2026-12-04",
       "r": 119,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 119,
       "s": 155714.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 132,
+      "s": 131355.0
     }
   ]
 }

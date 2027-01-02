@@ -2,35 +2,30 @@
   "username": "benwwalker1",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 44311,
+  "total_pushes": 44316,
   "merged_prs": 1,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 26,
-  "window_days": 395,
-  "activity": 44312,
-  "rank_score": 44312,
-  "rank": 546,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 44317,
+  "rank_score": 44317,
+  "rank": 497,
   "avatar_url": "https://avatars.githubusercontent.com/u/30125004?u=473c0ccc51c38813a6d9984a0dbcc32e82e6c386&v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 546,
-  "prev_score": 44311.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 44312.0,
+  "rank_delta": 49,
+  "score_delta": 5.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 547,
-      "s": 44255.0
-    },
     {
       "d": "2026-12-04",
       "r": 547,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 546,
       "s": 44312.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 497,
+      "s": 44317.0
     }
   ]
 }

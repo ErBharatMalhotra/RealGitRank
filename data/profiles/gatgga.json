@@ -2,35 +2,30 @@
   "username": "gatgga",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 54292,
+  "total_pushes": 45875,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 14,
-  "window_days": 395,
-  "activity": 54292,
-  "rank_score": 54292,
-  "rank": 455,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 45875,
+  "rank_score": 45875,
+  "rank": 478,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 455,
   "prev_score": 54292.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -23,
+  "score_delta": -8417.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 454,
-      "s": 54265.0
-    },
     {
       "d": "2026-12-04",
       "r": 454,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 455,
       "s": 54292.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 478,
+      "s": 45875.0
     }
   ]
 }

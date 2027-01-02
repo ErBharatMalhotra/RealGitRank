@@ -2,35 +2,30 @@
   "username": "krot4u",
   "country": "",
   "primary_language": "C++",
-  "total_pushes": 42514,
+  "total_pushes": 36263,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 16,
-  "window_days": 395,
-  "activity": 42514,
-  "rank_score": 42514,
-  "rank": 559,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 36263,
+  "rank_score": 36263,
+  "rank": 580,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 559,
-  "prev_score": 42513.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 42514.0,
+  "rank_delta": -21,
+  "score_delta": -6251.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 559,
-      "s": 42492.0
-    },
     {
       "d": "2026-12-04",
       "r": 559,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 559,
       "s": 42514.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 580,
+      "s": 36263.0
     }
   ]
 }

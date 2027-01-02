@@ -1,0 +1,31 @@
+{
+  "username": "joonalohtander",
+  "country": "",
+  "primary_language": "Lua",
+  "total_pushes": 22658,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 22658,
+  "rank_score": 22658,
+  "rank": 984,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 0,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 984,
+      "s": 22658.0
+    }
+  ]
+}

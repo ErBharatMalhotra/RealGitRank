@@ -1,0 +1,31 @@
+{
+  "username": "drzln",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 24468,
+  "merged_prs": 22,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 1,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 24491,
+  "rank_score": 24491,
+  "rank": 908,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 15,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 908,
+      "s": 24491.0
+    }
+  ]
+}

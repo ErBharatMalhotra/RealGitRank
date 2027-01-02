@@ -2,35 +2,30 @@
   "username": "mohsen1",
   "country": "",
   "primary_language": "Rust",
-  "total_pushes": 27240,
+  "total_pushes": 27237,
   "merged_prs": 908,
   "closed_issues": 281,
   "pr_reviews": 205,
-  "issue_comments": 2779,
+  "issue_comments": 2781,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 31413,
-  "rank_score": 31413,
-  "rank": 762,
+  "window_days": 366,
+  "activity": 31412,
+  "rank_score": 31412,
+  "rank": 691,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 586,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 762,
   "prev_score": 31413.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 71,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 761,
-      "s": 31413.0
-    },
     {
       "d": "2026-12-04",
       "r": 761,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 762,
       "s": 31413.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 691,
+      "s": 31412.0
     }
   ]
 }

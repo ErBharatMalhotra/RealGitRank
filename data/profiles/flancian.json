@@ -2,35 +2,30 @@
   "username": "flancian",
   "country": "",
   "primary_language": "Nix",
-  "total_pushes": 46635,
+  "total_pushes": 34647,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 0,
+  "issue_comments": 1,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 46635,
-  "rank_score": 46635,
-  "rank": 524,
+  "window_days": 366,
+  "activity": 34648,
+  "rank_score": 34648,
+  "rank": 613,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 129,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 524,
   "prev_score": 46635.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -89,
+  "score_delta": -11987.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 524,
-      "s": 46635.0
-    },
     {
       "d": "2026-12-04",
       "r": 524,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 524,
       "s": 46635.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 613,
+      "s": 34648.0
     }
   ]
 }

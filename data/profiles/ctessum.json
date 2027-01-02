@@ -2,35 +2,30 @@
   "username": "ctessum",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 53956,
+  "total_pushes": 27713,
   "merged_prs": 12,
-  "closed_issues": 29,
+  "closed_issues": 31,
   "pr_reviews": 7,
   "issue_comments": 11,
   "releases": 1,
-  "active_days": 2,
-  "window_days": 395,
-  "activity": 54016,
-  "rank_score": 54016,
-  "rank": 458,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 27775,
+  "rank_score": 27775,
+  "rank": 778,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 69,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 458,
   "prev_score": 54016.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -320,
+  "score_delta": -26241.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 457,
-      "s": 54014.0
-    },
     {
       "d": "2026-12-04",
       "r": 457,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 458,
       "s": 54016.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 778,
+      "s": 27775.0
     }
   ]
 }

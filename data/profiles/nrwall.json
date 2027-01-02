@@ -2,35 +2,30 @@
   "username": "nrwall",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 52872,
-  "merged_prs": 1,
+  "total_pushes": 30450,
+  "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 52873,
-  "rank_score": 52873,
-  "rank": 461,
+  "window_days": 366,
+  "activity": 30450,
+  "rank_score": 30450,
+  "rank": 713,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 461,
   "prev_score": 52873.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -252,
+  "score_delta": -22423.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 461,
-      "s": 52873.0
-    },
     {
       "d": "2026-12-04",
       "r": 461,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 461,
       "s": 52873.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 713,
+      "s": 30450.0
     }
   ]
 }

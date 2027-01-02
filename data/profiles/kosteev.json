@@ -2,35 +2,30 @@
   "username": "kosteev",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 33471,
+  "total_pushes": 33463,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 33471,
-  "rank_score": 33471,
-  "rank": 716,
+  "window_days": 366,
+  "activity": 33463,
+  "rank_score": 33463,
+  "rank": 643,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 8,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 716,
   "prev_score": 33471.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 73,
+  "score_delta": -8.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 715,
-      "s": 33471.0
-    },
     {
       "d": "2026-12-04",
       "r": 715,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 716,
       "s": 33471.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 643,
+      "s": 33463.0
     }
   ]
 }

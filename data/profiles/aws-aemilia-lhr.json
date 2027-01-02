@@ -2,35 +2,30 @@
   "username": "aws-aemilia-lhr",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 82194,
+  "total_pushes": 69278,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 25,
-  "window_days": 395,
-  "activity": 82194,
-  "rank_score": 82194,
-  "rank": 278,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 69278,
+  "rank_score": 69278,
+  "rank": 293,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 278,
-  "prev_score": 82191.0,
-  "rank_delta": 0,
-  "score_delta": 3.0,
+  "prev_score": 82194.0,
+  "rank_delta": -15,
+  "score_delta": -12916.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 278,
-      "s": 82133.0
-    },
     {
       "d": "2026-12-04",
       "r": 278,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 278,
       "s": 82194.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 293,
+      "s": 69278.0
     }
   ]
 }

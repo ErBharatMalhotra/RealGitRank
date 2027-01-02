@@ -6,31 +6,26 @@
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 48580,
+  "issue_comments": 40985,
   "releases": 0,
-  "active_days": 2,
-  "window_days": 395,
-  "activity": 48580,
-  "rank_score": 48580,
-  "rank": 497,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 40985,
+  "rank_score": 40985,
+  "rank": 523,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 96,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 497,
-  "prev_score": 48564.0,
-  "rank_delta": 0,
-  "score_delta": 16.0,
+  "prev_score": 48580.0,
+  "rank_delta": -26,
+  "score_delta": -7595.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 496,
-      "s": 48552.0
-    },
     {
       "d": "2026-12-04",
       "r": 496,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 497,
       "s": 48580.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 523,
+      "s": 40985.0
     }
   ]
 }

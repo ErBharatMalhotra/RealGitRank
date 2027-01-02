@@ -2,35 +2,30 @@
   "username": "zw963",
   "country": "",
   "primary_language": "Shell",
-  "total_pushes": 43546,
-  "merged_prs": 4,
-  "closed_issues": 2,
+  "total_pushes": 42633,
+  "merged_prs": 3,
+  "closed_issues": 1,
   "pr_reviews": 5,
-  "issue_comments": 32,
+  "issue_comments": 29,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 43589,
-  "rank_score": 43589,
-  "rank": 554,
+  "window_days": 366,
+  "activity": 42671,
+  "rank_score": 42671,
+  "rank": 506,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 142,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 554,
   "prev_score": 43589.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 48,
+  "score_delta": -918.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 554,
-      "s": 43589.0
-    },
     {
       "d": "2026-12-04",
       "r": 554,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 554,
       "s": 43589.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 506,
+      "s": 42671.0
     }
   ]
 }

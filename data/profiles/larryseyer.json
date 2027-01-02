@@ -1,0 +1,31 @@
+{
+  "username": "larryseyer",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 22998,
+  "merged_prs": 3,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 23001,
+  "rank_score": 23001,
+  "rank": 973,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "followers": 8,
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 973,
+      "s": 23001.0
+    }
+  ]
+}

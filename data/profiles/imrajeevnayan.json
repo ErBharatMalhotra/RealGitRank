@@ -2,35 +2,30 @@
   "username": "imrajeevnayan",
   "country": "",
   "primary_language": "Java",
-  "total_pushes": 71042,
+  "total_pushes": 71005,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 1,
-  "window_days": 395,
-  "activity": 71042,
-  "rank_score": 71042,
-  "rank": 334,
+  "window_days": 366,
+  "activity": 71005,
+  "rank_score": 71005,
+  "rank": 281,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 22,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 334,
   "prev_score": 71042.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 53,
+  "score_delta": -37.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 334,
-      "s": 71041.0
-    },
     {
       "d": "2026-12-04",
       "r": 334,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 334,
       "s": 71042.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 281,
+      "s": 71005.0
     }
   ]
 }

@@ -2,65 +2,30 @@
   "username": "konard",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 20347,
-  "merged_prs": 2073,
-  "closed_issues": 656,
-  "pr_reviews": 2,
-  "issue_comments": 10778,
-  "releases": 1,
-  "active_days": 10,
-  "window_days": 395,
-  "activity": 33857,
-  "rank_score": 33857,
-  "rank": 709,
+  "total_pushes": 17174,
+  "merged_prs": 1532,
+  "closed_issues": 471,
+  "pr_reviews": 1,
+  "issue_comments": 8361,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 27539,
+  "rank_score": 27539,
+  "rank": 783,
   "avatar_url": "https://avatars.githubusercontent.com/u/1431904?u=eef2c91c80a671714d3fd8c08ef91b297840056b&v=4",
   "bio": "I \u2764\ufe0f\u200d\ud83d\udd25 open-source.\r\nI in \ud83e\udd70 with Rust, JavaScript, C#, C++, Python.",
   "company": "@link-foundation @link-assistant @linksplatform @deep-foundation",
   "location": "Planet Earth",
   "followers": 377,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
-  "counted_merges": [
-    {
-      "repo": "link-foundation/universal-translator",
-      "prs": 2
-    },
-    {
-      "repo": "link-assistant/agent",
-      "prs": 1
-    },
-    {
-      "repo": "link-assistant/claude-profiles",
-      "prs": 1
-    },
-    {
-      "repo": "link-assistant/hive-mind",
-      "prs": 1
-    },
-    {
-      "repo": "link-foundation/command-stream",
-      "prs": 1
-    },
-    {
-      "repo": "link-foundation/meta-language",
-      "prs": 1
-    },
-    {
-      "repo": "linksplatform/Memory",
-      "prs": 1
-    }
-  ],
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 709,
-  "prev_score": 33860.0,
-  "rank_delta": 0,
-  "score_delta": -3.0,
+  "prev_score": 33857.0,
+  "rank_delta": -74,
+  "score_delta": -6318.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 709,
-      "s": 33824.0
-    },
     {
       "d": "2026-12-04",
       "r": 709,
@@ -205,6 +170,11 @@
       "d": "2027-01-01",
       "r": 709,
       "s": 33857.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 783,
+      "s": 27539.0
     }
   ]
 }

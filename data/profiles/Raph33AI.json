@@ -2,35 +2,30 @@
   "username": "Raph33AI",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 337409,
+  "total_pushes": 336889,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 337409,
-  "rank_score": 337409,
-  "rank": 37,
+  "window_days": 366,
+  "activity": 336889,
+  "rank_score": 336889,
+  "rank": 32,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 37,
   "prev_score": 337409.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 5,
+  "score_delta": -520.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 37,
-      "s": 337409.0
-    },
     {
       "d": "2026-12-04",
       "r": 37,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 37,
       "s": 337409.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 32,
+      "s": 336889.0
     }
   ]
 }

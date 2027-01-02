@@ -1,0 +1,30 @@
+{
+  "username": "zerochen48",
+  "country": "",
+  "primary_language": "Unknown",
+  "total_pushes": 23893,
+  "merged_prs": 0,
+  "closed_issues": 0,
+  "pr_reviews": 0,
+  "issue_comments": 0,
+  "releases": 0,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 23893,
+  "rank_score": 23893,
+  "rank": 938,
+  "avatar_url": "",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "score_version": "v3-activity",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
+  "history": [
+    {
+      "d": "2027-01-02",
+      "r": 938,
+      "s": 23893.0
+    }
+  ]
+}

@@ -2,35 +2,30 @@
   "username": "imbalaomao",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 84214,
+  "total_pushes": 49861,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 84214,
-  "rank_score": 84214,
-  "rank": 266,
+  "window_days": 366,
+  "activity": 49861,
+  "rank_score": 49861,
+  "rank": 432,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 266,
   "prev_score": 84214.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -166,
+  "score_delta": -34353.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 266,
-      "s": 84214.0
-    },
     {
       "d": "2026-12-04",
       "r": 266,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 266,
       "s": 84214.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 432,
+      "s": 49861.0
     }
   ]
 }

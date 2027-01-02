@@ -2,35 +2,30 @@
   "username": "AlphaWoomz",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 59540,
+  "total_pushes": 36153,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 59540,
-  "rank_score": 59540,
-  "rank": 405,
+  "window_days": 366,
+  "activity": 36153,
+  "rank_score": 36153,
+  "rank": 582,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 405,
   "prev_score": 59540.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -177,
+  "score_delta": -23387.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 405,
-      "s": 59540.0
-    },
     {
       "d": "2026-12-04",
       "r": 405,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 405,
       "s": 59540.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 582,
+      "s": 36153.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "engeles20",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 43878,
+  "total_pushes": 35976,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 43878,
-  "rank_score": 43878,
-  "rank": 550,
+  "window_days": 366,
+  "activity": 35976,
+  "rank_score": 35976,
+  "rank": 587,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 4,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 550,
   "prev_score": 43878.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -37,
+  "score_delta": -7902.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 550,
-      "s": 43878.0
-    },
     {
       "d": "2026-12-04",
       "r": 550,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 550,
       "s": 43878.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 587,
+      "s": 35976.0
     }
   ]
 }

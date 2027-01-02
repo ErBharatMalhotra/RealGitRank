@@ -2,35 +2,30 @@
   "username": "iceman201",
   "country": "",
   "primary_language": "Swift",
-  "total_pushes": 58426,
+  "total_pushes": 46650,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 58426,
-  "rank_score": 58426,
-  "rank": 416,
+  "window_days": 366,
+  "activity": 46650,
+  "rank_score": 46650,
+  "rank": 469,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 71,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 416,
   "prev_score": 58426.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -53,
+  "score_delta": -11776.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 416,
-      "s": 58426.0
-    },
     {
       "d": "2026-12-04",
       "r": 416,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 416,
       "s": 58426.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 469,
+      "s": 46650.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "Pluani",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 54040,
+  "total_pushes": 46318,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 23,
-  "window_days": 395,
-  "activity": 54040,
-  "rank_score": 54040,
-  "rank": 457,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 46318,
+  "rank_score": 46318,
+  "rank": 475,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 457,
-  "prev_score": 54034.0,
-  "rank_delta": 0,
-  "score_delta": 6.0,
+  "prev_score": 54040.0,
+  "rank_delta": -18,
+  "score_delta": -7722.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 458,
-      "s": 53960.0
-    },
     {
       "d": "2026-12-04",
       "r": 458,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 457,
       "s": 54040.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 475,
+      "s": 46318.0
     }
   ]
 }

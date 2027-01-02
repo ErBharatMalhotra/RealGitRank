@@ -2,35 +2,30 @@
   "username": "charifield",
   "country": "",
   "primary_language": "C#",
-  "total_pushes": 41368,
+  "total_pushes": 32990,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 2,
-  "releases": 26,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 41396,
-  "rank_score": 41396,
-  "rank": 571,
+  "issue_comments": 1,
+  "releases": 35,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 33026,
+  "rank_score": 33026,
+  "rank": 649,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 571,
   "prev_score": 41396.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -78,
+  "score_delta": -8370.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 569,
-      "s": 41395.0
-    },
     {
       "d": "2026-12-04",
       "r": 569,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 571,
       "s": 41396.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 649,
+      "s": 33026.0
     }
   ]
 }

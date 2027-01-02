@@ -2,35 +2,30 @@
   "username": "altinsoft",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 61109,
+  "total_pushes": 51291,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 13,
-  "window_days": 395,
-  "activity": 61109,
-  "rank_score": 61109,
-  "rank": 399,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 51291,
+  "rank_score": 51291,
+  "rank": 421,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 5,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 399,
   "prev_score": 61109.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -22,
+  "score_delta": -9818.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 399,
-      "s": 61089.0
-    },
     {
       "d": "2026-12-04",
       "r": 399,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 399,
       "s": 61109.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 421,
+      "s": 51291.0
     }
   ]
 }

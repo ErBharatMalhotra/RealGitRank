@@ -2,35 +2,30 @@
   "username": "lbunproject",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 106024,
+  "total_pushes": 97776,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 106024,
-  "rank_score": 106024,
-  "rank": 206,
+  "window_days": 366,
+  "activity": 97776,
+  "rank_score": 97776,
+  "rank": 201,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 5,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 206,
   "prev_score": 106024.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 5,
+  "score_delta": -8248.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 206,
-      "s": 106024.0
-    },
     {
       "d": "2026-12-04",
       "r": 206,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 206,
       "s": 106024.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 201,
+      "s": 97776.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "scarrrr316",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 52421,
+  "total_pushes": 41760,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 52421,
-  "rank_score": 52421,
-  "rank": 465,
+  "window_days": 366,
+  "activity": 41760,
+  "rank_score": 41760,
+  "rank": 517,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 8,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 465,
   "prev_score": 52421.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -52,
+  "score_delta": -10661.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 465,
-      "s": 52421.0
-    },
     {
       "d": "2026-12-04",
       "r": 465,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 465,
       "s": 52421.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 517,
+      "s": 41760.0
     }
   ]
 }

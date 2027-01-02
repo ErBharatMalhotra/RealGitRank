@@ -2,35 +2,30 @@
   "username": "DaoThree",
   "country": "",
   "primary_language": "Go",
-  "total_pushes": 242358,
+  "total_pushes": 231896,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 25,
-  "window_days": 395,
-  "activity": 242358,
-  "rank_score": 242358,
-  "rank": 64,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 231896,
+  "rank_score": 231896,
+  "rank": 60,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 6,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 64,
-  "prev_score": 242348.0,
-  "rank_delta": 0,
-  "score_delta": 10.0,
+  "prev_score": 242358.0,
+  "rank_delta": 4,
+  "score_delta": -10462.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 64,
-      "s": 242217.0
-    },
     {
       "d": "2026-12-04",
       "r": 64,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 64,
       "s": 242358.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 60,
+      "s": 231896.0
     }
   ]
 }

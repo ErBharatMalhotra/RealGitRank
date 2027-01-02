@@ -2,35 +2,30 @@
   "username": "prog815",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 45875,
-  "merged_prs": 2,
+  "total_pushes": 38675,
+  "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
-  "releases": 1,
-  "active_days": 7,
-  "window_days": 395,
-  "activity": 45878,
-  "rank_score": 45878,
-  "rank": 532,
+  "releases": 0,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 38675,
+  "rank_score": 38675,
+  "rank": 545,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 10,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 532,
   "prev_score": 45878.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -13,
+  "score_delta": -7203.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 531,
-      "s": 45847.0
-    },
     {
       "d": "2026-12-04",
       "r": 531,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 532,
       "s": 45878.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 545,
+      "s": 38675.0
     }
   ]
 }

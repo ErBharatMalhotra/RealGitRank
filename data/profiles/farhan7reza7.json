@@ -2,35 +2,30 @@
   "username": "farhan7reza7",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 26846,
-  "merged_prs": 2,
+  "total_pushes": 24652,
+  "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 2,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 26850,
-  "rank_score": 26850,
-  "rank": 920,
+  "window_days": 366,
+  "activity": 24654,
+  "rank_score": 24654,
+  "rank": 903,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2454,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 920,
   "prev_score": 26850.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 17,
+  "score_delta": -2196.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 920,
-      "s": 26850.0
-    },
     {
       "d": "2026-12-04",
       "r": 920,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 920,
       "s": 26850.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 903,
+      "s": 24654.0
     }
   ]
 }

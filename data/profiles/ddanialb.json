@@ -2,35 +2,30 @@
   "username": "ddanialb",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 36051,
+  "total_pushes": 36028,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 36051,
-  "rank_score": 36051,
-  "rank": 650,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 36028,
+  "rank_score": 36028,
+  "rank": 585,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 650,
   "prev_score": 36051.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 65,
+  "score_delta": -23.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 650,
-      "s": 36050.0
-    },
     {
       "d": "2026-12-04",
       "r": 650,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 650,
       "s": 36051.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 585,
+      "s": 36028.0
     }
   ]
 }

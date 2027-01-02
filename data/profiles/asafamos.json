@@ -2,35 +2,30 @@
   "username": "asafamos",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 97150,
+  "total_pushes": 97145,
   "merged_prs": 2,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 1,
-  "active_days": 25,
-  "window_days": 395,
-  "activity": 97153,
-  "rank_score": 97153,
-  "rank": 227,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 97148,
+  "rank_score": 97148,
+  "rank": 203,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 227,
-  "prev_score": 97148.0,
-  "rank_delta": 0,
-  "score_delta": 5.0,
+  "prev_score": 97153.0,
+  "rank_delta": 24,
+  "score_delta": -5.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 227,
-      "s": 96978.0
-    },
     {
       "d": "2026-12-04",
       "r": 227,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 227,
       "s": 97153.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 203,
+      "s": 97148.0
     }
   ]
 }

@@ -2,35 +2,30 @@
   "username": "wikionline",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 48654,
+  "total_pushes": 46748,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 17,
-  "window_days": 395,
-  "activity": 48654,
-  "rank_score": 48654,
-  "rank": 494,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 46748,
+  "rank_score": 46748,
+  "rank": 468,
   "avatar_url": "https://avatars.githubusercontent.com/u/13025106?u=89c4cd94c182edb3c5ebe518f11214d978d92405&v=4",
   "bio": "",
   "company": "@wikionline",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 494,
   "prev_score": 48654.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 26,
+  "score_delta": -1906.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 494,
-      "s": 48619.0
-    },
     {
       "d": "2026-12-04",
       "r": 494,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 494,
       "s": 48654.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 468,
+      "s": 46748.0
     }
   ]
 }

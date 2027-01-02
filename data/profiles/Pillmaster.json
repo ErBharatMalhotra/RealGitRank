@@ -2,35 +2,30 @@
   "username": "Pillmaster",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 29815,
+  "total_pushes": 25195,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 8,
-  "window_days": 395,
-  "activity": 29815,
-  "rank_score": 29815,
-  "rank": 817,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 25195,
+  "rank_score": 25195,
+  "rank": 882,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 817,
-  "prev_score": 29814.0,
-  "rank_delta": 0,
-  "score_delta": 1.0,
+  "prev_score": 29815.0,
+  "rank_delta": -65,
+  "score_delta": -4620.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 817,
-      "s": 29806.0
-    },
     {
       "d": "2026-12-04",
       "r": 817,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 817,
       "s": 29815.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 882,
+      "s": 25195.0
     }
   ]
 }

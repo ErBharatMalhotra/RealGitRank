@@ -2,35 +2,30 @@
   "username": "duk-meow",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 150220,
+  "total_pushes": 150232,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 23,
-  "window_days": 395,
-  "activity": 150220,
-  "rank_score": 150220,
-  "rank": 127,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 150232,
+  "rank_score": 150232,
+  "rank": 106,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 127,
-  "prev_score": 150217.0,
-  "rank_delta": 0,
-  "score_delta": 3.0,
+  "prev_score": 150220.0,
+  "rank_delta": 21,
+  "score_delta": 12.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 127,
-      "s": 150146.0
-    },
     {
       "d": "2026-12-04",
       "r": 127,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 127,
       "s": 150220.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 106,
+      "s": 150232.0
     }
   ]
 }

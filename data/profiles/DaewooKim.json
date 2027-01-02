@@ -2,35 +2,30 @@
   "username": "DaewooKim",
   "country": "",
   "primary_language": "Python",
-  "total_pushes": 301579,
+  "total_pushes": 301423,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 4,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 395,
-  "activity": 301583,
-  "rank_score": 301583,
-  "rank": 43,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 301427,
+  "rank_score": 301427,
+  "rank": 40,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 9,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 43,
   "prev_score": 301583.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 3,
+  "score_delta": -156.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 43,
-      "s": 301525.0
-    },
     {
       "d": "2026-12-04",
       "r": 43,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 43,
       "s": 301583.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 40,
+      "s": 301427.0
     }
   ]
 }

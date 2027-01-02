@@ -2,35 +2,30 @@
   "username": "LabRatty",
   "country": "",
   "primary_language": "HTML",
-  "total_pushes": 109421,
+  "total_pushes": 109440,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
-  "active_days": 24,
-  "window_days": 395,
-  "activity": 109421,
-  "rank_score": 109421,
-  "rank": 199,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 109440,
+  "rank_score": 109440,
+  "rank": 178,
   "avatar_url": "https://avatars.githubusercontent.com/u/8644091?v=4",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 3,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 199,
-  "prev_score": 109414.0,
-  "rank_delta": 0,
-  "score_delta": 7.0,
+  "prev_score": 109421.0,
+  "rank_delta": 21,
+  "score_delta": 19.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 199,
-      "s": 109271.0
-    },
     {
       "d": "2026-12-04",
       "r": 199,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 199,
       "s": 109421.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 178,
+      "s": 109440.0
     }
   ]
 }

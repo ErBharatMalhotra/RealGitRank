@@ -2,35 +2,30 @@
   "username": "shaneholloman",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 25659,
+  "total_pushes": 23173,
   "merged_prs": 0,
   "closed_issues": 1,
   "pr_reviews": 0,
   "issue_comments": 1,
-  "releases": 6,
-  "active_days": 1,
-  "window_days": 395,
-  "activity": 25667,
-  "rank_score": 25667,
-  "rank": 970,
+  "releases": 2,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 23177,
+  "rank_score": 23177,
+  "rank": 966,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 87,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 970,
   "prev_score": 25667.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 4,
+  "score_delta": -2490.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 969,
-      "s": 25663.0
-    },
     {
       "d": "2026-12-04",
       "r": 969,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 970,
       "s": 25667.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 966,
+      "s": 23177.0
     }
   ]
 }

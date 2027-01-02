@@ -2,35 +2,30 @@
   "username": "israrlaquit",
   "country": "",
   "primary_language": "Unknown",
-  "total_pushes": 26320,
+  "total_pushes": 25075,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 0,
   "releases": 0,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 26320,
-  "rank_score": 26320,
-  "rank": 942,
+  "window_days": 366,
+  "activity": 25075,
+  "rank_score": 25075,
+  "rank": 886,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 0,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 942,
   "prev_score": 26320.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 56,
+  "score_delta": -1245.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 942,
-      "s": 26320.0
-    },
     {
       "d": "2026-12-04",
       "r": 942,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 942,
       "s": 26320.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 886,
+      "s": 25075.0
     }
   ]
 }

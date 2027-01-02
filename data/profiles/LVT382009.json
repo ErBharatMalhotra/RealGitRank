@@ -2,35 +2,30 @@
   "username": "LVT382009",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 34873,
+  "total_pushes": 34872,
   "merged_prs": 1,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 16,
   "releases": 1,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 34891,
-  "rank_score": 34891,
-  "rank": 675,
+  "window_days": 366,
+  "activity": 34890,
+  "rank_score": 34890,
+  "rank": 607,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 1,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 675,
   "prev_score": 34891.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": 68,
+  "score_delta": -1.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 674,
-      "s": 34891.0
-    },
     {
       "d": "2026-12-04",
       "r": 674,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 675,
       "s": 34891.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 607,
+      "s": 34890.0
     }
   ]
 }

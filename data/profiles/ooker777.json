@@ -2,35 +2,30 @@
   "username": "ooker777",
   "country": "",
   "primary_language": "TypeScript",
-  "total_pushes": 35023,
-  "merged_prs": 40,
+  "total_pushes": 27382,
+  "merged_prs": 25,
   "closed_issues": 0,
   "pr_reviews": 0,
   "issue_comments": 3,
   "releases": 0,
-  "active_days": 6,
-  "window_days": 395,
-  "activity": 35066,
-  "rank_score": 35066,
-  "rank": 671,
+  "active_days": 0,
+  "window_days": 366,
+  "activity": 27410,
+  "rank_score": 27410,
+  "rank": 791,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 15,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 671,
   "prev_score": 35066.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -120,
+  "score_delta": -7656.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 671,
-      "s": 35014.0
-    },
     {
       "d": "2026-12-04",
       "r": 671,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 671,
       "s": 35066.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 791,
+      "s": 27410.0
     }
   ]
 }

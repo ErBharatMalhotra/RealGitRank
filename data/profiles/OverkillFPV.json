@@ -2,35 +2,30 @@
   "username": "OverkillFPV",
   "country": "",
   "primary_language": "C++",
-  "total_pushes": 55978,
+  "total_pushes": 37137,
   "merged_prs": 0,
   "closed_issues": 0,
-  "pr_reviews": 2,
-  "issue_comments": 5,
+  "pr_reviews": 1,
+  "issue_comments": 4,
   "releases": 1,
   "active_days": 0,
-  "window_days": 395,
-  "activity": 55986,
-  "rank_score": 55986,
-  "rank": 437,
+  "window_days": 366,
+  "activity": 37143,
+  "rank_score": 37143,
+  "rank": 564,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 2,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 437,
   "prev_score": 55986.0,
-  "rank_delta": 0,
-  "score_delta": 0.0,
+  "rank_delta": -127,
+  "score_delta": -18843.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 436,
-      "s": 55986.0
-    },
     {
       "d": "2026-12-04",
       "r": 436,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 437,
       "s": 55986.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 564,
+      "s": 37143.0
     }
   ]
 }

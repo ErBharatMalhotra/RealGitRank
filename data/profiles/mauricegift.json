@@ -2,35 +2,30 @@
   "username": "mauricegift",
   "country": "",
   "primary_language": "JavaScript",
-  "total_pushes": 114260,
+  "total_pushes": 114159,
   "merged_prs": 0,
   "closed_issues": 0,
   "pr_reviews": 0,
-  "issue_comments": 1,
+  "issue_comments": 0,
   "releases": 2,
-  "active_days": 19,
-  "window_days": 395,
-  "activity": 114263,
-  "rank_score": 114263,
-  "rank": 187,
+  "active_days": 1,
+  "window_days": 366,
+  "activity": 114161,
+  "rank_score": 114161,
+  "rank": 168,
   "avatar_url": "",
   "bio": "",
   "company": "",
   "location": "",
   "followers": 431,
   "score_version": "v3-activity",
-  "window_start": "2025-12-01",
-  "window_end": "2026-12-31",
+  "window_start": "2026-01-01",
+  "window_end": "2027-01-01",
   "prev_rank": 187,
-  "prev_score": 114252.0,
-  "rank_delta": 0,
-  "score_delta": 11.0,
+  "prev_score": 114263.0,
+  "rank_delta": 19,
+  "score_delta": -102.0,
   "history": [
-    {
-      "d": "2026-12-03",
-      "r": 187,
-      "s": 114085.0
-    },
     {
       "d": "2026-12-04",
       "r": 187,
@@ -175,6 +170,11 @@
       "d": "2027-01-01",
       "r": 187,
       "s": 114263.0
+    },
+    {
+      "d": "2027-01-02",
+      "r": 168,
+      "s": 114161.0
     }
   ]
 }
